@@ -1570,5 +1570,47 @@
   "easy": "의료 이미지를 보고 질문에 답하고 판독 리포트 초안을 쓰며 병변 위치도 짚는 멀티모달 AI 모델의 프리뷰 버전입니다. 의료 영상 AI를 실험할 때 쓸 수 있어 DICOM·PACS 팀이 영상 분석 기능을 검토할 때 참고할 만하지만, README가 비어 있어 자세한 사용법은 따로 확인해야 합니다.",
   "exclude": false,
   "at": "2026-11-28"
+ },
+ "udaysharmadev/Gravitas": {
+  "description": "Gemini가 파일 확인·계획·테스트 후 증거로 보고하게 하는 도구",
+  "easy": "AI 코딩 에이전트(Gemini 등)가 코드를 읽지 않고 고치거나 테스트 없이 완료라고 말하는 문제를 막는 스킬과 검증 도구 모음입니다. AI에게 코딩을 맡길 때 작업 과정과 완료 증거를 확인하고 싶을 때 씁니다.",
+  "exclude": false,
+  "at": "2026-11-29"
+ },
+ "SamuelZ12/research-sources": {
+  "description": "AI 에이전트가 X·Reddit 등을 읽게 해주는 CLI 도구",
+  "easy": "웹 검색이 잘 못 찾는 X, Reddit, Hacker News, YouTube 같은 사이트의 글을 명령어 하나로 가져와 JSON으로 보여주는 도구입니다. AI 에이전트에게 커뮤니티 반응이나 영상 내용을 조사시키고 싶을 때 씁니다.",
+  "exclude": false,
+  "at": "2026-11-29"
+ },
+ "JoshuaDuq/planumatlas": {
+  "description": "브라우저에서 보는 오픈 3D 인간 뇌 아틀라스",
+  "easy": "실제 MRI 데이터로 만든 3D 뇌 지도로, 피질 구획, 신경 다발, 관련 연구 결과를 한 화면에서 볼 수 있습니다. 뇌 해부학을 공부하거나 영역별 연구 내용을 살펴볼 때 쓰며, 의료영상 개발팀에게는 MRI 시각화 참고 사례가 됩니다.",
+  "exclude": false,
+  "at": "2026-11-29"
+ },
+ "Enet4/dicom-rs": {
+  "description": "Rust로 구현한 DICOM 표준 라이브러리 모음",
+  "easy": "DICOM 파일을 읽고 쓰며 픽셀 데이터 변환, 네트워크 프로토콜 처리까지 지원하는 Rust 라이브러리입니다. 의료영상 처리 프로그램을 안전하고 빠르게 만들 때 쓰며, PACS·MFC/C++ 개발팀에게는 DICOM 구조를 비교하거나 보조 도구를 만들 때 참고가 됩니다.",
+  "exclude": false,
+  "at": "2026-11-29"
+ },
+ "OpenMed/OpenMed-Medical-27B-Preview-03": {
+  "description": "OpenMed의 의료용 27B 이미지·텍스트 추론 모델(프리뷰)",
+  "easy": "의료·임상 질문에 대한 추론을 목표로 한 실험적 대형 언어 모델로, 이미지와 텍스트를 함께 입력받습니다. 의료 AI 기능을 시험하거나 연구할 때 쓰며, 프리뷰 단계라 실제 진료에는 쓰면 안 됩니다.",
+  "exclude": false,
+  "at": "2026-11-29"
+ },
+ "gopichand55k/MedIntel-AI": {
+  "description": "MedQuAD 기반으로 튜닝한 Qwen2.5 의료 질의응답 모델",
+  "easy": "의료 질문답변 데이터(MedQuAD)로 Qwen2.5를 미세조정한 모델로, RAG와 함께 쓸 수 있습니다. 의료 상담형 챗봇을 시험 제작할 때 쓰며, 진단용이 아니라 참고용으로만 써야 합니다.",
+  "exclude": false,
+  "at": "2026-11-29"
+ },
+ "vcruz305/LingSante-3.1-Air-VL-REXL3-SAGE-5.12bpw": {
+  "description": "의료용 비전-언어 MoE 모델 LingSante의 양자화 버전",
+  "easy": "이미지와 텍스트를 함께 이해하는 의료 분야 MoE 모델을 5.12bpw로 양자화해 메모리 사용을 줄인 버전입니다. 제한된 GPU 환경에서 의료 멀티모달 모델을 시험해 볼 때 쓰며, 설명이 거의 없어 사용 전 확인이 필요합니다.",
+  "exclude": false,
+  "at": "2026-11-29"
  }
 }
