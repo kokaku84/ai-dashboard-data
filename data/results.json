@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T09:07:11+00:00",
+ "updatedAt": "2026-12-01T09:57:35+00:00",
  "date": "2026-12-01",
  "historyDays": 16,
  "hasD1": true,
@@ -12,7 +12,7 @@
    "github-copilot-app"
   ]
  },
- "tracked": 1661,
+ "tracked": 1660,
  "tags": [
   "agent-skills",
   "dicom",
@@ -32,9 +32,9 @@
    {
     "repo": "morluto/rea",
     "url": "https://github.com/morluto/rea",
-    "stars": 485312,
-    "d1": 1847,
-    "d7": 9430,
+    "stars": 485361,
+    "d1": 1896,
+    "d7": 9479,
     "d30": null,
     "pct7": 2.0,
     "accel": "flat",
@@ -68,10 +68,10 @@
      481252,
      482298,
      483465,
-     485312
+     485361
     ],
-    "forks": 117650,
-    "issues": 1119,
+    "forks": 117665,
+    "issues": 1120,
     "pushedAt": "2026-12-01T06:55:35Z",
     "createdAt": "2026-04-14T00:51:32Z",
     "stale": false,
@@ -86,9 +86,9 @@
    {
     "repo": "cathrynlavery/diagram-design",
     "url": "https://github.com/cathrynlavery/diagram-design",
-    "stars": 76600,
-    "d1": 1042,
-    "d7": 5462,
+    "stars": 76644,
+    "d1": 1086,
+    "d7": 5506,
     "d30": null,
     "pct7": 7.7,
     "accel": "up",
@@ -122,11 +122,11 @@
      74502,
      74961,
      75558,
-     76600
+     76644
     ],
-    "forks": 5324,
-    "issues": 42,
-    "pushedAt": "2026-12-01T00:50:41Z",
+    "forks": 5332,
+    "issues": 43,
+    "pushedAt": "2026-12-01T09:34:12Z",
     "createdAt": "2026-04-16T18:01:16Z",
     "stale": false,
     "suspect": false,
@@ -140,9 +140,9 @@
    {
     "repo": "DietrichGebert/ponytail",
     "url": "https://github.com/DietrichGebert/ponytail",
-    "stars": 202505,
-    "d1": 982,
-    "d7": 4892,
+    "stars": 202530,
+    "d1": 1007,
+    "d7": 4917,
     "d30": null,
     "pct7": 2.5,
     "accel": "flat",
@@ -176,9 +176,9 @@
      200179,
      200852,
      201523,
-     202505
+     202530
     ],
-    "forks": 11579,
+    "forks": 11580,
     "issues": 372,
     "pushedAt": "2026-11-22T02:31:58Z",
     "createdAt": "2026-06-12T00:52:37Z",
@@ -194,9 +194,9 @@
    {
     "repo": "mvanhorn/last30days-skill",
     "url": "https://github.com/mvanhorn/last30days-skill",
-    "stars": 78504,
-    "d1": 947,
-    "d7": 4926,
+    "stars": 78543,
+    "d1": 986,
+    "d7": 4965,
     "d30": null,
     "pct7": 6.7,
     "accel": null,
@@ -230,10 +230,10 @@
      76414,
      76890,
      77557,
-     78504
+     78543
     ],
-    "forks": 7080,
-    "issues": 69,
+    "forks": 7092,
+    "issues": 76,
     "pushedAt": "2026-12-01T06:40:45Z",
     "createdAt": "2026-01-23T20:37:37Z",
     "stale": false,
@@ -248,9 +248,9 @@
    {
     "repo": "Orixnova3899/windows-screen-upscaler",
     "url": "https://github.com/Orixnova3899/windows-screen-upscaler",
-    "stars": 1028,
-    "d1": 916,
-    "d7": 1028,
+    "stars": 1054,
+    "d1": 942,
+    "d7": 1054,
     "d30": null,
     "pct7": null,
     "accel": "up",
@@ -284,7 +284,7 @@
      0,
      null,
      112,
-     1028
+     1054
     ],
     "forks": 0,
     "issues": 0,
@@ -302,8 +302,8 @@
    {
     "repo": "erkamyaman/unslop-anything",
     "url": "https://github.com/erkamyaman/unslop-anything",
-    "stars": 1499,
-    "d1": 896,
+    "stars": 1514,
+    "d1": 911,
     "d7": null,
     "d30": null,
     "pct7": null,
@@ -338,10 +338,10 @@
      null,
      null,
      603,
-     1499
+     1514
     ],
-    "forks": 129,
-    "issues": 53,
+    "forks": 130,
+    "issues": 54,
     "pushedAt": "2026-12-01T06:45:55Z",
     "createdAt": "2026-11-09T19:42:33Z",
     "stale": false,
@@ -356,11 +356,11 @@
    {
     "repo": "heygen-com/hyperframes",
     "url": "https://github.com/heygen-com/hyperframes",
-    "stars": 93642,
-    "d1": 866,
-    "d7": 4572,
+    "stars": 93675,
+    "d1": 899,
+    "d7": 4605,
     "d30": null,
-    "pct7": 5.1,
+    "pct7": 5.2,
     "accel": null,
     "spark": [
      null,
@@ -392,11 +392,11 @@
      91581,
      92124,
      92776,
-     93642
+     93675
     ],
-    "forks": 8769,
-    "issues": 326,
-    "pushedAt": "2026-12-01T08:41:45Z",
+    "forks": 8776,
+    "issues": 320,
+    "pushedAt": "2026-12-01T09:41:14Z",
     "createdAt": "2026-03-10T01:51:06Z",
     "stale": false,
     "suspect": false,
@@ -410,11 +410,11 @@
    {
     "repo": "pbakaus/impeccable",
     "url": "https://github.com/pbakaus/impeccable",
-    "stars": 119858,
-    "d1": 834,
-    "d7": 4109,
+    "stars": 119895,
+    "d1": 871,
+    "d7": 4146,
     "d30": null,
-    "pct7": 3.5,
+    "pct7": 3.6,
     "accel": "flat",
     "spark": [
      null,
@@ -446,10 +446,10 @@
      118111,
      118557,
      119024,
-     119858
+     119895
     ],
-    "forks": 7199,
-    "issues": 85,
+    "forks": 7201,
+    "issues": 86,
     "pushedAt": "2026-12-01T03:54:20Z",
     "createdAt": "2025-11-16T01:52:04Z",
     "stale": false,
@@ -464,11 +464,11 @@
    {
     "repo": "Leonxlnx/taste-skill",
     "url": "https://github.com/Leonxlnx/taste-skill",
-    "stars": 123825,
-    "d1": 712,
-    "d7": 3070,
+    "stars": 123856,
+    "d1": 743,
+    "d7": 3101,
     "d30": null,
-    "pct7": 2.5,
+    "pct7": 2.6,
     "accel": "flat",
     "spark": [
      null,
@@ -500,9 +500,9 @@
      122372,
      122671,
      123113,
-     123825
+     123856
     ],
-    "forks": 8373,
+    "forks": 8377,
     "issues": 40,
     "pushedAt": "2026-11-26T23:58:12Z",
     "createdAt": "2026-02-19T21:44:05Z",
@@ -518,11 +518,11 @@
    {
     "repo": "erkamyaman/rust-anything",
     "url": "https://github.com/erkamyaman/rust-anything",
-    "stars": 12281,
-    "d1": 677,
-    "d7": 3455,
+    "stars": 12306,
+    "d1": 702,
+    "d7": 3480,
     "d30": null,
-    "pct7": 39.1,
+    "pct7": 39.4,
     "accel": null,
     "spark": [
      null,
@@ -554,7 +554,7 @@
      10828,
      11164,
      11604,
-     12281
+     12306
     ],
     "forks": 1019,
     "issues": 33,
@@ -572,8 +572,8 @@
    {
     "repo": "DeadInternetStudios/100x-engineer-skill",
     "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-    "stars": 3033,
-    "d1": 669,
+    "stars": 3051,
+    "d1": 687,
     "d7": null,
     "d30": null,
     "pct7": null,
@@ -608,11 +608,11 @@
      939,
      1800,
      2364,
-     3033
+     3051
     ],
-    "forks": 349,
+    "forks": 351,
     "issues": 3,
-    "pushedAt": "2026-12-01T08:58:16Z",
+    "pushedAt": "2026-12-01T09:48:55Z",
     "createdAt": "2026-11-23T11:06:07Z",
     "stale": false,
     "suspect": false,
@@ -626,9 +626,9 @@
    {
     "repo": "nexu-io/opengame",
     "url": "https://github.com/nexu-io/opengame",
-    "stars": 4304,
-    "d1": 649,
-    "d7": 4304,
+    "stars": 4326,
+    "d1": 671,
+    "d7": 4326,
     "d30": null,
     "pct7": null,
     "accel": "up",
@@ -662,11 +662,11 @@
      2340,
      2997,
      3655,
-     4304
+     4326
     ],
-    "forks": 661,
+    "forks": 663,
     "issues": 92,
-    "pushedAt": "2026-12-01T09:02:23Z",
+    "pushedAt": "2026-12-01T09:53:58Z",
     "createdAt": "2026-11-25T10:35:45Z",
     "stale": false,
     "suspect": false,
@@ -680,9 +680,9 @@
    {
     "repo": "anthropics/skills",
     "url": "https://github.com/anthropics/skills",
-    "stars": 202964,
-    "d1": 588,
-    "d7": 3400,
+    "stars": 202985,
+    "d1": 609,
+    "d7": 3421,
     "d30": null,
     "pct7": 1.7,
     "accel": "flat",
@@ -716,7 +716,7 @@
      201562,
      201970,
      202376,
-     202964
+     202985
     ],
     "forks": 23762,
     "issues": 1602,
@@ -734,9 +734,9 @@
    {
     "repo": "blader/humanizer",
     "url": "https://github.com/blader/humanizer",
-    "stars": 75605,
-    "d1": 570,
-    "d7": 2789,
+    "stars": 75617,
+    "d1": 582,
+    "d7": 2801,
     "d30": null,
     "pct7": 3.8,
     "accel": "flat",
@@ -770,9 +770,9 @@
      74373,
      74671,
      75035,
-     75605
+     75617
     ],
-    "forks": 5943,
+    "forks": 5946,
     "issues": 14,
     "pushedAt": "2026-11-19T18:53:14Z",
     "createdAt": "2026-01-18T05:30:15Z",
@@ -788,11 +788,11 @@
    {
     "repo": "JuneYaooo/rea-video",
     "url": "https://github.com/JuneYaooo/rea-video",
-    "stars": 15197,
-    "d1": 557,
-    "d7": 2449,
+    "stars": 15212,
+    "d1": 572,
+    "d7": 2464,
     "d30": null,
-    "pct7": 19.2,
+    "pct7": 19.3,
     "accel": "flat",
     "spark": [
      null,
@@ -824,9 +824,9 @@
      14012,
      14238,
      14640,
-     15197
+     15212
     ],
-    "forks": 2197,
+    "forks": 2198,
     "issues": 14,
     "pushedAt": "2026-11-30T02:22:34Z",
     "createdAt": "2026-10-29T16:15:01Z",
@@ -844,9 +844,9 @@
    {
     "repo": "morluto/rea",
     "url": "https://github.com/morluto/rea",
-    "stars": 485312,
-    "d1": 1847,
-    "d7": 9430,
+    "stars": 485361,
+    "d1": 1896,
+    "d7": 9479,
     "d30": null,
     "pct7": 2.0,
     "accel": "flat",
@@ -880,10 +880,10 @@
      481252,
      482298,
      483465,
-     485312
+     485361
     ],
-    "forks": 117650,
-    "issues": 1119,
+    "forks": 117665,
+    "issues": 1120,
     "pushedAt": "2026-12-01T06:55:35Z",
     "createdAt": "2026-04-14T00:51:32Z",
     "stale": false,
@@ -898,9 +898,9 @@
    {
     "repo": "cathrynlavery/diagram-design",
     "url": "https://github.com/cathrynlavery/diagram-design",
-    "stars": 76600,
-    "d1": 1042,
-    "d7": 5462,
+    "stars": 76644,
+    "d1": 1086,
+    "d7": 5506,
     "d30": null,
     "pct7": 7.7,
     "accel": "up",
@@ -934,11 +934,11 @@
      74502,
      74961,
      75558,
-     76600
+     76644
     ],
-    "forks": 5324,
-    "issues": 42,
-    "pushedAt": "2026-12-01T00:50:41Z",
+    "forks": 5332,
+    "issues": 43,
+    "pushedAt": "2026-12-01T09:34:12Z",
     "createdAt": "2026-04-16T18:01:16Z",
     "stale": false,
     "suspect": false,
@@ -952,9 +952,9 @@
    {
     "repo": "mvanhorn/last30days-skill",
     "url": "https://github.com/mvanhorn/last30days-skill",
-    "stars": 78504,
-    "d1": 947,
-    "d7": 4926,
+    "stars": 78543,
+    "d1": 986,
+    "d7": 4965,
     "d30": null,
     "pct7": 6.7,
     "accel": null,
@@ -988,10 +988,10 @@
      76414,
      76890,
      77557,
-     78504
+     78543
     ],
-    "forks": 7080,
-    "issues": 69,
+    "forks": 7092,
+    "issues": 76,
     "pushedAt": "2026-12-01T06:40:45Z",
     "createdAt": "2026-01-23T20:37:37Z",
     "stale": false,
@@ -1006,9 +1006,9 @@
    {
     "repo": "DietrichGebert/ponytail",
     "url": "https://github.com/DietrichGebert/ponytail",
-    "stars": 202505,
-    "d1": 982,
-    "d7": 4892,
+    "stars": 202530,
+    "d1": 1007,
+    "d7": 4917,
     "d30": null,
     "pct7": 2.5,
     "accel": "flat",
@@ -1042,9 +1042,9 @@
      200179,
      200852,
      201523,
-     202505
+     202530
     ],
-    "forks": 11579,
+    "forks": 11580,
     "issues": 372,
     "pushedAt": "2026-11-22T02:31:58Z",
     "createdAt": "2026-06-12T00:52:37Z",
@@ -1060,11 +1060,11 @@
    {
     "repo": "heygen-com/hyperframes",
     "url": "https://github.com/heygen-com/hyperframes",
-    "stars": 93642,
-    "d1": 866,
-    "d7": 4572,
+    "stars": 93675,
+    "d1": 899,
+    "d7": 4605,
     "d30": null,
-    "pct7": 5.1,
+    "pct7": 5.2,
     "accel": null,
     "spark": [
      null,
@@ -1096,11 +1096,11 @@
      91581,
      92124,
      92776,
-     93642
+     93675
     ],
-    "forks": 8769,
-    "issues": 326,
-    "pushedAt": "2026-12-01T08:41:45Z",
+    "forks": 8776,
+    "issues": 320,
+    "pushedAt": "2026-12-01T09:41:14Z",
     "createdAt": "2026-03-10T01:51:06Z",
     "stale": false,
     "suspect": false,
@@ -1114,9 +1114,9 @@
    {
     "repo": "nexu-io/opengame",
     "url": "https://github.com/nexu-io/opengame",
-    "stars": 4304,
-    "d1": 649,
-    "d7": 4304,
+    "stars": 4326,
+    "d1": 671,
+    "d7": 4326,
     "d30": null,
     "pct7": null,
     "accel": "up",
@@ -1150,11 +1150,11 @@
      2340,
      2997,
      3655,
-     4304
+     4326
     ],
-    "forks": 661,
+    "forks": 663,
     "issues": 92,
-    "pushedAt": "2026-12-01T09:02:23Z",
+    "pushedAt": "2026-12-01T09:53:58Z",
     "createdAt": "2026-11-25T10:35:45Z",
     "stale": false,
     "suspect": false,
@@ -1168,11 +1168,11 @@
    {
     "repo": "pbakaus/impeccable",
     "url": "https://github.com/pbakaus/impeccable",
-    "stars": 119858,
-    "d1": 834,
-    "d7": 4109,
+    "stars": 119895,
+    "d1": 871,
+    "d7": 4146,
     "d30": null,
-    "pct7": 3.5,
+    "pct7": 3.6,
     "accel": "flat",
     "spark": [
      null,
@@ -1204,10 +1204,10 @@
      118111,
      118557,
      119024,
-     119858
+     119895
     ],
-    "forks": 7199,
-    "issues": 85,
+    "forks": 7201,
+    "issues": 86,
     "pushedAt": "2026-12-01T03:54:20Z",
     "createdAt": "2025-11-16T01:52:04Z",
     "stale": false,
@@ -1222,11 +1222,11 @@
    {
     "repo": "erkamyaman/rust-anything",
     "url": "https://github.com/erkamyaman/rust-anything",
-    "stars": 12281,
-    "d1": 677,
-    "d7": 3455,
+    "stars": 12306,
+    "d1": 702,
+    "d7": 3480,
     "d30": null,
-    "pct7": 39.1,
+    "pct7": 39.4,
     "accel": null,
     "spark": [
      null,
@@ -1258,7 +1258,7 @@
      10828,
      11164,
      11604,
-     12281
+     12306
     ],
     "forks": 1019,
     "issues": 33,
@@ -1276,9 +1276,9 @@
    {
     "repo": "anthropics/skills",
     "url": "https://github.com/anthropics/skills",
-    "stars": 202964,
-    "d1": 588,
-    "d7": 3400,
+    "stars": 202985,
+    "d1": 609,
+    "d7": 3421,
     "d30": null,
     "pct7": 1.7,
     "accel": "flat",
@@ -1312,7 +1312,7 @@
      201562,
      201970,
      202376,
-     202964
+     202985
     ],
     "forks": 23762,
     "issues": 1602,
@@ -1330,11 +1330,11 @@
    {
     "repo": "Leonxlnx/taste-skill",
     "url": "https://github.com/Leonxlnx/taste-skill",
-    "stars": 123825,
-    "d1": 712,
-    "d7": 3070,
+    "stars": 123856,
+    "d1": 743,
+    "d7": 3101,
     "d30": null,
-    "pct7": 2.5,
+    "pct7": 2.6,
     "accel": "flat",
     "spark": [
      null,
@@ -1366,9 +1366,9 @@
      122372,
      122671,
      123113,
-     123825
+     123856
     ],
-    "forks": 8373,
+    "forks": 8377,
     "issues": 40,
     "pushedAt": "2026-11-26T23:58:12Z",
     "createdAt": "2026-02-19T21:44:05Z",
@@ -1384,11 +1384,11 @@
    {
     "repo": "lemomo-ai/lemo-opuscar",
     "url": "https://github.com/lemomo-ai/lemo-opuscar",
-    "stars": 23412,
-    "d1": 535,
-    "d7": 3040,
+    "stars": 23427,
+    "d1": 550,
+    "d7": 3055,
     "d30": null,
-    "pct7": 14.9,
+    "pct7": 15.0,
     "accel": "flat",
     "spark": [
      null,
@@ -1420,9 +1420,9 @@
      22018,
      22474,
      22877,
-     23412
+     23427
     ],
-    "forks": 3092,
+    "forks": 3095,
     "issues": 4,
     "pushedAt": "2026-11-26T09:48:06Z",
     "createdAt": "2026-09-26T10:10:41Z",
@@ -1438,11 +1438,11 @@
    {
     "repo": "kajisho5/ffmpeg-skill",
     "url": "https://github.com/kajisho5/ffmpeg-skill",
-    "stars": 13181,
-    "d1": 485,
-    "d7": 2863,
+    "stars": 13203,
+    "d1": 507,
+    "d7": 2885,
     "d30": null,
-    "pct7": 27.7,
+    "pct7": 28.0,
     "accel": "flat",
     "spark": [
      null,
@@ -1474,11 +1474,11 @@
      11945,
      12313,
      12696,
-     13181
+     13203
     ],
     "forks": 1050,
-    "issues": 19,
-    "pushedAt": "2026-12-01T07:21:44Z",
+    "issues": 17,
+    "pushedAt": "2026-12-01T09:15:30Z",
     "createdAt": "2026-09-03T14:33:38Z",
     "stale": false,
     "suspect": false,
@@ -1492,9 +1492,9 @@
    {
     "repo": "blader/humanizer",
     "url": "https://github.com/blader/humanizer",
-    "stars": 75605,
-    "d1": 570,
-    "d7": 2789,
+    "stars": 75617,
+    "d1": 582,
+    "d7": 2801,
     "d30": null,
     "pct7": 3.8,
     "accel": "flat",
@@ -1528,9 +1528,9 @@
      74373,
      74671,
      75035,
-     75605
+     75617
     ],
-    "forks": 5943,
+    "forks": 5946,
     "issues": 14,
     "pushedAt": "2026-11-19T18:53:14Z",
     "createdAt": "2026-01-18T05:30:15Z",
@@ -1546,9 +1546,9 @@
    {
     "repo": "tt-a1i/archify",
     "url": "https://github.com/tt-a1i/archify",
-    "stars": 101962,
-    "d1": 475,
-    "d7": 2763,
+    "stars": 101972,
+    "d1": 485,
+    "d7": 2773,
     "d30": null,
     "pct7": 2.8,
     "accel": "up",
@@ -1582,7 +1582,7 @@
      100996,
      101245,
      101487,
-     101962
+     101972
     ],
     "forks": 6981,
     "issues": 354,
@@ -1600,9 +1600,9 @@
    {
     "repo": "emilkowalski/skills",
     "url": "https://github.com/emilkowalski/skills",
-    "stars": 61676,
-    "d1": 413,
-    "d7": 2548,
+    "stars": 61681,
+    "d1": 418,
+    "d7": 2553,
     "d30": null,
     "pct7": 4.3,
     "accel": "up",
@@ -1636,9 +1636,9 @@
      60616,
      60940,
      61263,
-     61676
+     61681
     ],
-    "forks": 3692,
+    "forks": 3693,
     "issues": 4,
     "pushedAt": "2026-11-29T17:58:00Z",
     "createdAt": "2026-03-16T13:52:31Z",
@@ -1656,11 +1656,11 @@
    {
     "repo": "jessolmstead/greycard",
     "url": "https://github.com/jessolmstead/greycard",
-    "stars": 423,
-    "d1": 52,
-    "d7": 224,
+    "stars": 424,
+    "d1": 53,
+    "d7": 225,
     "d30": null,
-    "pct7": 112.6,
+    "pct7": 113.1,
     "accel": "up",
     "spark": [
      null,
@@ -1692,10 +1692,10 @@
      209,
      278,
      371,
-     423
+     424
     ],
     "forks": 26,
-    "issues": 114,
+    "issues": 115,
     "pushedAt": "2026-12-01T03:31:17Z",
     "createdAt": "2026-09-22T03:14:03Z",
     "stale": false,
@@ -1710,11 +1710,11 @@
    {
     "repo": "danielwh2/sprite-stacking",
     "url": "https://github.com/danielwh2/sprite-stacking",
-    "stars": 1325,
-    "d1": 99,
-    "d7": 637,
+    "stars": 1327,
+    "d1": 101,
+    "d7": 639,
     "d30": null,
-    "pct7": 92.6,
+    "pct7": 92.9,
     "accel": "flat",
     "spark": [
      null,
@@ -1746,7 +1746,7 @@
      1097,
      1153,
      1226,
-     1325
+     1327
     ],
     "forks": 111,
     "issues": 0,
@@ -1764,11 +1764,11 @@
    {
     "repo": "JimLiu/open-artifact",
     "url": "https://github.com/JimLiu/open-artifact",
-    "stars": 857,
-    "d1": 60,
-    "d7": 405,
+    "stars": 859,
+    "d1": 62,
+    "d7": 407,
     "d30": null,
-    "pct7": 89.6,
+    "pct7": 90.0,
     "accel": null,
     "spark": [
      null,
@@ -1800,11 +1800,11 @@
      707,
      742,
      797,
-     857
+     859
     ],
     "forks": 85,
     "issues": 1,
-    "pushedAt": "2026-12-01T08:56:33Z",
+    "pushedAt": "2026-12-01T09:07:06Z",
     "createdAt": "2026-11-17T02:25:25Z",
     "stale": false,
     "suspect": false,
@@ -1818,11 +1818,11 @@
    {
     "repo": "udaysharmadev/Gravitas",
     "url": "https://github.com/udaysharmadev/Gravitas",
-    "stars": 911,
-    "d1": 102,
-    "d7": 394,
+    "stars": 917,
+    "d1": 108,
+    "d7": 400,
     "d30": null,
-    "pct7": 76.2,
+    "pct7": 77.4,
     "accel": "up",
     "spark": [
      null,
@@ -1854,11 +1854,11 @@
      572,
      683,
      809,
-     911
+     917
     ],
     "forks": 67,
-    "issues": 18,
-    "pushedAt": "2026-12-01T08:44:56Z",
+    "issues": 17,
+    "pushedAt": "2026-12-01T09:21:36Z",
     "createdAt": "2026-09-08T06:44:07Z",
     "stale": false,
     "suspect": false,
@@ -1926,11 +1926,11 @@
    {
     "repo": "gulucaptain/Best-Paper-Writing-Skill",
     "url": "https://github.com/gulucaptain/Best-Paper-Writing-Skill",
-    "stars": 1170,
-    "d1": 31,
-    "d7": 487,
+    "stars": 1173,
+    "d1": 34,
+    "d7": 490,
     "d30": null,
-    "pct7": 71.3,
+    "pct7": 71.7,
     "accel": null,
     "spark": [
      null,
@@ -1962,7 +1962,7 @@
      1088,
      1103,
      1139,
-     1170
+     1173
     ],
     "forks": 68,
     "issues": 5,
@@ -2034,11 +2034,11 @@
    {
     "repo": "EL4CTEO/fast-anything",
     "url": "https://github.com/EL4CTEO/fast-anything",
-    "stars": 5193,
-    "d1": 261,
-    "d7": 1936,
+    "stars": 5208,
+    "d1": 276,
+    "d7": 1951,
     "d30": null,
-    "pct7": 59.4,
+    "pct7": 59.9,
     "accel": "down",
     "spark": [
      null,
@@ -2070,7 +2070,7 @@
      4499,
      4709,
      4932,
-     5193
+     5208
     ],
     "forks": 393,
     "issues": 2,
@@ -2088,11 +2088,11 @@
    {
     "repo": "everyinfra/seo-skills",
     "url": "https://github.com/everyinfra/seo-skills",
-    "stars": 859,
-    "d1": 81,
-    "d7": 316,
+    "stars": 862,
+    "d1": 84,
+    "d7": 319,
     "d30": null,
-    "pct7": 58.2,
+    "pct7": 58.7,
     "accel": null,
     "spark": [
      null,
@@ -2124,7 +2124,7 @@
      704,
      735,
      778,
-     859
+     862
     ],
     "forks": 6,
     "issues": 6,
@@ -2142,11 +2142,11 @@
    {
     "repo": "kociden/sakurai-skill",
     "url": "https://github.com/kociden/sakurai-skill",
-    "stars": 776,
-    "d1": 25,
-    "d7": 260,
+    "stars": 778,
+    "d1": 27,
+    "d7": 262,
     "d30": null,
-    "pct7": 50.4,
+    "pct7": 50.8,
     "accel": "up",
     "spark": [
      null,
@@ -2178,7 +2178,7 @@
      655,
      713,
      751,
-     776
+     778
     ],
     "forks": 67,
     "issues": 0,
@@ -2236,7 +2236,7 @@
     ],
     "forks": 27,
     "issues": 0,
-    "pushedAt": "2026-12-01T06:15:25Z",
+    "pushedAt": "2026-12-01T09:32:26Z",
     "createdAt": "2026-11-07T02:12:02Z",
     "stale": false,
     "suspect": false,
@@ -2250,11 +2250,11 @@
    {
     "repo": "staryone/motlab",
     "url": "https://github.com/staryone/motlab",
-    "stars": 636,
-    "d1": 85,
-    "d7": 189,
+    "stars": 637,
+    "d1": 86,
+    "d7": 190,
     "d30": null,
-    "pct7": 42.3,
+    "pct7": 42.5,
     "accel": "down",
     "spark": [
      null,
@@ -2286,7 +2286,7 @@
      526,
      531,
      551,
-     636
+     637
     ],
     "forks": 71,
     "issues": 0,
@@ -2358,11 +2358,11 @@
    {
     "repo": "erkamyaman/rust-anything",
     "url": "https://github.com/erkamyaman/rust-anything",
-    "stars": 12281,
-    "d1": 677,
-    "d7": 3455,
+    "stars": 12306,
+    "d1": 702,
+    "d7": 3480,
     "d30": null,
-    "pct7": 39.1,
+    "pct7": 39.4,
     "accel": null,
     "spark": [
      null,
@@ -2394,7 +2394,7 @@
      10828,
      11164,
      11604,
-     12281
+     12306
     ],
     "forks": 1019,
     "issues": 33,
@@ -2412,11 +2412,11 @@
    {
     "repo": "mankidev/antialgorithm",
     "url": "https://github.com/mankidev/antialgorithm",
-    "stars": 1071,
-    "d1": 55,
-    "d7": 286,
+    "stars": 1074,
+    "d1": 58,
+    "d7": 289,
     "d30": null,
-    "pct7": 36.4,
+    "pct7": 36.8,
     "accel": null,
     "spark": [
      null,
@@ -2448,7 +2448,7 @@
      922,
      972,
      1016,
-     1071
+     1074
     ],
     "forks": 68,
     "issues": 0,
@@ -2468,11 +2468,11 @@
    {
     "repo": "EL4CTEO/fast-anything",
     "url": "https://github.com/EL4CTEO/fast-anything",
-    "stars": 5193,
-    "d1": 261,
-    "d7": 1936,
+    "stars": 5208,
+    "d1": 276,
+    "d7": 1951,
     "d30": null,
-    "pct7": 59.4,
+    "pct7": 59.9,
     "accel": "down",
     "spark": [
      null,
@@ -2504,7 +2504,7 @@
      4499,
      4709,
      4932,
-     5193
+     5208
     ],
     "forks": 393,
     "issues": 2,
@@ -2523,9 +2523,9 @@
    {
     "repo": "nexu-io/opengame",
     "url": "https://github.com/nexu-io/opengame",
-    "stars": 4304,
-    "d1": 649,
-    "d7": 4304,
+    "stars": 4326,
+    "d1": 671,
+    "d7": 4326,
     "d30": null,
     "pct7": null,
     "accel": "up",
@@ -2559,11 +2559,11 @@
      2340,
      2997,
      3655,
-     4304
+     4326
     ],
-    "forks": 661,
+    "forks": 663,
     "issues": 92,
-    "pushedAt": "2026-12-01T09:02:23Z",
+    "pushedAt": "2026-12-01T09:53:58Z",
     "createdAt": "2026-11-25T10:35:45Z",
     "stale": false,
     "suspect": false,
@@ -2578,8 +2578,8 @@
    {
     "repo": "DeadInternetStudios/100x-engineer-skill",
     "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-    "stars": 3033,
-    "d1": 669,
+    "stars": 3051,
+    "d1": 687,
     "d7": null,
     "d30": null,
     "pct7": null,
@@ -2614,11 +2614,11 @@
      939,
      1800,
      2364,
-     3033
+     3051
     ],
-    "forks": 349,
+    "forks": 351,
     "issues": 3,
-    "pushedAt": "2026-12-01T08:58:16Z",
+    "pushedAt": "2026-12-01T09:48:55Z",
     "createdAt": "2026-11-23T11:06:07Z",
     "stale": false,
     "suspect": false,
@@ -2633,9 +2633,9 @@
    {
     "repo": "Quill400/windows-image-viewer",
     "url": "https://github.com/Quill400/windows-image-viewer",
-    "stars": 2024,
-    "d1": 361,
-    "d7": 2024,
+    "stars": 2020,
+    "d1": 357,
+    "d7": 2020,
     "d30": null,
     "pct7": null,
     "accel": "up",
@@ -2669,7 +2669,7 @@
      639,
      1620,
      1663,
-     2024
+     2020
     ],
     "forks": 1,
     "issues": 0,
@@ -2688,9 +2688,9 @@
    {
     "repo": "Red2076-arch/waifu2x-image-upscaler-windows",
     "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
-    "stars": 1688,
-    "d1": 489,
-    "d7": 1688,
+    "stars": 1686,
+    "d1": 487,
+    "d7": 1686,
     "d30": null,
     "pct7": null,
     "accel": "up",
@@ -2724,7 +2724,7 @@
      660,
      1116,
      1199,
-     1688
+     1686
     ],
     "forks": 2,
     "issues": 0,
@@ -2743,11 +2743,11 @@
    {
     "repo": "danielwh2/sprite-stacking",
     "url": "https://github.com/danielwh2/sprite-stacking",
-    "stars": 1325,
-    "d1": 99,
-    "d7": 637,
+    "stars": 1327,
+    "d1": 101,
+    "d7": 639,
     "d30": null,
-    "pct7": 92.6,
+    "pct7": 92.9,
     "accel": "flat",
     "spark": [
      null,
@@ -2779,7 +2779,7 @@
      1097,
      1153,
      1226,
-     1325
+     1327
     ],
     "forks": 111,
     "issues": 0,
@@ -2798,9 +2798,9 @@
    {
     "repo": "Orixnova3899/windows-screen-upscaler",
     "url": "https://github.com/Orixnova3899/windows-screen-upscaler",
-    "stars": 1028,
-    "d1": 916,
-    "d7": 1028,
+    "stars": 1054,
+    "d1": 942,
+    "d7": 1054,
     "d30": null,
     "pct7": null,
     "accel": "up",
@@ -2834,7 +2834,7 @@
      0,
      null,
      112,
-     1028
+     1054
     ],
     "forks": 0,
     "issues": 0,
@@ -2853,11 +2853,11 @@
    {
     "repo": "boringmarketer/boring-marketing-skills",
     "url": "https://github.com/boringmarketer/boring-marketing-skills",
-    "stars": 935,
-    "d1": 18,
-    "d7": 114,
+    "stars": 936,
+    "d1": 19,
+    "d7": 115,
     "d30": null,
-    "pct7": 13.9,
+    "pct7": 14.0,
     "accel": "down",
     "spark": [
      null,
@@ -2889,7 +2889,7 @@
      879,
      901,
      917,
-     935
+     936
     ],
     "forks": 315,
     "issues": 2,
@@ -2908,11 +2908,11 @@
    {
     "repo": "JimLiu/open-artifact",
     "url": "https://github.com/JimLiu/open-artifact",
-    "stars": 857,
-    "d1": 60,
-    "d7": 405,
+    "stars": 859,
+    "d1": 62,
+    "d7": 407,
     "d30": null,
-    "pct7": 89.6,
+    "pct7": 90.0,
     "accel": null,
     "spark": [
      null,
@@ -2944,11 +2944,11 @@
      707,
      742,
      797,
-     857
+     859
     ],
     "forks": 85,
     "issues": 1,
-    "pushedAt": "2026-12-01T08:56:33Z",
+    "pushedAt": "2026-12-01T09:07:06Z",
     "createdAt": "2026-11-17T02:25:25Z",
     "stale": false,
     "suspect": false,
@@ -2963,9 +2963,9 @@
    {
     "repo": "Moh4696/inkworks-skill",
     "url": "https://github.com/Moh4696/inkworks-skill",
-    "stars": 712,
-    "d1": 59,
-    "d7": 712,
+    "stars": 713,
+    "d1": 60,
+    "d7": 713,
     "d30": null,
     "pct7": null,
     "accel": "up",
@@ -2999,7 +2999,7 @@
      541,
      578,
      653,
-     712
+     713
     ],
     "forks": 84,
     "issues": 1,
@@ -3018,8 +3018,8 @@
    {
     "repo": "SamuelZ12/research-sources",
     "url": "https://github.com/SamuelZ12/research-sources",
-    "stars": 663,
-    "d1": 125,
+    "stars": 668,
+    "d1": 130,
     "d7": null,
     "d30": null,
     "pct7": null,
@@ -3054,7 +3054,7 @@
      164,
      343,
      538,
-     663
+     668
     ],
     "forks": 35,
     "issues": 0,
@@ -3073,9 +3073,9 @@
    {
     "repo": "erkamyaman/rea-games",
     "url": "https://github.com/erkamyaman/rea-games",
-    "stars": 610,
-    "d1": 73,
-    "d7": 610,
+    "stars": 612,
+    "d1": 75,
+    "d7": 612,
     "d30": null,
     "pct7": null,
     "accel": "up",
@@ -3109,9 +3109,9 @@
      431,
      484,
      537,
-     610
+     612
     ],
-    "forks": 127,
+    "forks": 130,
     "issues": 7,
     "pushedAt": "2026-12-01T06:24:24Z",
     "createdAt": "2026-11-25T06:44:20Z",
@@ -3128,9 +3128,9 @@
    {
     "repo": "mocasus/unprompted",
     "url": "https://github.com/mocasus/unprompted",
-    "stars": 472,
+    "stars": 473,
     "d1": null,
-    "d7": 472,
+    "d7": 473,
     "d30": null,
     "pct7": null,
     "accel": "up",
@@ -3164,7 +3164,7 @@
      0,
      0,
      null,
-     472
+     473
     ],
     "forks": 3,
     "issues": 2,
@@ -3238,8 +3238,8 @@
    {
     "repo": "blotato/contentskills",
     "url": "https://github.com/blotato/contentskills",
-    "stars": 363,
-    "d1": 47,
+    "stars": 364,
+    "d1": 48,
     "d7": null,
     "d30": null,
     "pct7": null,
@@ -3274,7 +3274,7 @@
      213,
      263,
      316,
-     363
+     364
     ],
     "forks": 86,
     "issues": 6,
@@ -3718,7 +3718,7 @@
     ],
     "forks": 1,
     "issues": 2,
-    "pushedAt": "2026-12-01T07:09:09Z",
+    "pushedAt": "2026-12-01T09:37:03Z",
     "createdAt": "2026-08-22T10:55:38Z",
     "stale": false,
     "suspect": false,
@@ -3842,9 +3842,9 @@
    {
     "repo": "morluto/rea",
     "url": "https://github.com/morluto/rea",
-    "stars": 485312,
-    "d1": 1847,
-    "d7": 9430,
+    "stars": 485361,
+    "d1": 1896,
+    "d7": 9479,
     "d30": null,
     "pct7": 2.0,
     "accel": "flat",
@@ -3878,10 +3878,10 @@
      481252,
      482298,
      483465,
-     485312
+     485361
     ],
-    "forks": 117650,
-    "issues": 1119,
+    "forks": 117665,
+    "issues": 1120,
     "pushedAt": "2026-12-01T06:55:35Z",
     "createdAt": "2026-04-14T00:51:32Z",
     "stale": false,
@@ -3897,9 +3897,9 @@
    {
     "repo": "anthropics/skills",
     "url": "https://github.com/anthropics/skills",
-    "stars": 202964,
-    "d1": 588,
-    "d7": 3400,
+    "stars": 202985,
+    "d1": 609,
+    "d7": 3421,
     "d30": null,
     "pct7": 1.7,
     "accel": "flat",
@@ -3933,7 +3933,7 @@
      201562,
      201970,
      202376,
-     202964
+     202985
     ],
     "forks": 23762,
     "issues": 1602,
@@ -3952,9 +3952,9 @@
    {
     "repo": "DietrichGebert/ponytail",
     "url": "https://github.com/DietrichGebert/ponytail",
-    "stars": 202505,
-    "d1": 982,
-    "d7": 4892,
+    "stars": 202530,
+    "d1": 1007,
+    "d7": 4917,
     "d30": null,
     "pct7": 2.5,
     "accel": "flat",
@@ -3988,9 +3988,9 @@
      200179,
      200852,
      201523,
-     202505
+     202530
     ],
-    "forks": 11579,
+    "forks": 11580,
     "issues": 372,
     "pushedAt": "2026-11-22T02:31:58Z",
     "createdAt": "2026-06-12T00:52:37Z",
@@ -4007,16 +4007,16 @@
    {
     "repo": "garrytan/gstack",
     "url": "https://github.com/garrytan/gstack",
-    "stars": 143141,
+    "stars": 143143,
     "d1": null,
     "d7": null,
     "d30": null,
     "pct7": null,
     "accel": null,
     "spark": [],
-    "forks": 21109,
+    "forks": 21110,
     "issues": 42,
-    "pushedAt": "2026-12-01T09:03:51Z",
+    "pushedAt": "2026-12-01T09:55:28Z",
     "createdAt": "2026-03-11T21:22:45Z",
     "stale": false,
     "suspect": false,
@@ -4031,11 +4031,11 @@
    {
     "repo": "Leonxlnx/taste-skill",
     "url": "https://github.com/Leonxlnx/taste-skill",
-    "stars": 123825,
-    "d1": 712,
-    "d7": 3070,
+    "stars": 123856,
+    "d1": 743,
+    "d7": 3101,
     "d30": null,
-    "pct7": 2.5,
+    "pct7": 2.6,
     "accel": "flat",
     "spark": [
      null,
@@ -4067,9 +4067,9 @@
      122372,
      122671,
      123113,
-     123825
+     123856
     ],
-    "forks": 8373,
+    "forks": 8377,
     "issues": 40,
     "pushedAt": "2026-11-26T23:58:12Z",
     "createdAt": "2026-02-19T21:44:05Z",
@@ -4086,9 +4086,9 @@
    {
     "repo": "addyosmani/agent-skills",
     "url": "https://github.com/addyosmani/agent-skills",
-    "stars": 121705,
-    "d1": 320,
-    "d7": 1671,
+    "stars": 121712,
+    "d1": 327,
+    "d7": 1678,
     "d30": null,
     "pct7": 1.4,
     "accel": "flat",
@@ -4122,9 +4122,9 @@
      120807,
      121022,
      121385,
-     121705
+     121712
     ],
-    "forks": 12663,
+    "forks": 12664,
     "issues": 124,
     "pushedAt": "2026-11-24T07:11:17Z",
     "createdAt": "2026-02-15T20:20:26Z",
@@ -4141,11 +4141,11 @@
    {
     "repo": "pbakaus/impeccable",
     "url": "https://github.com/pbakaus/impeccable",
-    "stars": 119858,
-    "d1": 834,
-    "d7": 4109,
+    "stars": 119895,
+    "d1": 871,
+    "d7": 4146,
     "d30": null,
-    "pct7": 3.5,
+    "pct7": 3.6,
     "accel": "flat",
     "spark": [
      null,
@@ -4177,10 +4177,10 @@
      118111,
      118557,
      119024,
-     119858
+     119895
     ],
-    "forks": 7199,
-    "issues": 85,
+    "forks": 7201,
+    "issues": 86,
     "pushedAt": "2026-12-01T03:54:20Z",
     "createdAt": "2025-11-16T01:52:04Z",
     "stale": false,
@@ -4196,9 +4196,9 @@
    {
     "repo": "paperclipai/paperclip",
     "url": "https://github.com/paperclipai/paperclip",
-    "stars": 118560,
-    "d1": 336,
-    "d7": 2123,
+    "stars": 118574,
+    "d1": 350,
+    "d7": 2137,
     "d30": null,
     "pct7": 1.8,
     "accel": "flat",
@@ -4232,11 +4232,11 @@
      117626,
      117909,
      118224,
-     118560
+     118574
     ],
     "forks": 19750,
-    "issues": 6793,
-    "pushedAt": "2026-12-01T09:03:49Z",
+    "issues": 6790,
+    "pushedAt": "2026-12-01T09:55:04Z",
     "createdAt": "2026-03-02T15:01:51Z",
     "stale": false,
     "suspect": false,
@@ -4251,9 +4251,9 @@
    {
     "repo": "nexu-io/open-design",
     "url": "https://github.com/nexu-io/open-design",
-    "stars": 110486,
-    "d1": 252,
-    "d7": 1284,
+    "stars": 110491,
+    "d1": 257,
+    "d7": 1289,
     "d30": null,
     "pct7": 1.2,
     "accel": "flat",
@@ -4287,9 +4287,9 @@
      109898,
      110050,
      110234,
-     110486
+     110491
     ],
-    "forks": 12457,
+    "forks": 12458,
     "issues": 1484,
     "pushedAt": "2026-12-01T07:44:39Z",
     "createdAt": "2026-04-28T04:25:20Z",
@@ -4306,9 +4306,9 @@
    {
     "repo": "tt-a1i/archify",
     "url": "https://github.com/tt-a1i/archify",
-    "stars": 101962,
-    "d1": 475,
-    "d7": 2763,
+    "stars": 101972,
+    "d1": 485,
+    "d7": 2773,
     "d30": null,
     "pct7": 2.8,
     "accel": "up",
@@ -4342,7 +4342,7 @@
      100996,
      101245,
      101487,
-     101962
+     101972
     ],
     "forks": 6981,
     "issues": 354,
@@ -4363,9 +4363,9 @@
    {
     "repo": "morluto/rea",
     "url": "https://github.com/morluto/rea",
-    "stars": 485312,
-    "d1": 1847,
-    "d7": 9430,
+    "stars": 485361,
+    "d1": 1896,
+    "d7": 9479,
     "d30": null,
     "pct7": 2.0,
     "accel": "flat",
@@ -4399,10 +4399,10 @@
      481252,
      482298,
      483465,
-     485312
+     485361
     ],
-    "forks": 117650,
-    "issues": 1119,
+    "forks": 117665,
+    "issues": 1120,
     "pushedAt": "2026-12-01T06:55:35Z",
     "createdAt": "2026-04-14T00:51:32Z",
     "stale": false,
@@ -4418,9 +4418,9 @@
    {
     "repo": "anthropics/skills",
     "url": "https://github.com/anthropics/skills",
-    "stars": 202964,
-    "d1": 588,
-    "d7": 3400,
+    "stars": 202985,
+    "d1": 609,
+    "d7": 3421,
     "d30": null,
     "pct7": 1.7,
     "accel": "flat",
@@ -4454,7 +4454,7 @@
      201562,
      201970,
      202376,
-     202964
+     202985
     ],
     "forks": 23762,
     "issues": 1602,
@@ -4473,9 +4473,9 @@
    {
     "repo": "DietrichGebert/ponytail",
     "url": "https://github.com/DietrichGebert/ponytail",
-    "stars": 202505,
-    "d1": 982,
-    "d7": 4892,
+    "stars": 202530,
+    "d1": 1007,
+    "d7": 4917,
     "d30": null,
     "pct7": 2.5,
     "accel": "flat",
@@ -4509,9 +4509,9 @@
      200179,
      200852,
      201523,
-     202505
+     202530
     ],
-    "forks": 11579,
+    "forks": 11580,
     "issues": 372,
     "pushedAt": "2026-11-22T02:31:58Z",
     "createdAt": "2026-06-12T00:52:37Z",
@@ -4567,7 +4567,7 @@
      91789
     ],
     "forks": 57141,
-    "issues": 2998,
+    "issues": 3006,
     "pushedAt": "2026-12-01T07:46:15Z",
     "createdAt": "2012-07-19T09:40:17Z",
     "stale": false,
@@ -4638,9 +4638,9 @@
    {
     "repo": "ocrmypdf/OCRmyPDF",
     "url": "https://github.com/ocrmypdf/OCRmyPDF",
-    "stars": 35443,
-    "d1": 7,
-    "d7": 61,
+    "stars": 35445,
+    "d1": 9,
+    "d7": 63,
     "d30": null,
     "pct7": 0.2,
     "accel": "up",
@@ -4674,7 +4674,7 @@
      35420,
      35426,
      35436,
-     35443
+     35445
     ],
     "forks": 2471,
     "issues": 69,
@@ -5295,7 +5295,7 @@
     "repo": "google/medgemma-1.5-4b-it",
     "url": "https://huggingface.co/google/medgemma-1.5-4b-it",
     "likes": 1219,
-    "downloads": 110760,
+    "downloads": 111072,
     "trending": 15,
     "task": "image-text-to-text",
     "createdAt": "2026-01-07T23:07:01.000Z",
@@ -5314,6 +5314,17 @@
     "easy": "표(테이블) 형태의 데이터를 따로 오래 학습시키지 않고도 분류해 주는 사전학습 모델입니다. 화학, 금융, 의료 등 엑셀 같은 데이터를 빠르게 예측해 보고 싶을 때 씁니다."
    },
    {
+    "repo": "google/medgemma-4b-it",
+    "url": "https://huggingface.co/google/medgemma-4b-it",
+    "likes": 1187,
+    "downloads": 456787,
+    "trending": 9,
+    "task": "image-text-to-text",
+    "createdAt": "2025-05-19T20:52:44.000Z",
+    "description": "의료 영상·텍스트를 함께 이해하는 4B 규모 Gemma 3 모델",
+    "easy": "흉부 X-ray, 피부, 병리 같은 의료 이미지와 글을 함께 보고 질문에 답하는 Google의 소형 AI 모델입니다. 영상 판독 보조나 소견 초안 생성 같은 기능을 실험할 때 쓰며, DICOM 영상을 변환해 입력하면 PACS 연동 기능의 프로토타입에 활용해 볼 수 있습니다."
+   },
+   {
     "repo": "nathanrchn/OpenTSLM-LFM3-1.7B-ECG",
     "url": "https://huggingface.co/nathanrchn/OpenTSLM-LFM3-1.7B-ECG",
     "likes": 9,
@@ -5323,17 +5334,6 @@
     "createdAt": "2026-11-25T14:04:19.000Z",
     "description": "심전도(ECG) 시계열을 해석하는 OpenTSLM 기반 1.7B 모델",
     "easy": "심전도 같은 시간에 따른 신호 데이터를 언어 모델이 읽고 설명하도록 만든 의료용 AI 모델입니다. ECG 파형 분석이나 해석 연구, 프로토타입을 만들 때 쓸 수 있으며, DICOM·PACS 팀이라면 ECG 파형 데이터를 연동하는 연구에 참고할 수 있습니다. (README가 없어 세부 내용은 확인이 필요합니다.)"
-   },
-   {
-    "repo": "google/medgemma-4b-it",
-    "url": "https://huggingface.co/google/medgemma-4b-it",
-    "likes": 1186,
-    "downloads": 456787,
-    "trending": 8,
-    "task": "image-text-to-text",
-    "createdAt": "2025-05-19T20:52:44.000Z",
-    "description": "의료 영상·텍스트를 함께 이해하는 4B 규모 Gemma 3 모델",
-    "easy": "흉부 X-ray, 피부, 병리 같은 의료 이미지와 글을 함께 보고 질문에 답하는 Google의 소형 AI 모델입니다. 영상 판독 보조나 소견 초안 생성 같은 기능을 실험할 때 쓰며, DICOM 영상을 변환해 입력하면 PACS 연동 기능의 프로토타입에 활용해 볼 수 있습니다."
    },
    {
     "repo": "google/medgemma-27b-it",
@@ -5372,7 +5372,7 @@
     "repo": "google/medasr",
     "url": "https://huggingface.co/google/medasr",
     "likes": 398,
-    "downloads": 6437,
+    "downloads": 6542,
     "trending": 4,
     "task": "automatic-speech-recognition",
     "createdAt": "2025-12-18T23:05:18.000Z",
