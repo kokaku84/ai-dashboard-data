@@ -1630,5 +1630,71 @@
   "easy": "FleXray는 X-ray 이미지에서 뼈나 장기 같은 해부학 구조를 자동으로 구분해 주는 명령줄 도구이자 Python 패키지입니다. 이미지나 폴더를 넣고 flexify 명령을 실행하면 결과가 저장되며, DICOM 입력도 지원해 PACS·DICOM을 다루는 의료영상 개발팀이 분할 기능을 검토할 때 참고할 만합니다.",
   "exclude": false,
   "at": "2026-11-30"
+ },
+ "Orixnova3899/windows-screen-upscaler": {
+  "description": "FSR·Anime4K로 창 화면을 실시간 확대하는 Windows 업스케일러",
+  "easy": "게임이나 영상 같은 창 화면을 GPU로 실시간 확대하면서 선명하게 만들어 주는 Windows용 무료 프로그램입니다. 해상도가 낮은 게임이나 영상을 큰 화면에서 보고 싶을 때 쓰며, 설치 없이 압축을 풀어 exe만 실행하면 됩니다. 다만 README가 릴리스 zip과 exe 실행만 안내하므로, 받기 전에 소스와 릴리스를 직접 확인하는 편이 안전합니다.",
+  "exclude": false,
+  "at": "2026-12-01"
+ },
+ "erkamyaman/unslop-anything": {
+  "description": "AI가 만든 듯한 UI·UX를 찾아 고쳐 주는 에이전트 스킬",
+  "easy": "앱이나 웹사이트의 화면이 'AI가 만든 티'가 나는 부분을 찾아 고쳐 주는 에이전트용 스킬입니다. Claude Code나 Cursor 같은 도구에서 디자인을 점검하고 개선하고 싶을 때 쓰며, npx 명령 한 줄로 설치합니다.",
+  "exclude": false,
+  "at": "2026-12-01"
+ },
+ "citrolabs/ego-lite": {
+  "description": "로그인 상태를 AI 에이전트와 공유하는 브라우저 자동화용 브라우저",
+  "easy": "사용자와 AI 에이전트가 한 브라우저를 나눠 쓰도록 만든 브라우저입니다. 에이전트는 별도 공간에서 작업하므로 내 브라우징을 방해하지 않고, 로그인된 탭도 그대로 쓸 수 있습니다. Codex나 Claude Code로 웹 작업을 자동화할 때 사용합니다.",
+  "exclude": false,
+  "at": "2026-12-01"
+ },
+ "gulucaptain/Best-Paper-Writing-Skill": {
+  "description": "수상 논문 문체로 초안을 쓰게 돕는 Claude/Codex 스킬",
+  "easy": "CVPR·ICCV·NeurIPS 수상 논문 60편을 분석해, 초록·서론·방법·실험을 수상작 같은 방식으로 쓰도록 돕는 스킬입니다. 연구 핵심을 주면 논문 초안을 만들어 주며, 주지 않은 수치나 인용은 [TODO]로 남기고 지어내지 않습니다.",
+  "exclude": false,
+  "at": "2026-12-01"
+ },
+ "mocasus/unprompted": {
+  "description": "AI 코딩 에이전트의 뻔한 웹 디자인을 막는 규칙·린터 모음",
+  "easy": "AI가 만든 웹 화면에 흔한 네온 그라데이션이나 똑같은 카드 같은 틀에 박힌 디자인을 걸러 내는 규칙과 자동 점검 도구입니다. AI 에이전트로 웹 UI를 만들 때 결과물이 더 사람이 설계한 것처럼 보이게 하려고 씁니다.",
+  "exclude": false,
+  "at": "2026-12-01"
+ },
+ "scrolltide/ai-studio-skill": {
+  "description": "스크롤에 반응하는 웹사이트를 만드는 무료 Claude 스킬",
+  "easy": "스크롤할 때 장면이 움직이는 패럴랙스나 스크롤 영상 같은 효과가 있는 랜딩 페이지를 Claude가 만들게 하는 스킬입니다. 실제 배포된 예제 9개를 시작점으로 삼아 내 브랜드에 맞게 바꾸고, 데스크톱과 모바일에서 스크롤 구간별로 점검합니다.",
+  "exclude": false,
+  "at": "2026-12-01"
+ },
+ "android2linux/android2linux": {
+  "description": "안드로이드폰을 리눅스폰으로 바꾸는 가이드와 스크립트",
+  "easy": "안드로이드폰에 postmarketOS나 Ubuntu Touch 같은 리눅스를 설치하도록 돕는 가이드, 스크립트, 에이전트 스킬 모음입니다. 구글 계정 없이 터미널과 SSH를 쓰는 리눅스폰을 만들고 싶을 때 참고하세요. 잘못 플래싱하면 폰이 벽돌이 될 수 있으니 주의해야 합니다.",
+  "exclude": false,
+  "at": "2026-12-01"
+ },
+ "Johnson-Durui/ApexCluster": {
+  "description": "6개 AI 업체 모델을 조율하는 멀티 에이전트 작업대",
+  "easy": "Claude, OpenAI, Google 등 여러 회사의 AI 모델을 한 팀처럼 묶어, 한 문장 목표를 나눠 맡기고 결과를 검증하는 로컬 멀티 에이전트 도구입니다. 기획부터 구현·검수까지 여러 모델에 분담시키고 싶을 때 쓰며, 설치 없이 볼 수 있는 온라인 데모도 있습니다.",
+  "exclude": false,
+  "at": "2026-12-01"
+ },
+ "clicker71/clarus-pacs": {
+  "description": "단일 바이너리로 동작하는 초경량 Rust DICOMweb PACS 서버",
+  "easy": "SQL DB 없이 작은 실행 파일 하나로 돌아가는 DICOMweb 영상 보관 서버로, QIDO/WADO/STOW 같은 웹 표준을 지원합니다. 가벼운 PACS 테스트 서버나 임베디드 환경이 필요할 때 쓰며, DICOM·PACS를 다루는 의료영상팀이 연동 테스트용으로 참고하기 좋습니다.",
+  "exclude": false,
+  "at": "2026-12-01"
+ },
+ "eidelen/DicomToMesh": {
+  "description": "DICOM 영상을 3D 표면 메시(STL·OBJ·PLY)로 바꾸는 CLI 도구",
+  "easy": "CT 같은 DICOM 영상 묶음을 marching cubes 방식으로 3D 모델 파일로 변환하는 명령줄 도구입니다. 3D 프린팅이나 3D 시각화용 모델이 필요할 때 쓰며, 메시 축소·스무딩·작은 조각 제거 옵션도 있습니다. C++로 작성되어 있어 MFC/C++ 의료영상팀이 코드를 참고하기에도 좋습니다.",
+  "exclude": false,
+  "at": "2026-12-01"
+ },
+ "garrytan/gstack": {
+  "description": "Claude Code용 코드 리뷰·QA·위험 명령 차단 스킬 모음",
+  "easy": "Claude Code 같은 AI 코딩 에이전트가 쓴 코드를 검토하고 QA하며 PR까지 정리해 주는 슬래시 명령 모음입니다. 삭제 같은 위험한 명령을 막아 주므로, AI가 작성한 코드를 믿고 배포해야 할 때 유용합니다.",
+  "exclude": false,
+  "at": "2026-12-01"
  }
 }
