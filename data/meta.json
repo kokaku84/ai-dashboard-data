@@ -1696,5 +1696,53 @@
   "easy": "Claude Code 같은 AI 코딩 에이전트가 쓴 코드를 검토하고 QA하며 PR까지 정리해 주는 슬래시 명령 모음입니다. 삭제 같은 위험한 명령을 막아 주므로, AI가 작성한 코드를 믿고 배포해야 할 때 유용합니다.",
   "exclude": false,
   "at": "2026-12-01"
+ },
+ "omnimux-ai/omnimux-client": {
+  "description": "전자상거래·UGC 광고용 로컬 AI 영상 제작·편집 데스크톱 앱",
+  "easy": "상품 영상과 UGC 광고를 AI 에이전트와 함께 만들고 편집하는 오픈소스 데스크톱 앱입니다. 상품 소개 영상이나 숏폼 광고를 빠르게 만들고 싶을 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-02"
+ },
+ "trycarlos/carlos": {
+  "description": "웹사이트와 PWA를 앱처럼 쓰는 웹 중심 모바일 리눅스 OS",
+  "easy": "웹사이트와 PWA를 네이티브 앱처럼 보여주는 리눅스 기반 모바일 OS로, 휴대폰용 오픈소스 ChromeOS 같은 실험적 프로젝트입니다. 안 쓰는 폰에 설치해 구글 계정 없는 환경을 시험해 볼 때 쓰며, 아직 프로토타입입니다.",
+  "exclude": false,
+  "at": "2026-12-02"
+ },
+ "quietbig/image-line-sytrus": {
+  "description": "Image Line Sytrus FM 신디사이저 플러그인 소개 저장소",
+  "easy": "6개 오퍼레이터 FM 엔진을 갖춘 Windows용 신디사이저 플러그인 Sytrus를 소개하는 저장소입니다. 전자음악 제작이나 사운드 디자인에서 쓰는 도구입니다. 다만 토픽이 설명과 무관한 키워드로 가득하고 Rust로 표기되어 있어 실제 내용이 의심스럽습니다.",
+  "exclude": false,
+  "at": "2026-12-02"
+ },
+ "JamesDimachkie/make-the-film": {
+  "description": "코딩 에이전트로 영상과 사운드를 직접 만드는 Agent Skill",
+  "easy": "코딩 에이전트가 영상 생성 모델 없이 Python과 셰이더로 렌더링하고 소리까지 합성해 단편 영상을 만들게 하는 스킬입니다. 짧은 모션 영상이나 발표용 영상을 코드로 만들고 싶을 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-02"
+ },
+ "eust-w/open-robotics-plugin": {
+  "description": "여러 코딩 에이전트용 로봇공학 Agent Skill 모음",
+  "easy": "MuJoCo 시뮬레이션, 인식, 동작 계획, sim2real 점검 같은 로봇 작업 스킬을 Claude Code, Codex, Cursor 등에 설치해 주는 도구입니다. 코딩 에이전트에게 로봇 개발을 시키고 싶을 때 쓰며, 실제 로봇 안전 규칙도 함께 설치됩니다.",
+  "exclude": false,
+  "at": "2026-12-02"
+ },
+ "sergiobanhos/generate-icons": {
+  "description": "디자인 시스템에 맞는 아이콘 라이브러리를 그리는 Agent Skill",
+  "easy": "프로젝트의 디자인 토큰과 기존 아이콘을 분석해 같은 스타일의 SVG 아이콘 세트를 만들어 주는 에이전트 스킬입니다. React, Vue 등 컴포넌트와 SVG, 스프라이트까지 한 번에 필요할 때 씁니다. MFC/C++ 개발팀은 SVG를 변환해 쓰는 정도로 참고할 수 있습니다.",
+  "exclude": false,
+  "at": "2026-12-02"
+ },
+ "bowang-lab/MedRAX": {
+  "description": "흉부 X-ray 해석을 위한 의료 추론 AI 에이전트(ICML 2025)",
+  "easy": "여러 흉부 X-ray 분석 도구와 멀티모달 LLM을 하나로 묶어 복잡한 의료 질문에 답하는 AI 에이전트입니다. 흉부 영상 판독 보조 연구나 벤치마크 실험에 쓰며, DICOM·PACS 팀이 AI 연동을 검토할 때 참고할 만합니다.",
+  "exclude": false,
+  "at": "2026-12-02"
+ },
+ "OpenMed/Qwen3.5-2B-MedVL": {
+  "description": "의료 영상 질의응답용 Qwen3.5 2B 비전-언어 모델",
+  "easy": "Qwen3.5 기반 2B 크기의 의료 영상 시각 질의응답(VQA) 모델입니다. 의료 이미지를 보고 질문에 답하는 실험을 가볍게 해볼 때 씁니다. 의료영상 팀이 AI 기능을 검토할 때 참고할 수 있으나 README가 없어 상세 정보는 부족합니다.",
+  "exclude": false,
+  "at": "2026-12-02"
  }
 }
