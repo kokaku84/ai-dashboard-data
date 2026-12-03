@@ -1744,5 +1744,35 @@
   "easy": "Qwen3.5 기반 2B 크기의 의료 영상 시각 질의응답(VQA) 모델입니다. 의료 이미지를 보고 질문에 답하는 실험을 가볍게 해볼 때 씁니다. 의료영상 팀이 AI 기능을 검토할 때 참고할 수 있으나 README가 없어 상세 정보는 부족합니다.",
   "exclude": false,
   "at": "2026-12-02"
+ },
+ "alesha-pro/inference-optimization-playbook": {
+  "description": "소비자용 GPU에서 대형 MoE LLM 추론을 빠르게 만든 실험 기록 모음",
+  "easy": "RTX 3090 같은 일반 GPU와 RAM으로 큰 LLM을 빠르게 돌리기 위해 시도한 가설과 결과(성공·실패)를 정리한 노트이자 코딩 에이전트용 스킬입니다. 로컬에서 LLM을 직접 돌리며 속도를 튜닝할 때 참고하면 좋습니다.",
+  "exclude": false,
+  "at": "2026-12-03"
+ },
+ "EnesKeremAYDIN/SeniorMode": {
+  "description": "AI 코딩 에이전트에 실무 엔지니어링 지식을 제공하는 스킬 모음",
+  "easy": "Claude Code, Codex 같은 AI 코딩 에이전트가 107가지 엔지니어링 판단 기준을 참고해 위험을 찾고 프로젝트에 맞는 방식을 고르도록 돕는 도구입니다. 에이전트에게 코드를 맡길 때 동작만 하는 코드가 아니라 검증된 설계를 얻고 싶을 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-03"
+ },
+ "PortPy-Project/PortPy": {
+  "description": "암 방사선 치료 계획 연구를 위한 오픈소스 Python 플랫폼",
+  "easy": "실제 환자 데이터와 기준 알고리즘을 제공해 방사선 치료 계획의 최적화·AI 연구를 할 수 있게 해주는 Python 프로젝트입니다. 방사선 치료 계획 알고리즘을 실험하거나 벤치마크할 때 사용합니다. DICOM 기반 데이터를 다루므로 의료영상(DICOM·PACS) 팀이 참고하기 좋습니다.",
+  "exclude": false,
+  "at": "2026-12-03"
+ },
+ "neuroneural/brainchop-core": {
+  "description": "의존성 없이 빠르게 뇌 MRI를 분할하는 C 기반 도구",
+  "easy": "PyTorch 같은 ML 라이브러리 없이 3D 뇌 MRI에서 두개골 제거와 뇌 영역 분할을 해주는 경량 프로그램입니다. 데스크톱, 서버, Python, 브라우저에서 뇌영상 전처리를 할 때 쓰며, 연구·교육용이고 임상 진단용은 아닙니다. 의료영상 개발팀은 C 기반이라 연동 방식을 참고할 만합니다.",
+  "exclude": false,
+  "at": "2026-12-03"
+ },
+ "unsloth/medgemma-2-26B-A4B-it-GGUF": {
+  "description": "의료 특화 MedGemma 2 26B 모델의 Unsloth GGUF 변환본",
+  "easy": "이미지와 텍스트를 함께 이해하는 의료 분야 특화 AI 모델을 llama.cpp 등에서 로컬로 돌릴 수 있게 GGUF 형식으로 만든 것입니다. 의료 영상·텍스트 질의응답을 내 PC에서 실험해 볼 때 쓰며, 의료영상 팀은 연구용 시험에 참고할 수 있습니다.",
+  "exclude": false,
+  "at": "2026-12-03"
  }
 }
