@@ -1792,5 +1792,41 @@
   "easy": "Google의 의료 특화 AI 모델 MedGemma를 스마트폰 같은 기기에서 직접 돌릴 수 있도록 LiteRT-LM 형식으로 변환한 모델입니다. 서버 없이 의료 이미지·텍스트를 처리하는 온디바이스 AI를 시험할 때 쓰며, README가 비어 있어 자세한 사용법은 확인이 필요합니다. 의료영상(DICOM·PACS) 팀이라면 참고할 만하지만, 임상 사용 전 검증이 필요합니다.",
   "exclude": false,
   "at": "2026-12-04"
+ },
+ "lianne12221/adobe-photoshop-jadalor-photo-editor": {
+  "description": "Photoshop 편집기를 내세워 PowerShell 실행을 유도하는 의심 저장소",
+  "easy": "Photoshop 계열 이미지 편집기라고 소개하지만, 실제로는 웹페이지의 버튼으로 PowerShell 스크립트를 내려받아 실행하게 하고 암호화폐 후원 주소까지 붙어 있습니다. 정식 배포처가 아니고 악성코드 유포나 크랙 배포 형태로 보이므로 실행하지 말고 제외하세요.",
+  "exclude": true,
+  "at": "2026-12-05"
+ },
+ "prasathrathnayaka/krita-dadelan-art-studio": {
+  "description": "Krita 데지털 페인팅 도구를 내세운 PowerShell 유도 의심 저장소",
+  "easy": "디지털 페인팅 프로그램이라고 소개하지만, 정식 Krita 배포처가 아니고 PowerShell 스크립트를 내려받아 실행하게 하며 암호화폐 후원 주소가 여러 개 붙어 있습니다. 악성코드 유포 가능성이 높으니 사용하지 말고 제외하세요.",
+  "exclude": true,
+  "at": "2026-12-05"
+ },
+ "shaypatrick04/lightroom-classic-banolin-photo-workflow": {
+  "description": "Lightroom 워크플로를 내세워 PowerShell 실행을 유도하는 의심 저장소",
+  "easy": "Lightroom Classic의 '대체 접근 도구'라고 소개하지만, 실제로는 PowerShell 스크립트를 내려받아 실행하게 하고 암호화폐 후원 주소가 붙어 있습니다. 우회 접근이나 악성코드 유포 형태로 보이므로 실행하지 말고 제외하세요.",
+  "exclude": true,
+  "at": "2026-12-05"
+ },
+ "MitchStares/drawio-design": {
+  "description": "코딩 에이전트가 편집 가능한 draw.io 다이어그램을 그려주는 스킬",
+  "easy": "AI 코딩 에이전트에게 요청하면 draw.io에서 바로 열어 고칠 수 있는 .drawio 다이어그램 파일을 만들어 주는 도구입니다. 아키텍처 그림이나 설명용 도식을 팀 문서에 넣고 계속 수정해야 할 때 쓰며, PNG·SVG·PDF로도 내보낼 수 있습니다.",
+  "exclude": false,
+  "at": "2026-12-05"
+ },
+ "WTHH031230/SphereFlow": {
+  "description": "빠진 MRI 영상 모달리티를 복원하는 NeurIPS 연구 코드",
+  "easy": "MRI 촬영에서 빠진 영상 종류(모달리티)를 다른 영상으로 추정해 채워 넣는 AI 연구 코드입니다. 뇌종양 MRI(BraTS) 데이터에서 영상 합성과 종양 분할 성능을 높이려 할 때 참고하며, 의료영상 팀이 영상 합성 연구 동향을 볼 때 도움이 됩니다.",
+  "exclude": false,
+  "at": "2026-12-05"
+ },
+ "InsightSoftwareConsortium/ITK": {
+  "description": "의료·과학 영상 분할과 정합을 위한 C++ 오픈소스 툴킷",
+  "easy": "2D·3D 이상의 과학·의료 영상을 처리하고, 분할(segmentation)과 정합(registration)을 할 수 있게 해 주는 C++ 라이브러리입니다. CT·MRI 같은 영상에서 장기를 분리하거나 서로 다른 영상을 맞출 때 쓰며, C++ 기반이라 MFC/C++ 의료영상 개발팀이 DICOM 영상 처리 기능을 만들 때 검토하기 좋습니다.",
+  "exclude": false,
+  "at": "2026-12-05"
  }
 }
