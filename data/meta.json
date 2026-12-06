@@ -1828,5 +1828,23 @@
   "easy": "2D·3D 이상의 과학·의료 영상을 처리하고, 분할(segmentation)과 정합(registration)을 할 수 있게 해 주는 C++ 라이브러리입니다. CT·MRI 같은 영상에서 장기를 분리하거나 서로 다른 영상을 맞출 때 쓰며, C++ 기반이라 MFC/C++ 의료영상 개발팀이 DICOM 영상 처리 기능을 만들 때 검토하기 좋습니다.",
   "exclude": false,
   "at": "2026-12-05"
+ },
+ "LofiSu/OfferHunter": {
+  "description": "STAR 기법으로 AI 직무 이력서를 써주는 오픈소스 스킬",
+  "easy": "Claude, ChatGPT, Codex 같은 AI 도우미에게 프로젝트 메모나 기존 이력서를 주면 STAR(배경·역할·행동·결과) 방식으로 이력서를 써 주는 스킬입니다. 채용 공고(JD)에 맞춰 경력을 고쳐 쓰거나 HTML/LaTeX 템플릿으로 만들 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-06"
+ },
+ "Mingo07-dev/Clean_your_phone": {
+  "description": "Android 불필요 앱을 안전하게 정리하는 Claude Code 스킬",
+  "easy": "AI가 사용자에게 먼저 묻고 앱마다 설명한 뒤, 승인한 앱만 root 없이 제거하고 언제든 되돌릴 수 있게 해 주는 스킬입니다. 새 폰에 깔린 광고성·불필요 앱을 정리하거나 iPhone 개인정보 설정을 점검할 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-06"
+ },
+ "Onyxoacolander/ai-image-upscaler": {
+  "description": "로컬 AI 모델로 사진을 최대 4배 확대하는 Windows 앱",
+  "easy": "내 PC에서 AI 모델을 돌려 사진이나 그림을 2배 또는 4배로 선명하게 키워 주는 Windows 프로그램입니다. 업로드나 계정 없이 이미지를 확대하고 싶을 때 쓰며, 의료영상(DICOM) 같은 민감한 이미지도 외부 전송 없이 처리하는 방식의 참고가 될 수 있습니다. 다만 진단용 영상에는 AI가 만든 디테일이 섞이므로 쓰면 안 됩니다.",
+  "exclude": false,
+  "at": "2026-12-06"
  }
 }
