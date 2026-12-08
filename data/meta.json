@@ -1876,5 +1876,35 @@
   "easy": "기존 코드에서 RSA 같은 취약한 암호를 찾아 ML-KEM, ML-DSA 같은 양자내성 암호로 바꾸고 테스트로 확인해 주는 AI 에이전트 스킬입니다. 앞으로 양자컴퓨터 위협에 대비해 앱의 암호화를 점검하고 싶을 때 쓰며, 환자 정보를 다루는 DICOM·PACS 통신의 보안 점검에도 참고할 수 있습니다.",
   "exclude": false,
   "at": "2026-12-07"
+ },
+ "keli-wen/cospan": {
+  "description": "Codex·Claude Code 등 코딩 에이전트를 하나로 묶는 CLI·MCP",
+  "easy": "여러 AI 코딩 에이전트(Codex, Claude Code, Antigravity 등)가 서로에게 작업을 맡기고 결과를 받게 해 주는 도구입니다. 설계는 한 에이전트, 코드 리뷰는 다른 에이전트처럼 역할을 나눠 백그라운드에서 돌리고 싶을 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-08"
+ },
+ "biTQ-m/awesome-antigravity-plugins": {
+  "description": "Google Antigravity용 플러그인·스킬·MCP 모음 목록",
+  "easy": "Google Antigravity(AI 코딩 도구)에서 쓸 수 있는 플러그인, 스킬, MCP 번들을 모아 둔 추천 목록입니다. 확장 기능을 찾거나 도입 전에 권한 수준을 확인하고 싶을 때 참고합니다.",
+  "exclude": false,
+  "at": "2026-12-08"
+ },
+ "boracomet/go-anything": {
+  "description": "앱을 Go로 조금씩 옮기며 동작을 검증하는 이전 도구",
+  "easy": "TypeScript, Python, Java 등으로 만든 앱을 Go로 단계별로 다시 작성하고, 원본과 동작이 같은지 매번 확인해 주는 도구입니다. 기존 서비스를 Go로 마이그레이션할 때 코딩 에이전트와 함께 씁니다.",
+  "exclude": false,
+  "at": "2026-12-08"
+ },
+ "skillland-io/skills": {
+  "description": "SKILL.md 검사·수정·생성을 돕는 에이전트 스킬 모음",
+  "easy": "AI 코딩 에이전트가 쓰는 SKILL.md 파일을 검증하고, 고치고, 새로 만들어 주는 스킬 3종입니다. Claude Code, Codex, Cursor용 스킬을 직접 만들고 품질을 점검할 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-08"
+ },
+ "yemlihaenestuten/dicom-viewer": {
+  "description": "설치 없이 쓰는 단일 파일 DICOM 뷰어·의료물리 QA 도구",
+  "easy": "브라우저에서 바로 열어 CT, MR, PET, RT 영상을 보고 선량 합산, 감마 분석 같은 의료물리 품질관리까지 할 수 있는 무료 도구입니다. 설치 없이 DICOM 파일을 빠르게 확인하고 싶을 때 좋으며, PACS·DICOM 개발팀이 결과를 비교하는 참고용 뷰어로도 쓸 만합니다.",
+  "exclude": false,
+  "at": "2026-12-08"
  }
 }
