@@ -1960,5 +1960,47 @@
   "easy": "의료·임상 문서에서 질환, 약물 같은 핵심 정보를 문장 속 구간(span)으로 뽑아내는 token-classification 모델입니다. 따로 학습시키지 않고도(zero-shot) 진료 기록이나 논문에서 필요한 항목을 찾을 때 씁니다. README가 비어 있어 자세한 사용법은 확인이 필요하며, DICOM 헤더나 판독문 같은 텍스트에서 정보를 추출하는 데 참고할 수 있습니다.",
   "exclude": false,
   "at": "2026-12-09"
+ },
+ "Krocean/PPHTML-BD": {
+  "description": "PPT 슬라이드 쇼 안에서 웹 페이지가 움직이게 하는 AI 스킬",
+  "easy": "AI에게 내용을 설명하면 웹 페이지가 그대로 살아 움직이는 PowerPoint 파일(.pptm)을 만들어 주는 도구입니다. 스크롤, 애니메이션, 입력창이 들어간 인터랙티브 발표 자료가 필요할 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-10"
+ },
+ "Rain-dust/paper-vinyl": {
+  "description": "회전하는 LP 위 종이 미니어처 애니메이션을 만드는 스킬",
+  "easy": "Three.js로 LP 판이 돌면서 종이 공작 같은 풍경이 펼쳐지는 짧은 영상을 만드는 AI 에이전트 스킬입니다. 음악에 맞춘 연출 영상이나 미니어처 애니메이션을 만들고 싶을 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-10"
+ },
+ "Misakago/langcore-live2d-studio": {
+  "description": "브라우저에서 돌아가는 WebGL2 Live2D 스튜디오와 얼굴 추적",
+  "easy": "캐릭터 시트 한 장을 47개 레이어의 Live2D 모델로 나누어 브라우저에서 움직이게 하는 스튜디오입니다. 웹캠 얼굴 추적으로 2D 캐릭터 아바타를 조작하거나 데모로 확인할 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-10"
+ },
+ "michaelheina/threejs-cinematic-skill-for-agents": {
+  "description": "이미지로 영화 같은 three.js 3D 장면을 만드는 에이전트 스킬",
+  "easy": "참고 이미지를 주면 AI 에이전트가 영화 같은 분위기의 실시간 three.js 장면으로 만들어 주는 스킬입니다. 구름, 조명, 카메라 연출이 들어간 웹 3D 트레일러를 만들 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-10"
+ },
+ "kaomei/explainer-video": {
+  "description": "프롬프트 하나로 3D 소개·설명 영상을 코드로 만드는 스킬",
+  "easy": "Three.js, WebGL, Canvas 템플릿 100종으로 1080p 설명 영상과 제품 소개 영상을 코드만으로 만들어 주는 AI 스킬입니다. 유료 이미지·영상 API 없이 유튜브용 설명 영상이나 런칭 영상을 만들 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-10"
+ },
+ "Justin-sky/experience-engine-skill": {
+  "description": "AI 에이전트용 게임 디자인 원칙 스킬 (체험 엔진 기반)",
+  "easy": "책 'Designing Games'의 원칙을 AI 코딩 에이전트에게 심어 주어 게임 디자인을 비판적으로 점검하게 하는 스킬입니다. AI와 게임을 기획하거나 프로토타입을 만들 때 설계 품질을 높이려고 씁니다.",
+  "exclude": false,
+  "at": "2026-12-10"
+ },
+ "zemul/wifi-optimizer": {
+  "description": "AI가 macOS/Windows Wi-Fi 문제를 진단·개선하는 스킬",
+  "easy": "AI 에이전트가 읽기 전용 명령으로 Wi-Fi 상태를 점검해 원인을 찾고 최소한의 변경으로 고친 뒤 재측정까지 해 주는 스킬입니다. 지연이 튀거나 속도가 느리거나 연결이 끊길 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-10"
  }
 }
