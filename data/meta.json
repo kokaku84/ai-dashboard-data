@@ -2002,5 +2002,35 @@
   "easy": "AI 에이전트가 읽기 전용 명령으로 Wi-Fi 상태를 점검해 원인을 찾고 최소한의 변경으로 고친 뒤 재측정까지 해 주는 스킬입니다. 지연이 튀거나 속도가 느리거나 연결이 끊길 때 씁니다.",
   "exclude": false,
   "at": "2026-12-10"
+ },
+ "brianlee0113/hire-your-mck": {
+  "description": "맥킨지 스타일 PPT 덱을 만들어 주는 Claude 스킬",
+  "easy": "리서치 자료나 의사결정 주제를 주면 스토리라인, 액션 타이틀, 편집 가능한 차트가 있는 PowerPoint와 출처 정리 Excel을 만들어 주는 Claude 스킬입니다. 경영진 보고용 자료를 빠르게 초안 작성할 때 쓰면 좋습니다.",
+  "exclude": false,
+  "at": "2026-12-11"
+ },
+ "Jaksenc/icon-design": {
+  "description": "앱 아이콘 맞춤 제작·점검용 AI 에이전트 스킬",
+  "easy": "Claude Code, Codex, Cursor에서 앱 아이콘과 같은 스타일로 SVG 아이콘을 만들거나 정렬 오류를 고치고 폴더를 점검해 주는 스킬입니다. UI 아이콘 세트를 새로 그리거나 기존 아이콘을 통일할 때 쓰며, 의료영상 뷰어 툴바 아이콘을 정리할 때도 참고할 만합니다.",
+  "exclude": false,
+  "at": "2026-12-11"
+ },
+ "criptogus/juridico-open": {
+  "description": "브라질 법령 검색 및 법률 에이전트용 오픈 스킬",
+  "easy": "버전 관리되는 브라질 법령 자료를 로컬에서 검색하고 출처와 함께 읽을 수 있게 해 주는 도구입니다. 법률 봇이나 에이전트를 만들 때 근거 조문을 확인하는 용도로 쓰며, 법률 자문을 대신하지는 않습니다.",
+  "exclude": false,
+  "at": "2026-12-11"
+ },
+ "openqodex/openqodex": {
+  "description": "푸시 전 변경을 검토하는 오픈소스 AI 코드 리뷰",
+  "easy": "AI 에이전트가 작성한 코드를 별도 리뷰어가 푸시 전에 검사해 주고, GitHub Action으로 PR도 리뷰하는 도구입니다. 자체 서버 없이 내 PC나 CI에서 돌릴 수 있어 코드 리뷰를 자동화할 때 유용하며, MFC/C++ 팀의 PR 사전 점검에도 시도해 볼 만합니다.",
+  "exclude": false,
+  "at": "2026-12-11"
+ },
+ "michaelrubloff/splat-walkthrough": {
+  "description": "가우시안 스플랫을 폰 촬영 영상처럼 만드는 스킬",
+  "easy": "실제 장소를 스캔한 Gaussian splat 데이터를 사람이 폰을 들고 걷는 듯한 영상으로 렌더링해 주는 AI 에이전트 스킬입니다. 공간 스캔 결과를 홍보나 소개 영상으로 만들 때 쓰며, Remotion 등으로 렌더링합니다.",
+  "exclude": false,
+  "at": "2026-12-11"
  }
 }
