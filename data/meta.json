@@ -2080,5 +2080,17 @@
   "easy": "POCUSKit은 고관절, 태아 머리둘레, 심장 4방실 등 초음파 영상의 특정 부위를 찾아 분할하거나 계측하는 아주 작은 AI 모델 모음입니다. GPU 없이 CPU에서 빠르게 돌고 JSON 출력 CLI도 있어 초음파 영상 분석을 시험할 때 쓰며, 연구용 프로토타입이라 진단용 의료기기는 아닙니다. 의료영상(DICOM·PACS) 팀에서는 영상 뷰어나 분석 기능에 붙여 볼 후보로 참고할 만합니다.",
   "exclude": false,
   "at": "2026-12-13"
+ },
+ "maobao-ai/banana3-25d-parallax": {
+  "description": "이미지 한 장을 RGBA 레이어로 나눠 60fps 2.5D 패럴랙스 영상으로 만드는 스킬",
+  "easy": "평면 이미지 한 장을 Nano Banana 3로 투명 레이어로 분리한 뒤, OpenCV와 FFmpeg로 깊이감 있는 60fps 짧은 영상을 만들어 주는 Antigravity 에이전트 스킬입니다. 풍경이나 일러스트를 움직이는 숏폼 영상으로 바꾸고 싶을 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-13"
+ },
+ "maobao-ai/banana3-3d-poster": {
+  "description": "상품·인물 사진 한 장으로 60fps 3D 타이포 모션 포스터를 만드는 스킬",
+  "easy": "사진 한 장을 RGBA 레이어로 분리하고 판매 포인트 문구와 3D 공간 문자를 배치해 60fps 모션 포스터를 만드는 Antigravity 에이전트 스킬입니다. 쇼핑몰 상품 홍보나 잡지 스타일 동적 포스터가 필요할 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-13"
  }
 }
