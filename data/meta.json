@@ -2092,5 +2092,35 @@
   "easy": "사진 한 장을 RGBA 레이어로 분리하고 판매 포인트 문구와 3D 공간 문자를 배치해 60fps 모션 포스터를 만드는 Antigravity 에이전트 스킬입니다. 쇼핑몰 상품 홍보나 잡지 스타일 동적 포스터가 필요할 때 씁니다.",
   "exclude": false,
   "at": "2026-12-13"
+ },
+ "Intelfy-Co/virality-skills": {
+  "description": "Roblox 썸네일·아이콘과 UI를 만드는 에이전트 스킬 모음",
+  "easy": "Roblox 게임 분야의 인기 게임 썸네일을 분석해, 이를 바탕으로 썸네일과 아이콘 이미지를 만들어 주는 에이전트 스킬입니다. Claude Code 등에서 게임 썸네일을 만들거나 게임 UI를 Figma 레이어로 만들 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-14"
+ },
+ "masonmosen/muse-video-prompt-skill": {
+  "description": "Muse 영상 생성용 프롬프트 작성·검증 워크플로 스킬",
+  "easy": "Muse의 내장 영상 생성 기능에서 프롬프트 작성, 영상 생성, 여러 구간 이어 붙이기, 프레임 확인까지 안내하는 스킬입니다. AI로 짧은 영상을 만들 때 인물이나 장면이 일관되게 나오도록 도울 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-14"
+ },
+ "O2eg/prompt-and-agent-engineering": {
+  "description": "프롬프트 엔지니어링과 에이전트 개발을 다룬 실무 교재",
+  "easy": "프롬프트 작성과 평가부터 스펙, 프로젝트 지침, 코드 리뷰로 코딩 에이전트를 이끄는 방법까지 정리한 교재입니다. 팀이 에이전트로 기능을 빠르게 만들면서 재작업은 줄이고 싶을 때 참고합니다.",
+  "exclude": false,
+  "at": "2026-12-14"
+ },
+ "doorlessai/explainer-video": {
+  "description": "Three.js·Canvas 코드로 유튜브 설명 영상 스타일 재현",
+  "easy": "Vox, Kurzgesagt 같은 인기 채널의 시각 스타일을 Three.js와 Canvas 템플릿 코드로 재현해 1080p MP4를 만들어 주는 스킬입니다. AI 영상 비용 없이 설명 영상이나 제품 소개 영상을 만들 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-14"
+ },
+ "flowith-ai/awesome-gpt-6.3-astra": {
+  "description": "GPT-6.3 Astra로 만든 작품 2,908개를 모은 목록",
+  "easy": "X에 올라온 GPT-6.3 Astra 작품을 표지, MP4, 제작 방법과 함께 모은 어썸 리스트입니다. 다른 사람들이 만든 사례를 보고 아이디어를 얻거나 직접 만들 때 참고합니다.",
+  "exclude": false,
+  "at": "2026-12-14"
  }
 }
