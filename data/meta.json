@@ -2122,5 +2122,11 @@
   "easy": "X에 올라온 GPT-6.3 Astra 작품을 표지, MP4, 제작 방법과 함께 모은 어썸 리스트입니다. 다른 사람들이 만든 사례를 보고 아이디어를 얻거나 직접 만들 때 참고합니다.",
   "exclude": false,
   "at": "2026-12-14"
+ },
+ "Misakago/banana-live2d-studio": {
+  "description": "얼굴 추적과 물리 효과를 지원하는 오픈소스 WebGL2 Live2D 아바타 스튜디오",
+  "easy": "Banana Live2D Studio는 브라우저에서 Live2D 캐릭터를 움직이고 꾸미는 오픈소스 웹 스튜디오입니다. 웹캠 얼굴 추적(MediaPipe, ARKit 52)으로 캐릭터 표정을 따라 하게 하거나 캐릭터 팩을 만들고 싶을 때 쓰면 됩니다. 의료영상(DICOM·PACS)이나 MFC/C++ 개발과는 직접 관련이 없습니다.",
+  "exclude": false,
+  "at": "2026-12-14"
  }
 }
