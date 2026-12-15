@@ -2128,5 +2128,23 @@
   "easy": "Banana Live2D Studio는 브라우저에서 Live2D 캐릭터를 움직이고 꾸미는 오픈소스 웹 스튜디오입니다. 웹캠 얼굴 추적(MediaPipe, ARKit 52)으로 캐릭터 표정을 따라 하게 하거나 캐릭터 팩을 만들고 싶을 때 쓰면 됩니다. 의료영상(DICOM·PACS)이나 MFC/C++ 개발과는 직접 관련이 없습니다.",
   "exclude": false,
   "at": "2026-12-14"
+ },
+ "backnotprop/pstack": {
+  "description": "Claude·Codex 등에서 쓰는 엄격한 AI 지원 개발용 스킬 모음",
+  "easy": "AI 코딩 에이전트가 따라야 할 작업 원칙과 절차를 스킬(SKILL.md) 파일로 묶어 둔 모음입니다. `npx skills add backnotprop/pstack` 명령으로 Claude Code, Codex, Cursor 등에 설치해 TDD나 코드 검토 같은 작업을 더 꼼꼼하게 시키고 싶을 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-15"
+ },
+ "Horace-Maxwell/factpack": {
+  "description": "400여 개 소스를 읽어 매일 아침 요약 뉴스를 보내는 에이전트",
+  "easy": "밤사이 뉴스, Hacker News, GitHub, arXiv 등 약 400개 소스를 읽고 중요한 내용만 골라 출처 링크와 함께 짧은 브리핑으로 만들어 주는 자체 호스팅 도구입니다. Discord, Telegram, WhatsApp으로 매일 아침 받아보고 싶을 때 쓰며, 하루 비용은 1달러 미만입니다.",
+  "exclude": false,
+  "at": "2026-12-15"
+ },
+ "vandanayuan07/radiant-dicom-viewer": {
+  "description": "Windows용 Radiant DICOM 뷰어, 다중 시리즈 배치와 측정 도구 제공",
+  "easy": "DICOM 영상을 열어 여러 시리즈를 한 화면에 배치하고, 측정과 주석을 달 수 있는 Windows용 뷰어 소개 저장소입니다. 영상 판독 화면이나 뷰어 기능을 참고할 때 볼 만하며, DICOM/PACS 개발팀이 다른 뷰어의 UI와 기능 구성을 비교하는 데 도움이 됩니다. 다만 토픽이 홍보성 키워드로 가득하니 공식 배포처인지 확인하고 내려받아야 합니다.",
+  "exclude": false,
+  "at": "2026-12-15"
  }
 }
