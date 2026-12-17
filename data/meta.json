@@ -2260,5 +2260,29 @@
   "easy": "Weasis는 DICOM 영상을 열어 보고 DICOMweb·WADO로 PACS 서버에서 검사를 불러오는 오픈소스 뷰어입니다. 로컬 DICOM 폴더 확인이나 PACS 연동 테스트에 쓰기 좋으며, 공식 저장소가 아닌 듯하니 설치 파일은 공식 사이트에서 받으세요.",
   "exclude": false,
   "at": "2026-12-17"
+ },
+ "yikart/AiToEarn": {
+  "description": "AI 에이전트로 여러 플랫폼에 콘텐츠를 만들고 게시하는 마케팅 도구",
+  "easy": "AI 에이전트가 글·영상 콘텐츠를 만들어 抖音, YouTube, TikTok, Instagram 같은 여러 SNS에 자동으로 게시하도록 돕는 도구입니다. Codex 같은 AI 도우미에 플러그인(MCP)으로 연결해, 1인 기업이나 크리에이터가 콘텐츠 배포와 수익화를 자동화할 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-17"
+ },
+ "nexu-io/opentv": {
+  "description": "코딩 에이전트로 숏드라마·모션코믹 영상을 만드는 오픈소스 도구",
+  "easy": "Claude Code, Codex 같은 코딩 에이전트로 대본 분석부터 영상 생성, 립싱크, FFmpeg 편집까지 처리하는 오픈소스 AI 영상 제작 도구입니다. 템플릿을 바꿔 가며 숏드라마나 광고 영상을 적은 비용으로 만들고 여러 언어로 현지화할 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-17"
+ },
+ "slowowldark35/image-line-ogun": {
+  "description": "Ogun 신스 설치 파일 배포로 의심되는 키워드 도배 저장소",
+  "easy": "Image-Line의 상용 신스 플러그인 Ogun을 설치해 준다고 내세우지만, 키워드를 도배한 설치 유도형 저장소로 보여 출처를 믿기 어렵습니다. 정식 배포처가 아니므로 내려받아 실행하지 말고, 필요하면 공식 사이트를 이용하세요.",
+  "exclude": true,
+  "at": "2026-12-17"
+ },
+ "chopratomas99/imaris": {
+  "description": "Imaris 설치 파일 배포로 의심되는 키워드 도배 저장소",
+  "easy": "현미경 3D·4D 영상 분석 소프트웨어 Imaris를 받는 것처럼 보이지만, portable·premium 같은 키워드가 도배된 의심스러운 설치 유도형 저장소입니다. 정식 배포처가 아니므로 실행하지 말고 Oxford Instruments 공식 경로를 이용하세요. 의료영상(DICOM·PACS) 팀과는 직접 관련이 없고, 3D 영상 볼륨 렌더링 참고 정도로만 볼 수 있습니다.",
+  "exclude": true,
+  "at": "2026-12-17"
  }
 }
