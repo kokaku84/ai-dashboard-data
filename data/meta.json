@@ -2230,5 +2230,35 @@
   "easy": "휴대폰으로 찍은 장소 영상에서 카메라 위치를 계산하고 실제 크기로 Blender 장면을 재구성하는 에이전트 스킬입니다. 측정한 값과 추정한 값을 구분해 알려주며, 실제 공간을 3D로 옮기거나 영상 합성에 활용할 때 씁니다.",
   "exclude": false,
   "at": "2026-12-17"
+ },
+ "di4neb/osirix": {
+  "description": "DICOM 영상 열람·3D 재구성·PACS 연동 뷰어 Osirix 소개",
+  "easy": "Osirix는 CT·MR 같은 DICOM 의료영상을 불러와 주석을 달고 3D로 보여 주며 PACS에도 연결하는 프로그램입니다. 영상 열람이나 PACS 연동 동작을 참고할 때 보면 되고, 공식 저장소가 아닌 듯하니 설치 파일은 공식 사이트에서 받으세요.",
+  "exclude": false,
+  "at": "2026-12-17"
+ },
+ "hendrawalker/mevislab": {
+  "description": "블록을 연결해 의료영상을 처리하는 MeVisLab 소개",
+  "easy": "MeVisLab은 모듈을 선으로 이어 DICOM 영상을 불러오고 필터링·시각화하는 의료영상 연구용 도구입니다. 알고리즘을 코딩 없이 빠르게 시험해 볼 때 쓰며, 공식 저장소가 아닌 듯하니 설치 파일은 공식 사이트에서 받으세요.",
+  "exclude": false,
+  "at": "2026-12-17"
+ },
+ "AmberLiang36/3d-slicer": {
+  "description": "분할·3D 렌더링·정합을 지원하는 3D Slicer 소개",
+  "easy": "3D Slicer는 DICOM 영상을 불러와 장기 분할, 3D 볼륨 렌더링, 영상 정합을 할 수 있는 오픈소스 의료영상 분석 프로그램입니다. 연구나 수술 계획용 영상을 다룰 때 쓰며, 공식 저장소가 아닌 듯하니 설치 파일은 공식 사이트에서 받으세요.",
+  "exclude": false,
+  "at": "2026-12-17"
+ },
+ "belov48/qupath": {
+  "description": "전체 슬라이드 조직 영상을 분석하는 QuPath 소개",
+  "easy": "QuPath는 현미경 조직 슬라이드의 큰 이미지에서 세포를 찾고 분류하며 분포를 분석하는 데스크톱 프로그램입니다. 병리 영상 연구에서 세포 수를 세거나 조직 패턴을 볼 때 쓰며, 공식 저장소가 아닌 듯하니 설치 파일은 공식 사이트에서 받으세요.",
+  "exclude": false,
+  "at": "2026-12-17"
+ },
+ "ahmed-alvarez-1997/weasis": {
+  "description": "PACS 연동이 되는 DICOM 의료영상 뷰어 Weasis 소개",
+  "easy": "Weasis는 DICOM 영상을 열어 보고 DICOMweb·WADO로 PACS 서버에서 검사를 불러오는 오픈소스 뷰어입니다. 로컬 DICOM 폴더 확인이나 PACS 연동 테스트에 쓰기 좋으며, 공식 저장소가 아닌 듯하니 설치 파일은 공식 사이트에서 받으세요.",
+  "exclude": false,
+  "at": "2026-12-17"
  }
 }
