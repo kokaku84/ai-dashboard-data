@@ -2188,5 +2188,47 @@
   "easy": "Windows 10/11에서 게임이나 프로그램 창을 GPU로 실시간 확대해 선명하게 보여 주는 도구 Magpie입니다. 해상도가 낮은 창을 크게 볼 때 쓰며, 실행 파일을 받는 저장소이므로 공식 저장소(Blinue/Magpie)가 맞는지 먼저 확인하는 게 안전합니다.",
   "exclude": false,
   "at": "2026-12-16"
+ },
+ "Leonxlnx/cinetic": {
+  "description": "코딩 에이전트로 코드 기반 시네마틱 런치 영상을 만드는 스킬",
+  "easy": "Cinetic은 코딩 에이전트에게 영상 기획을 맡기면 대본 작성, 애니메이션, 음악 컷 편집, 출력 검수까지 도와주는 모션 디자인 스킬입니다. 제품 출시나 기능 소개 영상을 만들 때 쓰며, 영상과 함께 수정 가능한 코드(Remotion 기반)도 받습니다.",
+  "exclude": false,
+  "at": "2026-12-17"
+ },
+ "Carm1ne6/quant-strategies": {
+  "description": "AI 에이전트가 실행하는 퀀트 투자 전략·데이터 봇 모음",
+  "easy": "헤지펀드가 공개한 퀀트 전략 14개와 SEC 13F, CFTC 같은 공개 데이터 봇을 AI 에이전트용 스킬로 묶은 저장소입니다. 투자 아이디어를 데이터로 검증하거나 퀀트 전략을 공부할 때 쓰는 용도입니다.",
+  "exclude": false,
+  "at": "2026-12-17"
+ },
+ "komako-workshop/stringers": {
+  "description": "AI 에이전트용 인디 모바일 앱 제작 스택(UI·페이월·ASO)",
+  "easy": "iOS UI 스타일, 애니메이션, 페이월, 스토어 최적화(ASO) 자료와 사전 점검 CLI를 AI 코딩 에이전트에 제공하는 도구 모음입니다. 모바일 앱을 만들고 App Store 심사에 내기 전에 디자인과 출시 준비를 도울 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-17"
+ },
+ "YudiG12/ganeko-skills": {
+  "description": "하나의 일만 하는 Claude Code 스킬 모음(학습·문서화)",
+  "easy": "개념 학습용 HTML 강의, 퀴즈, 간격 반복 복습, 아키텍처 다이어그램 생성처럼 작은 기능별 Claude Code 스킬 모음입니다. 필요한 스킬만 골라 설치해 학습이나 문서화 작업에 쓰면 됩니다.",
+  "exclude": false,
+  "at": "2026-12-17"
+ },
+ "nexu-io/opendesign-tv": {
+  "description": "AI 숏드라마·모션코믹 제작용 오픈소스 워크스페이스",
+  "easy": "코딩 에이전트로 대본 분해, 키프레임, 영상, 립싱크, FFmpeg 마무리까지 숏드라마를 만드는 오픈소스 도구입니다. 템플릿을 골라 배우나 화풍, 언어를 바꿔 짧은 영상 콘텐츠를 낮은 비용으로 제작할 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-17"
+ },
+ "DeadInternetStudios/unslop-godot": {
+  "description": "Godot 4 GDScript·씬 연결 오류를 찾고 복사본에서 수정 검증",
+  "easy": "Godot 4 프로젝트에서 깨진 GDScript와 씬 연결을 찾아내고, 게임 복사본에서 AI가 수정안을 직접 실행해 확인하게 해주는 도구입니다. 로그를 채팅에 붙여넣는 번거로움 없이 버그를 고치고 싶을 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-17"
+ },
+ "TiElixir/blender-anything": {
+  "description": "폰 영상으로 실제 크기의 Blender 3D 장면을 복원하는 스킬",
+  "easy": "휴대폰으로 찍은 장소 영상에서 카메라 위치를 계산하고 실제 크기로 Blender 장면을 재구성하는 에이전트 스킬입니다. 측정한 값과 추정한 값을 구분해 알려주며, 실제 공간을 3D로 옮기거나 영상 합성에 활용할 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-17"
  }
 }
