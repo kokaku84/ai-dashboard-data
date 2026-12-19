@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T23:10:20+00:00",
+ "updatedAt": "2026-12-19T00:28:17+00:00",
  "date": "2026-12-19",
  "historyDays": 33,
  "hasD1": true,
@@ -10,7 +10,7 @@
   "repos": 0,
   "names": []
  },
- "tracked": 1687,
+ "tracked": 1688,
  "tags": [
   "agent-skills",
   "dicom",
@@ -30,8 +30,8 @@
    {
     "repo": "PopostAI/popost",
     "url": "https://github.com/PopostAI/popost",
-    "stars": 4706,
-    "d1": 1033,
+    "stars": 4759,
+    "d1": 1086,
     "d7": null,
     "d30": null,
     "pct7": null,
@@ -66,9 +66,9 @@
      1788,
      2778,
      3673,
-     4706
+     4759
     ],
-    "forks": 401,
+    "forks": 405,
     "issues": 1,
     "pushedAt": "2026-12-17T06:17:11Z",
     "createdAt": "2026-11-19T07:20:33Z",
@@ -84,10 +84,10 @@
    {
     "repo": "morluto/rea",
     "url": "https://github.com/morluto/rea",
-    "stars": 503947,
-    "d1": 1029,
-    "d7": 6940,
-    "d30": 35533,
+    "stars": 503976,
+    "d1": 1058,
+    "d7": 6969,
+    "d30": 35562,
     "pct7": 1.4,
     "accel": "flat",
     "spark": [
@@ -120,11 +120,11 @@
      501091,
      501843,
      502918,
-     503947
+     503976
     ],
-    "forks": 120540,
-    "issues": 1081,
-    "pushedAt": "2026-12-18T23:06:22Z",
+    "forks": 120547,
+    "issues": 1074,
+    "pushedAt": "2026-12-19T00:25:25Z",
     "createdAt": "2026-04-14T00:51:32Z",
     "stale": false,
     "suspect": false,
@@ -136,12 +136,66 @@
     "easy": "AI 에이전트가 앱이나 실행 파일을 내 컴퓨터에서 분석해 내부 동작을 알아내게 하는 도구입니다. 다른 프로그램의 기능이 어떻게 돌아가는지 조사할 때 씁니다."
    },
    {
+    "repo": "Leonxlnx/cinetic",
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "stars": 4009,
+    "d1": 992,
+    "d7": 2195,
+    "d30": 2724,
+    "pct7": 121.0,
+    "accel": "up",
+    "spark": [
+     1302,
+     1323,
+     1343,
+     1355,
+     1373,
+     1381,
+     1395,
+     1403,
+     1406,
+     1419,
+     1513,
+     1595,
+     null,
+     1652,
+     1686,
+     1691,
+     1706,
+     1717,
+     1732,
+     1740,
+     1750,
+     1784,
+     1814,
+     1833,
+     1856,
+     1887,
+     1903,
+     2315,
+     3017,
+     4009
+    ],
+    "forks": 274,
+    "issues": 10,
+    "pushedAt": "2026-12-16T16:54:37Z",
+    "createdAt": "2026-09-28T22:57:22Z",
+    "stale": false,
+    "suspect": false,
+    "tags": [
+     "agent-skills"
+    ],
+    "lang": "TypeScript",
+    "description": "코딩 에이전트로 코드 기반 시네마틱 런치 영상을 만드는 스킬",
+    "easy": "Cinetic은 코딩 에이전트에게 영상 기획을 맡기면 대본 작성, 애니메이션, 음악 컷 편집, 출력 검수까지 도와주는 모션 디자인 스킬입니다. 제품 출시나 기능 소개 영상을 만들 때 쓰며, 영상과 함께 수정 가능한 코드(Remotion 기반)도 받습니다."
+   },
+   {
     "repo": "DeadInternetStudios/unslop-godot",
     "url": "https://github.com/DeadInternetStudios/unslop-godot",
-    "stars": 1340,
-    "d1": 951,
+    "stars": 1342,
+    "d1": 953,
     "d7": null,
-    "d30": 1340,
+    "d30": 1342,
     "pct7": null,
     "accel": null,
     "spark": [
@@ -174,7 +228,7 @@
      null,
      388,
      389,
-     1340
+     1342
     ],
     "forks": 21,
     "issues": 0,
@@ -190,66 +244,12 @@
     "easy": "Godot 4 프로젝트에서 깨진 GDScript와 씬 연결을 찾아내고, 게임 복사본에서 AI가 수정안을 직접 실행해 확인하게 해주는 도구입니다. 로그를 채팅에 붙여넣는 번거로움 없이 버그를 고치고 싶을 때 씁니다."
    },
    {
-    "repo": "Leonxlnx/cinetic",
-    "url": "https://github.com/Leonxlnx/cinetic",
-    "stars": 3956,
-    "d1": 939,
-    "d7": 2142,
-    "d30": 2671,
-    "pct7": 118.1,
-    "accel": "up",
-    "spark": [
-     1302,
-     1323,
-     1343,
-     1355,
-     1373,
-     1381,
-     1395,
-     1403,
-     1406,
-     1419,
-     1513,
-     1595,
-     null,
-     1652,
-     1686,
-     1691,
-     1706,
-     1717,
-     1732,
-     1740,
-     1750,
-     1784,
-     1814,
-     1833,
-     1856,
-     1887,
-     1903,
-     2315,
-     3017,
-     3956
-    ],
-    "forks": 270,
-    "issues": 10,
-    "pushedAt": "2026-12-16T16:54:37Z",
-    "createdAt": "2026-09-28T22:57:22Z",
-    "stale": false,
-    "suspect": false,
-    "tags": [
-     "agent-skills"
-    ],
-    "lang": "TypeScript",
-    "description": "코딩 에이전트로 코드 기반 시네마틱 런치 영상을 만드는 스킬",
-    "easy": "Cinetic은 코딩 에이전트에게 영상 기획을 맡기면 대본 작성, 애니메이션, 음악 컷 편집, 출력 검수까지 도와주는 모션 디자인 스킬입니다. 제품 출시나 기능 소개 영상을 만들 때 쓰며, 영상과 함께 수정 가능한 코드(Remotion 기반)도 받습니다."
-   },
-   {
     "repo": "Leonxlnx/taste-skill",
     "url": "https://github.com/Leonxlnx/taste-skill",
-    "stars": 131001,
-    "d1": 610,
-    "d7": 2481,
-    "d30": 12527,
+    "stars": 131017,
+    "d1": 626,
+    "d7": 2497,
+    "d30": 12543,
     "pct7": 1.9,
     "accel": "flat",
     "spark": [
@@ -282,11 +282,11 @@
      129793,
      130018,
      130391,
-     131001
+     131017
     ],
-    "forks": 8888,
+    "forks": 8893,
     "issues": 32,
-    "pushedAt": "2026-12-18T22:58:01Z",
+    "pushedAt": "2026-12-19T00:14:19Z",
     "createdAt": "2026-02-19T21:44:05Z",
     "stale": false,
     "suspect": false,
@@ -300,10 +300,10 @@
    {
     "repo": "DietrichGebert/ponytail",
     "url": "https://github.com/DietrichGebert/ponytail",
-    "stars": 216004,
-    "d1": 589,
-    "d7": 6141,
-    "d30": 21907,
+    "stars": 216025,
+    "d1": 610,
+    "d7": 6162,
+    "d30": 21928,
     "pct7": 2.9,
     "accel": "flat",
     "spark": [
@@ -336,10 +336,10 @@
      214263,
      214753,
      215415,
-     216004
+     216025
     ],
-    "forks": 12692,
-    "issues": 427,
+    "forks": 12695,
+    "issues": 428,
     "pushedAt": "2026-12-14T17:44:57Z",
     "createdAt": "2026-06-12T00:52:37Z",
     "stale": false,
@@ -354,9 +354,9 @@
    {
     "repo": "heygen-com/hyperframes",
     "url": "https://github.com/heygen-com/hyperframes",
-    "stars": 110127,
-    "d1": 498,
-    "d7": 11229,
+    "stars": 110150,
+    "d1": 521,
+    "d7": 11252,
     "d30": null,
     "pct7": 11.4,
     "accel": "up",
@@ -390,11 +390,11 @@
      107605,
      108637,
      109629,
-     110127
+     110150
     ],
-    "forks": 10260,
-    "issues": 268,
-    "pushedAt": "2026-12-18T23:06:09Z",
+    "forks": 10262,
+    "issues": 270,
+    "pushedAt": "2026-12-19T00:22:53Z",
     "createdAt": "2026-03-10T01:51:06Z",
     "stale": false,
     "suspect": false,
@@ -408,10 +408,10 @@
    {
     "repo": "nexu-io/opentv",
     "url": "https://github.com/nexu-io/opentv",
-    "stars": 1458,
-    "d1": 433,
-    "d7": 1458,
-    "d30": 1458,
+    "stars": 1466,
+    "d1": 441,
+    "d7": 1466,
+    "d30": 1466,
     "pct7": null,
     "accel": "up",
     "spark": [
@@ -444,9 +444,9 @@
      null,
      null,
      1025,
-     1458
+     1466
     ],
-    "forks": 300,
+    "forks": 302,
     "issues": 34,
     "pushedAt": "2026-12-18T18:42:50Z",
     "createdAt": "2026-12-14T16:35:31Z",
@@ -460,66 +460,12 @@
     "easy": "Claude Code, Codex 같은 코딩 에이전트로 대본 분석부터 영상 생성, 립싱크, FFmpeg 편집까지 처리하는 오픈소스 AI 영상 제작 도구입니다. 템플릿을 바꿔 가며 숏드라마나 광고 영상을 적은 비용으로 만들고 여러 언어로 현지화할 때 씁니다."
    },
    {
-    "repo": "doorlessai/explainer-video",
-    "url": "https://github.com/doorlessai/explainer-video",
-    "stars": 3607,
-    "d1": 415,
-    "d7": null,
-    "d30": 3607,
-    "pct7": null,
-    "accel": null,
-    "spark": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     null,
-     0,
-     0,
-     0,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     499,
-     1470,
-     2190,
-     2713,
-     3192,
-     3607
-    ],
-    "forks": 543,
-    "issues": 1,
-    "pushedAt": "2026-12-18T05:23:44Z",
-    "createdAt": "2026-12-06T11:32:02Z",
-    "stale": false,
-    "suspect": false,
-    "tags": [
-     "agent-skills"
-    ],
-    "lang": "HTML",
-    "description": "Three.js·Canvas 코드로 유튜브 설명 영상 스타일 재현",
-    "easy": "Vox, Kurzgesagt 같은 인기 채널의 시각 스타일을 Three.js와 Canvas 템플릿 코드로 재현해 1080p MP4를 만들어 주는 스킬입니다. AI 영상 비용 없이 설명 영상이나 제품 소개 영상을 만들 때 씁니다."
-   },
-   {
     "repo": "anthropics/skills",
     "url": "https://github.com/anthropics/skills",
-    "stars": 209479,
-    "d1": 402,
-    "d7": 2245,
-    "d30": 12236,
+    "stars": 209510,
+    "d1": 433,
+    "d7": 2276,
+    "d30": 12267,
     "pct7": 1.1,
     "accel": "flat",
     "spark": [
@@ -552,9 +498,9 @@
      208561,
      208752,
      209077,
-     209479
+     209510
     ],
-    "forks": 24521,
+    "forks": 24529,
     "issues": 1642,
     "pushedAt": "2026-12-17T21:38:31Z",
     "createdAt": "2025-09-22T15:53:31Z",
@@ -568,12 +514,66 @@
     "easy": "Claude가 특정 작업을 잘하도록 지침과 파일을 묶어 둔 '스킬'의 공식 예시 모음입니다. 우리 팀용 스킬을 만들 때 기본 형식을 참고하기 좋습니다."
    },
    {
+    "repo": "doorlessai/explainer-video",
+    "url": "https://github.com/doorlessai/explainer-video",
+    "stars": 3619,
+    "d1": 427,
+    "d7": null,
+    "d30": 3619,
+    "pct7": null,
+    "accel": null,
+    "spark": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     null,
+     0,
+     0,
+     0,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     499,
+     1470,
+     2190,
+     2713,
+     3192,
+     3619
+    ],
+    "forks": 546,
+    "issues": 1,
+    "pushedAt": "2026-12-18T05:23:44Z",
+    "createdAt": "2026-12-06T11:32:02Z",
+    "stale": false,
+    "suspect": false,
+    "tags": [
+     "agent-skills"
+    ],
+    "lang": "HTML",
+    "description": "Three.js·Canvas 코드로 유튜브 설명 영상 스타일 재현",
+    "easy": "Vox, Kurzgesagt 같은 인기 채널의 시각 스타일을 Three.js와 Canvas 템플릿 코드로 재현해 1080p MP4를 만들어 주는 스킬입니다. AI 영상 비용 없이 설명 영상이나 제품 소개 영상을 만들 때 씁니다."
+   },
+   {
     "repo": "yikart/AiToEarn",
     "url": "https://github.com/yikart/AiToEarn",
-    "stars": 30295,
-    "d1": 391,
-    "d7": 1041,
-    "d30": 1948,
+    "stars": 30310,
+    "d1": 406,
+    "d7": 1056,
+    "d30": 1963,
     "pct7": 3.6,
     "accel": "up",
     "spark": [
@@ -606,9 +606,9 @@
      29468,
      29571,
      29904,
-     30295
+     30310
     ],
-    "forks": 5160,
+    "forks": 5161,
     "issues": 7,
     "pushedAt": "2026-12-18T06:05:24Z",
     "createdAt": "2025-02-24T08:03:24Z",
@@ -624,10 +624,10 @@
    {
     "repo": "pbakaus/impeccable",
     "url": "https://github.com/pbakaus/impeccable",
-    "stars": 128139,
-    "d1": 371,
-    "d7": 2541,
-    "d30": 15188,
+    "stars": 128161,
+    "d1": 393,
+    "d7": 2563,
+    "d30": 15210,
     "pct7": 2.0,
     "accel": "down",
     "spark": [
@@ -660,9 +660,9 @@
      127095,
      127366,
      127768,
-     128139
+     128161
     ],
-    "forks": 7824,
+    "forks": 7826,
     "issues": 80,
     "pushedAt": "2026-12-18T22:32:15Z",
     "createdAt": "2025-11-16T01:52:04Z",
@@ -678,11 +678,11 @@
    {
     "repo": "blader/humanizer",
     "url": "https://github.com/blader/humanizer",
-    "stars": 82171,
-    "d1": 325,
-    "d7": 2428,
-    "d30": 11319,
-    "pct7": 3.0,
+    "stars": 82180,
+    "d1": 334,
+    "d7": 2437,
+    "d30": 11328,
+    "pct7": 3.1,
     "accel": "flat",
     "spark": [
      71294,
@@ -714,7 +714,7 @@
      81260,
      81500,
      81846,
-     82171
+     82180
     ],
     "forks": 6542,
     "issues": 6,
@@ -732,10 +732,10 @@
    {
     "repo": "JuneYaooo/rea-video",
     "url": "https://github.com/JuneYaooo/rea-video",
-    "stars": 20166,
-    "d1": 290,
-    "d7": 1832,
-    "d30": 9440,
+    "stars": 20172,
+    "d1": 296,
+    "d7": 1838,
+    "d30": 9446,
     "pct7": 10.0,
     "accel": "flat",
     "spark": [
@@ -768,9 +768,9 @@
      19491,
      19662,
      19876,
-     20166
+     20172
     ],
-    "forks": 2849,
+    "forks": 2850,
     "issues": 6,
     "pushedAt": "2026-12-17T15:21:43Z",
     "createdAt": "2026-10-29T16:15:01Z",
@@ -786,10 +786,10 @@
    {
     "repo": "tt-a1i/archify",
     "url": "https://github.com/tt-a1i/archify",
-    "stars": 112145,
-    "d1": 276,
-    "d7": 3822,
-    "d30": 14370,
+    "stars": 112157,
+    "d1": 288,
+    "d7": 3834,
+    "d30": 14382,
     "pct7": 3.5,
     "accel": "flat",
     "spark": [
@@ -822,10 +822,10 @@
      111201,
      111492,
      111869,
-     112145
+     112157
     ],
     "forks": 7689,
-    "issues": 389,
+    "issues": 390,
     "pushedAt": "2026-12-18T19:22:02Z",
     "createdAt": "2026-04-15T05:27:37Z",
     "stale": false,
@@ -842,9 +842,9 @@
    {
     "repo": "heygen-com/hyperframes",
     "url": "https://github.com/heygen-com/hyperframes",
-    "stars": 110127,
-    "d1": 498,
-    "d7": 11229,
+    "stars": 110150,
+    "d1": 521,
+    "d7": 11252,
     "d30": null,
     "pct7": 11.4,
     "accel": "up",
@@ -878,11 +878,11 @@
      107605,
      108637,
      109629,
-     110127
+     110150
     ],
-    "forks": 10260,
-    "issues": 268,
-    "pushedAt": "2026-12-18T23:06:09Z",
+    "forks": 10262,
+    "issues": 270,
+    "pushedAt": "2026-12-19T00:22:53Z",
     "createdAt": "2026-03-10T01:51:06Z",
     "stale": false,
     "suspect": false,
@@ -896,10 +896,10 @@
    {
     "repo": "morluto/rea",
     "url": "https://github.com/morluto/rea",
-    "stars": 503947,
-    "d1": 1029,
-    "d7": 6940,
-    "d30": 35533,
+    "stars": 503976,
+    "d1": 1058,
+    "d7": 6969,
+    "d30": 35562,
     "pct7": 1.4,
     "accel": "flat",
     "spark": [
@@ -932,11 +932,11 @@
      501091,
      501843,
      502918,
-     503947
+     503976
     ],
-    "forks": 120540,
-    "issues": 1081,
-    "pushedAt": "2026-12-18T23:06:22Z",
+    "forks": 120547,
+    "issues": 1074,
+    "pushedAt": "2026-12-19T00:25:25Z",
     "createdAt": "2026-04-14T00:51:32Z",
     "stale": false,
     "suspect": false,
@@ -950,10 +950,10 @@
    {
     "repo": "DietrichGebert/ponytail",
     "url": "https://github.com/DietrichGebert/ponytail",
-    "stars": 216004,
-    "d1": 589,
-    "d7": 6141,
-    "d30": 21907,
+    "stars": 216025,
+    "d1": 610,
+    "d7": 6162,
+    "d30": 21928,
     "pct7": 2.9,
     "accel": "flat",
     "spark": [
@@ -986,10 +986,10 @@
      214263,
      214753,
      215415,
-     216004
+     216025
     ],
-    "forks": 12692,
-    "issues": 427,
+    "forks": 12695,
+    "issues": 428,
     "pushedAt": "2026-12-14T17:44:57Z",
     "createdAt": "2026-06-12T00:52:37Z",
     "stale": false,
@@ -1004,10 +1004,10 @@
    {
     "repo": "tt-a1i/archify",
     "url": "https://github.com/tt-a1i/archify",
-    "stars": 112145,
-    "d1": 276,
-    "d7": 3822,
-    "d30": 14370,
+    "stars": 112157,
+    "d1": 288,
+    "d7": 3834,
+    "d30": 14382,
     "pct7": 3.5,
     "accel": "flat",
     "spark": [
@@ -1040,10 +1040,10 @@
      111201,
      111492,
      111869,
-     112145
+     112157
     ],
     "forks": 7689,
-    "issues": 389,
+    "issues": 390,
     "pushedAt": "2026-12-18T19:22:02Z",
     "createdAt": "2026-04-15T05:27:37Z",
     "stale": false,
@@ -1058,10 +1058,10 @@
    {
     "repo": "pbakaus/impeccable",
     "url": "https://github.com/pbakaus/impeccable",
-    "stars": 128139,
-    "d1": 371,
-    "d7": 2541,
-    "d30": 15188,
+    "stars": 128161,
+    "d1": 393,
+    "d7": 2563,
+    "d30": 15210,
     "pct7": 2.0,
     "accel": "down",
     "spark": [
@@ -1094,9 +1094,9 @@
      127095,
      127366,
      127768,
-     128139
+     128161
     ],
-    "forks": 7824,
+    "forks": 7826,
     "issues": 80,
     "pushedAt": "2026-12-18T22:32:15Z",
     "createdAt": "2025-11-16T01:52:04Z",
@@ -1112,10 +1112,10 @@
    {
     "repo": "Leonxlnx/taste-skill",
     "url": "https://github.com/Leonxlnx/taste-skill",
-    "stars": 131001,
-    "d1": 610,
-    "d7": 2481,
-    "d30": 12527,
+    "stars": 131017,
+    "d1": 626,
+    "d7": 2497,
+    "d30": 12543,
     "pct7": 1.9,
     "accel": "flat",
     "spark": [
@@ -1148,11 +1148,11 @@
      129793,
      130018,
      130391,
-     131001
+     131017
     ],
-    "forks": 8888,
+    "forks": 8893,
     "issues": 32,
-    "pushedAt": "2026-12-18T22:58:01Z",
+    "pushedAt": "2026-12-19T00:14:19Z",
     "createdAt": "2026-02-19T21:44:05Z",
     "stale": false,
     "suspect": false,
@@ -1166,11 +1166,11 @@
    {
     "repo": "blader/humanizer",
     "url": "https://github.com/blader/humanizer",
-    "stars": 82171,
-    "d1": 325,
-    "d7": 2428,
-    "d30": 11319,
-    "pct7": 3.0,
+    "stars": 82180,
+    "d1": 334,
+    "d7": 2437,
+    "d30": 11328,
+    "pct7": 3.1,
     "accel": "flat",
     "spark": [
      71294,
@@ -1202,7 +1202,7 @@
      81260,
      81500,
      81846,
-     82171
+     82180
     ],
     "forks": 6542,
     "issues": 6,
@@ -1220,10 +1220,10 @@
    {
     "repo": "anthropics/skills",
     "url": "https://github.com/anthropics/skills",
-    "stars": 209479,
-    "d1": 402,
-    "d7": 2245,
-    "d30": 12236,
+    "stars": 209510,
+    "d1": 433,
+    "d7": 2276,
+    "d30": 12267,
     "pct7": 1.1,
     "accel": "flat",
     "spark": [
@@ -1256,9 +1256,9 @@
      208561,
      208752,
      209077,
-     209479
+     209510
     ],
-    "forks": 24521,
+    "forks": 24529,
     "issues": 1642,
     "pushedAt": "2026-12-17T21:38:31Z",
     "createdAt": "2025-09-22T15:53:31Z",
@@ -1272,12 +1272,66 @@
     "easy": "Claude가 특정 작업을 잘하도록 지침과 파일을 묶어 둔 '스킬'의 공식 예시 모음입니다. 우리 팀용 스킬을 만들 때 기본 형식을 참고하기 좋습니다."
    },
    {
+    "repo": "Leonxlnx/cinetic",
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "stars": 4009,
+    "d1": 992,
+    "d7": 2195,
+    "d30": 2724,
+    "pct7": 121.0,
+    "accel": "up",
+    "spark": [
+     1302,
+     1323,
+     1343,
+     1355,
+     1373,
+     1381,
+     1395,
+     1403,
+     1406,
+     1419,
+     1513,
+     1595,
+     null,
+     1652,
+     1686,
+     1691,
+     1706,
+     1717,
+     1732,
+     1740,
+     1750,
+     1784,
+     1814,
+     1833,
+     1856,
+     1887,
+     1903,
+     2315,
+     3017,
+     4009
+    ],
+    "forks": 274,
+    "issues": 10,
+    "pushedAt": "2026-12-16T16:54:37Z",
+    "createdAt": "2026-09-28T22:57:22Z",
+    "stale": false,
+    "suspect": false,
+    "tags": [
+     "agent-skills"
+    ],
+    "lang": "TypeScript",
+    "description": "코딩 에이전트로 코드 기반 시네마틱 런치 영상을 만드는 스킬",
+    "easy": "Cinetic은 코딩 에이전트에게 영상 기획을 맡기면 대본 작성, 애니메이션, 음악 컷 편집, 출력 검수까지 도와주는 모션 디자인 스킬입니다. 제품 출시나 기능 소개 영상을 만들 때 쓰며, 영상과 함께 수정 가능한 코드(Remotion 기반)도 받습니다."
+   },
+   {
     "repo": "lemomo-ai/lemo-opuscar",
     "url": "https://github.com/lemomo-ai/lemo-opuscar",
-    "stars": 30861,
-    "d1": 253,
-    "d7": 2174,
-    "d30": 12503,
+    "stars": 30866,
+    "d1": 258,
+    "d7": 2179,
+    "d30": 12508,
     "pct7": 7.6,
     "accel": "down",
     "spark": [
@@ -1310,9 +1364,9 @@
      30157,
      30358,
      30608,
-     30861
+     30866
     ],
-    "forks": 4120,
+    "forks": 4121,
     "issues": 4,
     "pushedAt": "2026-11-26T09:48:06Z",
     "createdAt": "2026-09-26T10:10:41Z",
@@ -1326,65 +1380,11 @@
     "easy": "Claude Code에서 스타일을 고르면, 영상 생성 모델 없이 코드만으로 짧은 영화를 만들어 주는 스타일 프롬프트 모음입니다. 제품 소개나 설명 영상처럼 일정한 분위기의 영상을 빠르게 만들고 싶을 때 씁니다."
    },
    {
-    "repo": "Leonxlnx/cinetic",
-    "url": "https://github.com/Leonxlnx/cinetic",
-    "stars": 3956,
-    "d1": 939,
-    "d7": 2142,
-    "d30": 2671,
-    "pct7": 118.1,
-    "accel": "up",
-    "spark": [
-     1302,
-     1323,
-     1343,
-     1355,
-     1373,
-     1381,
-     1395,
-     1403,
-     1406,
-     1419,
-     1513,
-     1595,
-     null,
-     1652,
-     1686,
-     1691,
-     1706,
-     1717,
-     1732,
-     1740,
-     1750,
-     1784,
-     1814,
-     1833,
-     1856,
-     1887,
-     1903,
-     2315,
-     3017,
-     3956
-    ],
-    "forks": 270,
-    "issues": 10,
-    "pushedAt": "2026-12-16T16:54:37Z",
-    "createdAt": "2026-09-28T22:57:22Z",
-    "stale": false,
-    "suspect": false,
-    "tags": [
-     "agent-skills"
-    ],
-    "lang": "TypeScript",
-    "description": "코딩 에이전트로 코드 기반 시네마틱 런치 영상을 만드는 스킬",
-    "easy": "Cinetic은 코딩 에이전트에게 영상 기획을 맡기면 대본 작성, 애니메이션, 음악 컷 편집, 출력 검수까지 도와주는 모션 디자인 스킬입니다. 제품 출시나 기능 소개 영상을 만들 때 쓰며, 영상과 함께 수정 가능한 코드(Remotion 기반)도 받습니다."
-   },
-   {
     "repo": "mvanhorn/last30days-skill",
     "url": "https://github.com/mvanhorn/last30days-skill",
-    "stars": 85646,
-    "d1": 272,
-    "d7": 1975,
+    "stars": 85661,
+    "d1": 287,
+    "d7": 1990,
     "d30": null,
     "pct7": 2.4,
     "accel": "down",
@@ -1418,10 +1418,10 @@
      84905,
      85097,
      85374,
-     85646
+     85661
     ],
-    "forks": 7750,
-    "issues": 60,
+    "forks": 7752,
+    "issues": 61,
     "pushedAt": "2026-12-18T11:49:47Z",
     "createdAt": "2026-01-23T20:37:37Z",
     "stale": false,
@@ -1436,10 +1436,10 @@
    {
     "repo": "JuneYaooo/rea-video",
     "url": "https://github.com/JuneYaooo/rea-video",
-    "stars": 20166,
-    "d1": 290,
-    "d7": 1832,
-    "d30": 9440,
+    "stars": 20172,
+    "d1": 296,
+    "d7": 1838,
+    "d30": 9446,
     "pct7": 10.0,
     "accel": "flat",
     "spark": [
@@ -1472,9 +1472,9 @@
      19491,
      19662,
      19876,
-     20166
+     20172
     ],
-    "forks": 2849,
+    "forks": 2850,
     "issues": 6,
     "pushedAt": "2026-12-17T15:21:43Z",
     "createdAt": "2026-10-29T16:15:01Z",
@@ -1490,11 +1490,11 @@
    {
     "repo": "emilkowalski/skills",
     "url": "https://github.com/emilkowalski/skills",
-    "stars": 66629,
-    "d1": 256,
-    "d7": 1779,
-    "d30": 8622,
-    "pct7": 2.7,
+    "stars": 66636,
+    "d1": 263,
+    "d7": 1786,
+    "d30": 8629,
+    "pct7": 2.8,
     "accel": "flat",
     "spark": [
      58198,
@@ -1526,9 +1526,9 @@
      65843,
      66098,
      66373,
-     66629
+     66636
     ],
-    "forks": 4048,
+    "forks": 4049,
     "issues": 9,
     "pushedAt": "2026-12-17T15:15:45Z",
     "createdAt": "2026-03-16T13:52:31Z",
@@ -1544,10 +1544,10 @@
    {
     "repo": "paperclipai/paperclip",
     "url": "https://github.com/paperclipai/paperclip",
-    "stars": 122930,
-    "d1": 221,
-    "d7": 1699,
-    "d30": 8108,
+    "stars": 122938,
+    "d1": 229,
+    "d7": 1707,
+    "d30": 8116,
     "pct7": 1.4,
     "accel": "flat",
     "spark": [
@@ -1580,11 +1580,11 @@
      122275,
      122446,
      122709,
-     122930
+     122938
     ],
-    "forks": 20536,
-    "issues": 6872,
-    "pushedAt": "2026-12-18T23:07:53Z",
+    "forks": 20538,
+    "issues": 6868,
+    "pushedAt": "2026-12-19T00:24:47Z",
     "createdAt": "2026-03-02T15:01:51Z",
     "stale": false,
     "suspect": false,
@@ -1598,10 +1598,10 @@
    {
     "repo": "gamedev-skills/awesome-gamedev-agent-skills",
     "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
-    "stars": 16392,
-    "d1": 253,
-    "d7": 1606,
-    "d30": 6922,
+    "stars": 16403,
+    "d1": 264,
+    "d7": 1617,
+    "d30": 6933,
     "pct7": 10.9,
     "accel": "flat",
     "spark": [
@@ -1634,9 +1634,9 @@
      15620,
      15863,
      16139,
-     16392
+     16403
     ],
-    "forks": 1738,
+    "forks": 1739,
     "issues": 21,
     "pushedAt": "2026-12-18T08:31:27Z",
     "createdAt": "2026-06-24T07:18:39Z",
@@ -1708,11 +1708,11 @@
    {
     "repo": "SparkofSpike/Brain4Agent",
     "url": "https://github.com/SparkofSpike/Brain4Agent",
-    "stars": 466,
-    "d1": 30,
-    "d7": 255,
-    "d30": 289,
-    "pct7": 120.9,
+    "stars": 468,
+    "d1": 32,
+    "d7": 257,
+    "d30": 291,
+    "pct7": 121.8,
     "accel": "up",
     "spark": [
      181,
@@ -1744,7 +1744,7 @@
      386,
      406,
      436,
-     466
+     468
     ],
     "forks": 26,
     "issues": 1,
@@ -1762,11 +1762,11 @@
    {
     "repo": "Leonxlnx/cinetic",
     "url": "https://github.com/Leonxlnx/cinetic",
-    "stars": 3956,
-    "d1": 939,
-    "d7": 2142,
-    "d30": 2671,
-    "pct7": 118.1,
+    "stars": 4009,
+    "d1": 992,
+    "d7": 2195,
+    "d30": 2724,
+    "pct7": 121.0,
     "accel": "up",
     "spark": [
      1302,
@@ -1798,9 +1798,9 @@
      1903,
      2315,
      3017,
-     3956
+     4009
     ],
-    "forks": 270,
+    "forks": 274,
     "issues": 10,
     "pushedAt": "2026-12-16T16:54:37Z",
     "createdAt": "2026-09-28T22:57:22Z",
@@ -1854,7 +1854,7 @@
      199,
      207
     ],
-    "forks": 56,
+    "forks": 57,
     "issues": 7,
     "pushedAt": "2026-12-12T21:11:56Z",
     "createdAt": "2026-11-29T16:43:45Z",
@@ -1870,11 +1870,11 @@
    {
     "repo": "Jaksenc/icon-design",
     "url": "https://github.com/Jaksenc/icon-design",
-    "stars": 997,
-    "d1": 29,
-    "d7": 487,
-    "d30": 997,
-    "pct7": 95.5,
+    "stars": 999,
+    "d1": 31,
+    "d7": 489,
+    "d30": 999,
+    "pct7": 95.9,
     "accel": "flat",
     "spark": [
      0,
@@ -1906,7 +1906,7 @@
      888,
      907,
      968,
-     997
+     999
     ],
     "forks": 53,
     "issues": 2,
@@ -1924,11 +1924,11 @@
    {
     "repo": "Richard5087/taste-atlas",
     "url": "https://github.com/Richard5087/taste-atlas",
-    "stars": 195,
-    "d1": 11,
-    "d7": 85,
-    "d30": 195,
-    "pct7": 77.3,
+    "stars": 197,
+    "d1": 13,
+    "d7": 87,
+    "d30": 197,
+    "pct7": 79.1,
     "accel": null,
     "spark": [
      0,
@@ -1960,7 +1960,7 @@
      157,
      167,
      184,
-     195
+     197
     ],
     "forks": 11,
     "issues": 0,
@@ -1978,11 +1978,11 @@
    {
     "repo": "komako-workshop/stringers",
     "url": "https://github.com/komako-workshop/stringers",
-    "stars": 1717,
-    "d1": 174,
-    "d7": 738,
+    "stars": 1718,
+    "d1": 175,
+    "d7": 739,
     "d30": null,
-    "pct7": 75.4,
+    "pct7": 75.5,
     "accel": null,
     "spark": [
      null,
@@ -2014,7 +2014,7 @@
      1413,
      1465,
      1543,
-     1717
+     1718
     ],
     "forks": 145,
     "issues": 4,
@@ -2086,11 +2086,11 @@
    {
     "repo": "Jonnyhlkw/muse-xkit",
     "url": "https://github.com/Jonnyhlkw/muse-xkit",
-    "stars": 519,
-    "d1": 32,
-    "d7": 210,
-    "d30": 519,
-    "pct7": 68.0,
+    "stars": 522,
+    "d1": 35,
+    "d7": 213,
+    "d30": 522,
+    "pct7": 68.9,
     "accel": "down",
     "spark": [
      0,
@@ -2122,7 +2122,7 @@
      383,
      411,
      487,
-     519
+     522
     ],
     "forks": 58,
     "issues": 1,
@@ -2140,11 +2140,11 @@
    {
     "repo": "brianlee0113/hire-your-mck",
     "url": "https://github.com/brianlee0113/hire-your-mck",
-    "stars": 1722,
-    "d1": 166,
-    "d7": 548,
+    "stars": 1733,
+    "d1": 177,
+    "d7": 559,
     "d30": null,
-    "pct7": 46.7,
+    "pct7": 47.6,
     "accel": null,
     "spark": [
      null,
@@ -2176,7 +2176,7 @@
      1427,
      1491,
      1556,
-     1722
+     1733
     ],
     "forks": 240,
     "issues": 1,
@@ -2194,11 +2194,11 @@
    {
     "repo": "mankidev/antialgorithm",
     "url": "https://github.com/mankidev/antialgorithm",
-    "stars": 1789,
-    "d1": 173,
-    "d7": 433,
+    "stars": 1794,
+    "d1": 178,
+    "d7": 438,
     "d30": null,
-    "pct7": 31.9,
+    "pct7": 32.3,
     "accel": "up",
     "spark": [
      null,
@@ -2230,7 +2230,7 @@
      1495,
      1551,
      1616,
-     1789
+     1794
     ],
     "forks": 112,
     "issues": 0,
@@ -2248,11 +2248,11 @@
    {
     "repo": "blotato/contentskills",
     "url": "https://github.com/blotato/contentskills",
-    "stars": 900,
-    "d1": 21,
-    "d7": 216,
-    "d30": 900,
-    "pct7": 31.6,
+    "stars": 903,
+    "d1": 24,
+    "d7": 219,
+    "d30": 903,
+    "pct7": 32.0,
     "accel": "flat",
     "spark": [
      0,
@@ -2284,11 +2284,11 @@
      841,
      855,
      879,
-     900
+     903
     ],
     "forks": 223,
-    "issues": 13,
-    "pushedAt": "2026-12-18T05:27:54Z",
+    "issues": 14,
+    "pushedAt": "2026-12-18T23:53:17Z",
     "createdAt": "2026-11-21T17:15:13Z",
     "stale": false,
     "suspect": false,
@@ -2302,11 +2302,11 @@
    {
     "repo": "Misakago/langcore-live2d-studio",
     "url": "https://github.com/Misakago/langcore-live2d-studio",
-    "stars": 3650,
-    "d1": 40,
-    "d7": 866,
-    "d30": 3650,
-    "pct7": 31.1,
+    "stars": 3652,
+    "d1": 42,
+    "d7": 868,
+    "d30": 3652,
+    "pct7": 31.2,
     "accel": "down",
     "spark": [
      0,
@@ -2338,7 +2338,7 @@
      3484,
      3540,
      3610,
-     3650
+     3652
     ],
     "forks": 422,
     "issues": 81,
@@ -2356,11 +2356,11 @@
    {
     "repo": "everyinfra/seo-skills",
     "url": "https://github.com/everyinfra/seo-skills",
-    "stars": 1761,
-    "d1": 70,
-    "d7": 393,
+    "stars": 1763,
+    "d1": 72,
+    "d7": 395,
     "d30": null,
-    "pct7": 28.7,
+    "pct7": 28.9,
     "accel": "flat",
     "spark": [
      null,
@@ -2392,7 +2392,7 @@
      1617,
      1639,
      1691,
-     1761
+     1763
     ],
     "forks": 17,
     "issues": 2,
@@ -2410,11 +2410,11 @@
    {
     "repo": "erkamyaman/unslop-anything",
     "url": "https://github.com/erkamyaman/unslop-anything",
-    "stars": 4568,
-    "d1": 68,
-    "d7": 936,
+    "stars": 4573,
+    "d1": 73,
+    "d7": 941,
     "d30": null,
-    "pct7": 25.8,
+    "pct7": 25.9,
     "accel": "up",
     "spark": [
      null,
@@ -2446,7 +2446,7 @@
      3968,
      4183,
      4500,
-     4568
+     4573
     ],
     "forks": 408,
     "issues": 25,
@@ -2466,11 +2466,11 @@
    {
     "repo": "Misakago/langcore-live2d-studio",
     "url": "https://github.com/Misakago/langcore-live2d-studio",
-    "stars": 3650,
-    "d1": 40,
-    "d7": 866,
-    "d30": 3650,
-    "pct7": 31.1,
+    "stars": 3652,
+    "d1": 42,
+    "d7": 868,
+    "d30": 3652,
+    "pct7": 31.2,
     "accel": "down",
     "spark": [
      0,
@@ -2502,7 +2502,7 @@
      3484,
      3540,
      3610,
-     3650
+     3652
     ],
     "forks": 422,
     "issues": 81,
@@ -2521,10 +2521,10 @@
    {
     "repo": "doorlessai/explainer-video",
     "url": "https://github.com/doorlessai/explainer-video",
-    "stars": 3607,
-    "d1": 415,
+    "stars": 3619,
+    "d1": 427,
     "d7": null,
-    "d30": 3607,
+    "d30": 3619,
     "pct7": null,
     "accel": null,
     "spark": [
@@ -2557,9 +2557,9 @@
      2190,
      2713,
      3192,
-     3607
+     3619
     ],
-    "forks": 543,
+    "forks": 546,
     "issues": 1,
     "pushedAt": "2026-12-18T05:23:44Z",
     "createdAt": "2026-12-06T11:32:02Z",
@@ -2576,10 +2576,10 @@
    {
     "repo": "nexu-io/opentv",
     "url": "https://github.com/nexu-io/opentv",
-    "stars": 1458,
-    "d1": 433,
-    "d7": 1458,
-    "d30": 1458,
+    "stars": 1466,
+    "d1": 441,
+    "d7": 1466,
+    "d30": 1466,
     "pct7": null,
     "accel": "up",
     "spark": [
@@ -2612,9 +2612,9 @@
      null,
      null,
      1025,
-     1458
+     1466
     ],
-    "forks": 300,
+    "forks": 302,
     "issues": 34,
     "pushedAt": "2026-12-18T18:42:50Z",
     "createdAt": "2026-12-14T16:35:31Z",
@@ -2686,10 +2686,10 @@
    {
     "repo": "O2eg/prompt-and-agent-engineering",
     "url": "https://github.com/O2eg/prompt-and-agent-engineering",
-    "stars": 1010,
-    "d1": 54,
+    "stars": 1015,
+    "d1": 59,
     "d7": null,
-    "d30": 1010,
+    "d30": 1015,
     "pct7": null,
     "accel": null,
     "spark": [
@@ -2722,7 +2722,7 @@
      804,
      866,
      956,
-     1010
+     1015
     ],
     "forks": 11,
     "issues": 0,
@@ -2741,11 +2741,11 @@
    {
     "repo": "Jaksenc/icon-design",
     "url": "https://github.com/Jaksenc/icon-design",
-    "stars": 997,
-    "d1": 29,
-    "d7": 487,
-    "d30": 997,
-    "pct7": 95.5,
+    "stars": 999,
+    "d1": 31,
+    "d7": 489,
+    "d30": 999,
+    "pct7": 95.9,
     "accel": "flat",
     "spark": [
      0,
@@ -2777,7 +2777,7 @@
      888,
      907,
      968,
-     997
+     999
     ],
     "forks": 53,
     "issues": 2,
@@ -2796,10 +2796,10 @@
    {
     "repo": "TiElixir/blender-anything",
     "url": "https://github.com/TiElixir/blender-anything",
-    "stars": 876,
-    "d1": 273,
-    "d7": 876,
-    "d30": 876,
+    "stars": 887,
+    "d1": 284,
+    "d7": 887,
+    "d30": 887,
     "pct7": null,
     "accel": "up",
     "spark": [
@@ -2832,9 +2832,9 @@
      null,
      265,
      603,
-     876
+     887
     ],
-    "forks": 65,
+    "forks": 67,
     "issues": 0,
     "pushedAt": "2026-12-18T18:14:00Z",
     "createdAt": "2026-12-16T12:56:18Z",
@@ -2851,10 +2851,10 @@
    {
     "repo": "flowith-ai/awesome-gpt-6.3-astra",
     "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
-    "stars": 729,
-    "d1": 80,
+    "stars": 730,
+    "d1": 81,
     "d7": null,
-    "d30": 729,
+    "d30": 730,
     "pct7": null,
     "accel": null,
     "spark": [
@@ -2887,7 +2887,7 @@
      434,
      524,
      649,
-     729
+     730
     ],
     "forks": 71,
     "issues": 6,
@@ -2961,11 +2961,11 @@
    {
     "repo": "Jonnyhlkw/muse-xkit",
     "url": "https://github.com/Jonnyhlkw/muse-xkit",
-    "stars": 519,
-    "d1": 32,
-    "d7": 210,
-    "d30": 519,
-    "pct7": 68.0,
+    "stars": 522,
+    "d1": 35,
+    "d7": 213,
+    "d30": 522,
+    "pct7": 68.9,
     "accel": "down",
     "spark": [
      0,
@@ -2997,7 +2997,7 @@
      383,
      411,
      487,
-     519
+     522
     ],
     "forks": 58,
     "issues": 1,
@@ -3016,10 +3016,10 @@
    {
     "repo": "Carm1ne6/quant-strategies",
     "url": "https://github.com/Carm1ne6/quant-strategies",
-    "stars": 376,
-    "d1": 34,
-    "d7": 348,
-    "d30": 376,
+    "stars": 377,
+    "d1": 35,
+    "d7": 349,
+    "d30": 377,
     "pct7": null,
     "accel": "up",
     "spark": [
@@ -3052,7 +3052,7 @@
      88,
      278,
      342,
-     376
+     377
     ],
     "forks": 64,
     "issues": 0,
@@ -3126,10 +3126,10 @@
    {
     "repo": "CharlieDreemur/Anyone3D",
     "url": "https://github.com/CharlieDreemur/Anyone3D",
-    "stars": 327,
-    "d1": 61,
-    "d7": 327,
-    "d30": 327,
+    "stars": 329,
+    "d1": 63,
+    "d7": 329,
+    "d30": 329,
     "pct7": null,
     "accel": "up",
     "spark": [
@@ -3162,7 +3162,7 @@
      166,
      219,
      266,
-     327
+     329
     ],
     "forks": 34,
     "issues": 0,
@@ -3840,10 +3840,10 @@
    {
     "repo": "morluto/rea",
     "url": "https://github.com/morluto/rea",
-    "stars": 503947,
-    "d1": 1029,
-    "d7": 6940,
-    "d30": 35533,
+    "stars": 503976,
+    "d1": 1058,
+    "d7": 6969,
+    "d30": 35562,
     "pct7": 1.4,
     "accel": "flat",
     "spark": [
@@ -3876,11 +3876,11 @@
      501091,
      501843,
      502918,
-     503947
+     503976
     ],
-    "forks": 120540,
-    "issues": 1081,
-    "pushedAt": "2026-12-18T23:06:22Z",
+    "forks": 120547,
+    "issues": 1074,
+    "pushedAt": "2026-12-19T00:25:25Z",
     "createdAt": "2026-04-14T00:51:32Z",
     "stale": false,
     "suspect": false,
@@ -3895,10 +3895,10 @@
    {
     "repo": "DietrichGebert/ponytail",
     "url": "https://github.com/DietrichGebert/ponytail",
-    "stars": 216004,
-    "d1": 589,
-    "d7": 6141,
-    "d30": 21907,
+    "stars": 216025,
+    "d1": 610,
+    "d7": 6162,
+    "d30": 21928,
     "pct7": 2.9,
     "accel": "flat",
     "spark": [
@@ -3931,10 +3931,10 @@
      214263,
      214753,
      215415,
-     216004
+     216025
     ],
-    "forks": 12692,
-    "issues": 427,
+    "forks": 12695,
+    "issues": 428,
     "pushedAt": "2026-12-14T17:44:57Z",
     "createdAt": "2026-06-12T00:52:37Z",
     "stale": false,
@@ -3950,10 +3950,10 @@
    {
     "repo": "anthropics/skills",
     "url": "https://github.com/anthropics/skills",
-    "stars": 209479,
-    "d1": 402,
-    "d7": 2245,
-    "d30": 12236,
+    "stars": 209510,
+    "d1": 433,
+    "d7": 2276,
+    "d30": 12267,
     "pct7": 1.1,
     "accel": "flat",
     "spark": [
@@ -3986,9 +3986,9 @@
      208561,
      208752,
      209077,
-     209479
+     209510
     ],
-    "forks": 24521,
+    "forks": 24529,
     "issues": 1642,
     "pushedAt": "2026-12-17T21:38:31Z",
     "createdAt": "2025-09-22T15:53:31Z",
@@ -4005,9 +4005,9 @@
    {
     "repo": "garrytan/gstack",
     "url": "https://github.com/garrytan/gstack",
-    "stars": 144854,
-    "d1": 189,
-    "d7": 1158,
+    "stars": 144863,
+    "d1": 198,
+    "d7": 1167,
     "d30": null,
     "pct7": 0.8,
     "accel": "flat",
@@ -4041,11 +4041,11 @@
      144277,
      144419,
      144665,
-     144854
+     144863
     ],
     "forks": 21472,
     "issues": 56,
-    "pushedAt": "2026-12-18T23:07:32Z",
+    "pushedAt": "2026-12-18T23:47:50Z",
     "createdAt": "2026-03-11T21:22:45Z",
     "stale": false,
     "suspect": false,
@@ -4060,10 +4060,10 @@
    {
     "repo": "Leonxlnx/taste-skill",
     "url": "https://github.com/Leonxlnx/taste-skill",
-    "stars": 131001,
-    "d1": 610,
-    "d7": 2481,
-    "d30": 12527,
+    "stars": 131017,
+    "d1": 626,
+    "d7": 2497,
+    "d30": 12543,
     "pct7": 1.9,
     "accel": "flat",
     "spark": [
@@ -4096,11 +4096,11 @@
      129793,
      130018,
      130391,
-     131001
+     131017
     ],
-    "forks": 8888,
+    "forks": 8893,
     "issues": 32,
-    "pushedAt": "2026-12-18T22:58:01Z",
+    "pushedAt": "2026-12-19T00:14:19Z",
     "createdAt": "2026-02-19T21:44:05Z",
     "stale": false,
     "suspect": false,
@@ -4115,10 +4115,10 @@
    {
     "repo": "pbakaus/impeccable",
     "url": "https://github.com/pbakaus/impeccable",
-    "stars": 128139,
-    "d1": 371,
-    "d7": 2541,
-    "d30": 15188,
+    "stars": 128161,
+    "d1": 393,
+    "d7": 2563,
+    "d30": 15210,
     "pct7": 2.0,
     "accel": "down",
     "spark": [
@@ -4151,9 +4151,9 @@
      127095,
      127366,
      127768,
-     128139
+     128161
     ],
-    "forks": 7824,
+    "forks": 7826,
     "issues": 80,
     "pushedAt": "2026-12-18T22:32:15Z",
     "createdAt": "2025-11-16T01:52:04Z",
@@ -4170,10 +4170,10 @@
    {
     "repo": "addyosmani/agent-skills",
     "url": "https://github.com/addyosmani/agent-skills",
-    "stars": 125639,
-    "d1": 148,
-    "d7": 1360,
-    "d30": 6677,
+    "stars": 125642,
+    "d1": 151,
+    "d7": 1363,
+    "d30": 6680,
     "pct7": 1.1,
     "accel": "flat",
     "spark": [
@@ -4206,7 +4206,7 @@
      125146,
      125319,
      125491,
-     125639
+     125642
     ],
     "forks": 13100,
     "issues": 143,
@@ -4225,10 +4225,10 @@
    {
     "repo": "paperclipai/paperclip",
     "url": "https://github.com/paperclipai/paperclip",
-    "stars": 122930,
-    "d1": 221,
-    "d7": 1699,
-    "d30": 8108,
+    "stars": 122938,
+    "d1": 229,
+    "d7": 1707,
+    "d30": 8116,
     "pct7": 1.4,
     "accel": "flat",
     "spark": [
@@ -4261,11 +4261,11 @@
      122275,
      122446,
      122709,
-     122930
+     122938
     ],
-    "forks": 20536,
-    "issues": 6872,
-    "pushedAt": "2026-12-18T23:07:53Z",
+    "forks": 20538,
+    "issues": 6868,
+    "pushedAt": "2026-12-19T00:24:47Z",
     "createdAt": "2026-03-02T15:01:51Z",
     "stale": false,
     "suspect": false,
@@ -4280,12 +4280,12 @@
    {
     "repo": "nexu-io/open-design",
     "url": "https://github.com/nexu-io/open-design",
-    "stars": 112724,
-    "d1": 110,
-    "d7": 710,
-    "d30": 4373,
+    "stars": 112728,
+    "d1": 114,
+    "d7": 714,
+    "d30": 4377,
     "pct7": 0.6,
-    "accel": "down",
+    "accel": "flat",
     "spark": [
      108533,
      108703,
@@ -4316,7 +4316,7 @@
      112404,
      112493,
      112614,
-     112724
+     112728
     ],
     "forks": 12642,
     "issues": 1647,
@@ -4335,10 +4335,10 @@
    {
     "repo": "tt-a1i/archify",
     "url": "https://github.com/tt-a1i/archify",
-    "stars": 112145,
-    "d1": 276,
-    "d7": 3822,
-    "d30": 14370,
+    "stars": 112157,
+    "d1": 288,
+    "d7": 3834,
+    "d30": 14382,
     "pct7": 3.5,
     "accel": "flat",
     "spark": [
@@ -4371,10 +4371,10 @@
      111201,
      111492,
      111869,
-     112145
+     112157
     ],
     "forks": 7689,
-    "issues": 389,
+    "issues": 390,
     "pushedAt": "2026-12-18T19:22:02Z",
     "createdAt": "2026-04-15T05:27:37Z",
     "stale": false,
@@ -4392,10 +4392,10 @@
    {
     "repo": "morluto/rea",
     "url": "https://github.com/morluto/rea",
-    "stars": 503947,
-    "d1": 1029,
-    "d7": 6940,
-    "d30": 35533,
+    "stars": 503976,
+    "d1": 1058,
+    "d7": 6969,
+    "d30": 35562,
     "pct7": 1.4,
     "accel": "flat",
     "spark": [
@@ -4428,11 +4428,11 @@
      501091,
      501843,
      502918,
-     503947
+     503976
     ],
-    "forks": 120540,
-    "issues": 1081,
-    "pushedAt": "2026-12-18T23:06:22Z",
+    "forks": 120547,
+    "issues": 1074,
+    "pushedAt": "2026-12-19T00:25:25Z",
     "createdAt": "2026-04-14T00:51:32Z",
     "stale": false,
     "suspect": false,
@@ -4447,10 +4447,10 @@
    {
     "repo": "DietrichGebert/ponytail",
     "url": "https://github.com/DietrichGebert/ponytail",
-    "stars": 216004,
-    "d1": 589,
-    "d7": 6141,
-    "d30": 21907,
+    "stars": 216025,
+    "d1": 610,
+    "d7": 6162,
+    "d30": 21928,
     "pct7": 2.9,
     "accel": "flat",
     "spark": [
@@ -4483,10 +4483,10 @@
      214263,
      214753,
      215415,
-     216004
+     216025
     ],
-    "forks": 12692,
-    "issues": 427,
+    "forks": 12695,
+    "issues": 428,
     "pushedAt": "2026-12-14T17:44:57Z",
     "createdAt": "2026-06-12T00:52:37Z",
     "stale": false,
@@ -4502,10 +4502,10 @@
    {
     "repo": "anthropics/skills",
     "url": "https://github.com/anthropics/skills",
-    "stars": 209479,
-    "d1": 402,
-    "d7": 2245,
-    "d30": 12236,
+    "stars": 209510,
+    "d1": 433,
+    "d7": 2276,
+    "d30": 12267,
     "pct7": 1.1,
     "accel": "flat",
     "spark": [
@@ -4538,9 +4538,9 @@
      208561,
      208752,
      209077,
-     209479
+     209510
     ],
-    "forks": 24521,
+    "forks": 24529,
     "issues": 1642,
     "pushedAt": "2026-12-17T21:38:31Z",
     "createdAt": "2025-09-22T15:53:31Z",
@@ -4557,10 +4557,10 @@
    {
     "repo": "opencv/opencv",
     "url": "https://github.com/opencv/opencv",
-    "stars": 92098,
-    "d1": 14,
-    "d7": 101,
-    "d30": 462,
+    "stars": 92099,
+    "d1": 15,
+    "d7": 102,
+    "d30": 463,
     "pct7": 0.1,
     "accel": "down",
     "spark": [
@@ -4593,9 +4593,9 @@
      92064,
      92067,
      92084,
-     92098
+     92099
     ],
-    "forks": 57175,
+    "forks": 57176,
     "issues": 2989,
     "pushedAt": "2026-12-18T16:06:00Z",
     "createdAt": "2012-07-19T09:40:17Z",
@@ -4612,10 +4612,10 @@
    {
     "repo": "roboflow/supervision",
     "url": "https://github.com/roboflow/supervision",
-    "stars": 52138,
-    "d1": 56,
-    "d7": 108,
-    "d30": 466,
+    "stars": 52139,
+    "d1": 57,
+    "d7": 109,
+    "d30": 467,
     "pct7": 0.2,
     "accel": "down",
     "spark": [
@@ -4648,11 +4648,11 @@
      52059,
      52062,
      52082,
-     52138
+     52139
     ],
-    "forks": 5028,
-    "issues": 63,
-    "pushedAt": "2026-12-18T22:04:25Z",
+    "forks": 5029,
+    "issues": 64,
+    "pushedAt": "2026-12-19T00:11:26Z",
     "createdAt": "2022-11-28T14:08:44Z",
     "stale": false,
     "suspect": false,
@@ -4888,10 +4888,10 @@
    {
     "repo": "pydicom/pydicom",
     "url": "https://github.com/pydicom/pydicom",
-    "stars": 2250,
-    "d1": 1,
-    "d7": 2,
-    "d30": 12,
+    "stars": 2251,
+    "d1": 2,
+    "d7": 3,
+    "d30": 13,
     "pct7": 0.1,
     "accel": "flat",
     "spark": [
@@ -4924,7 +4924,7 @@
      2249,
      2249,
      2249,
-     2250
+     2251
     ],
     "forks": 580,
     "issues": 50,
@@ -5396,17 +5396,6 @@
     "createdAt": "2025-07-09T17:00:00.000Z",
     "description": "의료 영상·텍스트를 다루는 27B 멀티모달 Gemma 3 모델",
     "easy": "X-ray, 병리, 안저, 피부 이미지와 글을 함께 이해하는 Google의 대형 의료 AI 모델입니다. 영상 판독문 생성이나 영상 기반 질의응답이 필요할 때 쓰며, DICOM에서 추출한 이미지를 넣어 PACS 보조 기능을 시험해 볼 수 있습니다."
-   },
-   {
-    "repo": "PleIAs/medibaguette-2b-chat",
-    "url": "https://huggingface.co/PleIAs/medibaguette-2b-chat",
-    "likes": 4,
-    "downloads": 107,
-    "trending": 4,
-    "task": "text-generation",
-    "createdAt": "2026-10-07T11:19:20.000Z",
-    "description": "의료 분야에 맞춘 20억 파라미터 영어 대화형 언어 모델",
-    "easy": "Qwen3.5 계열을 바탕으로 만든 의료 분야용 소형 대화 모델로, GRPO 방식으로 추론 능력을 높인 것으로 보입니다. 의료 관련 영어 질의응답이나 실험에 쓸 수 있습니다. 텍스트 모델이라 DICOM·PACS 영상 처리와는 직접 관련이 없고, 설명 문서가 비어 있어 자세한 사용법은 따로 확인해야 합니다."
    }
   ]
  }
