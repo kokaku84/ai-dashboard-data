@@ -2326,5 +2326,29 @@
   "easy": "의료 추론용 MedGemma 모델에서 거부 응답 기능을 abliteration 방식으로 제거한 비검열(uncensored) 버전입니다. 안전 필터를 우회해 제한 없이 답하게 만든 모델이라 의료 분야에서는 부정확하거나 위험한 답변이 나올 수 있어 업무용으로 쓰기 부적절합니다.",
   "exclude": true,
   "at": "2026-12-19"
+ },
+ "sickn33/agentic-awesome-skills": {
+  "description": "AI 코딩 에이전트용 재사용 스킬 3,800여 개 모음집",
+  "easy": "Claude Code, Codex, Cursor, Gemini CLI 같은 AI 코딩 에이전트에게 PR 리뷰나 DB 마이그레이션 계획 같은 작업 방법을 알려주는 SKILL.md 파일 모음입니다. 필요한 스킬을 카탈로그에서 찾아 설치해 쓰면 에이전트가 같은 방식으로 반복 작업을 처리합니다.",
+  "exclude": false,
+  "at": "2026-12-19"
+ },
+ "ndragun92/gamedev-craft": {
+  "description": "AI 에이전트용 게임 개발 스킬 20개와 교훈 60개",
+  "easy": "게임 개발 시 첫 플레이 데모 범위 잡기, 기능 구현, 문제 진단, 출시 전 리뷰를 돕는 Codex·Claude Code용 스킬 모음입니다. 직접 만든 브라우저 게임 두 개에서 얻은 리뷰 질문 60개는 에이전트 없이도 점검 목록으로 쓸 수 있습니다.",
+  "exclude": false,
+  "at": "2026-12-19"
+ },
+ "cayden970207/nb3-pixel-scene-craft": {
+  "description": "3D 그레이박스를 등각 픽셀 게임 씬으로 바꾸는 스킬",
+  "easy": "3D 그레이박스나 2D 구도를 선명하고 이음새 없는 2:1 등각 픽셀아트 게임 장면으로 만들도록 AI 에이전트를 돕는 스킬입니다. AI 이미지 생성으로 픽셀 게임 맵을 만들 때 흐림, 비율 왜곡, 가려짐 처리 문제를 줄이고 싶을 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-19"
+ },
+ "DanteboIz420/immersive-section-skill": {
+  "description": "이미지 한 장으로 3D 스크롤 웹 섹션을 만드는 스킬",
+  "easy": "참고 이미지 한 장과 대략적인 아이디어만 주면 AI가 스크롤에 따라 움직이는 3D 웹사이트 섹션을 만들어 주는 Claude·ChatGPT용 스킬입니다. 랜딩 페이지에 카메라가 움직이는 인상적인 연출을 넣고 싶을 때 쓰며, 프롬프트를 잘 쓰지 않아도 됩니다.",
+  "exclude": false,
+  "at": "2026-12-19"
  }
 }
