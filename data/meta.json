@@ -2350,5 +2350,17 @@
   "easy": "참고 이미지 한 장과 대략적인 아이디어만 주면 AI가 스크롤에 따라 움직이는 3D 웹사이트 섹션을 만들어 주는 Claude·ChatGPT용 스킬입니다. 랜딩 페이지에 카메라가 움직이는 인상적인 연출을 넣고 싶을 때 쓰며, 프롬프트를 잘 쓰지 않아도 됩니다.",
   "exclude": false,
   "at": "2026-12-19"
+ },
+ "AgriciDaniel/prompting-master-brain": {
+  "description": "Claude·Gemini·ChatGPT용 출처 기반 프롬프트 작성 지식베이스",
+  "easy": "Anthropic, Google, OpenAI의 공식 프롬프트 가이드를 쉬운 말로 정리한 플레이북, 템플릿, 평가 기준 모음입니다. 모델별로 프롬프트를 새로 쓰거나 다른 모델로 옮기거나 고칠 때 참고하며, AI 에이전트에 연결해 쓸 수도 있습니다.",
+  "exclude": false,
+  "at": "2026-12-20"
+ },
+ "bubu-brain-com/skills": {
+  "description": "BUBU Brain 메모리와 MCP 데이터용 에이전트 스킬 모음",
+  "easy": "AI 에이전트에게 기억 검색, 저장, 데이터 연동 방법을 알려 주는 SKILL.md 기반 스킬 패키지 모음입니다. 에이전트가 BUBU Brain 메모리나 BUBU DATA를 MCP로 다뤄야 할 때 설치해 쓰며, 사용하려면 BUBU Brain 접근 권한이 필요합니다.",
+  "exclude": false,
+  "at": "2026-12-20"
  }
 }
