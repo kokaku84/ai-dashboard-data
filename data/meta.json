@@ -2458,5 +2458,35 @@
   "easy": "Image Line Gross Beat는 엔벨로프를 그려서 오디오를 멈추고, 반복하고, 거꾸로 재생하는 Windows용 효과 플러그인입니다. 비트메이킹 중 스터터나 테이프 스톱 같은 효과를 넣을 때 쓰며, 이 저장소는 코드보다 설치·사용 안내 문서 성격이 강하니 설치 파일은 공식 배포처에서 받으세요.",
   "exclude": false,
   "at": "2026-12-24"
+ },
+ "doorlessai/stickman-video-director": {
+  "description": "대본으로 스틱맨 애니메이션 영상을 만드는 AI 에이전트 스킬",
+  "easy": "Claude Code나 Codex 같은 AI 에이전트에 메시지를 보내면 대본, 음성 해설, 자막, 효과음이 들어간 스틱맨 영상을 만들어 주는 스킬입니다. 얼굴 없는 유튜브·쇼츠·틱톡 영상을 빠르게 만들고 싶을 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-24"
+ },
+ "derekozcan64/itk-snap": {
+  "description": "3D 의료영상에서 해부학 구조를 분할하는 ITK-SNAP 소개 저장소",
+  "easy": "MRI·CT 같은 3D 의료영상을 불러와 수동으로 그리거나 자동 윤곽 도구로 장기·병변 영역을 분할하는 ITK-SNAP을 설명하는 저장소입니다. NIfTI와 DICOM 시리즈를 지원해 DICOM·PACS 개발팀이 영상 분할을 확인할 때 참고할 만합니다. 다만 공식 프로젝트가 아닌 것으로 보이니 설치 파일은 공식 사이트에서 받는 편이 안전합니다.",
+  "exclude": false,
+  "at": "2026-12-24"
+ },
+ "ClientBlue553/camera-bits-photo-mechanic": {
+  "description": "RAW 미리보기와 IPTC 편집을 지원하는 Photo Mechanic 소개",
+  "easy": "카메라 카드의 사진을 가져와 RAW를 빠르게 훑어보고, 메타데이터 입력, 선별, 내보내기를 한 번에 하는 Photo Mechanic 사용 안내 저장소입니다. 사진가나 보도 편집자가 많은 사진을 빠르게 정리할 때 씁니다. 공식 저장소가 아닌 것으로 보이니 설치 파일은 공식 사이트에서 받는 편이 안전합니다.",
+  "exclude": false,
+  "at": "2026-12-24"
+ },
+ "xingrui7878-crypto/LokoSpace-AI-Desktop": {
+  "description": "여러 AI 에이전트가 협업하는 데스크톱 워크스페이스와 플러그인 틀",
+  "easy": "Claude Code, Codex, DeepSeek 같은 AI 에이전트를 그룹 채팅처럼 함께 쓰고, 업무 절차(SOP)를 AI 플러그인으로 만들어 배포·판매할 수 있게 하는 데스크톱 앱입니다. 현장 전문 지식을 AI 제품으로 포장해 고객에게 제공하고 싶을 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-24"
+ },
+ "Prior-Labs/tabpfn_2_5": {
+  "description": "표 형식 데이터 분류용 사전학습 모델 TabPFN 2.5",
+  "easy": "엑셀이나 DB 표 같은 정형 데이터를 분류하는 사전학습 AI 모델 TabPFN 2.5 관련 저장소입니다. 화학, 금융, 의료 등 여러 분야의 표 데이터를 별도 학습 없이 빠르게 예측해 보고 싶을 때 씁니다. 설명이 거의 없어 자세한 사용법은 확인이 필요합니다.",
+  "exclude": false,
+  "at": "2026-12-24"
  }
 }
