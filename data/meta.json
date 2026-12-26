@@ -2524,5 +2524,35 @@
   "easy": "카자흐어와 러시아어가 섞인 의료 분야 음성을 글로 바꿔 주는 음성 인식 모델입니다. 진료 대화나 의료 음성 기록을 자동으로 받아 적고 싶을 때 쓰며, 의료 소프트웨어 팀이 음성 입력 기능을 고민할 때 참고할 만합니다.",
   "exclude": false,
   "at": "2026-12-25"
+ },
+ "Somiona/OpenVibeModel": {
+  "description": "AI 코딩 에이전트로 Blender 쿼드메시 캐릭터를 만드는 스킬 모음",
+  "easy": "Claude Code, Codex, Cursor 같은 AI 에이전트가 Blender에서 편집하기 쉬운 3D 캐릭터 모델을 만들도록 돕는 19개 워크플로 스킬 모음입니다. npx skills로 설치하며, 2D 설정 이미지를 바탕으로 캐릭터 모델링을 AI와 함께 진행할 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-26"
+ },
+ "gao-jason5/image-line-fruity-love-philter": {
+  "description": "Fruity Love Philter 멀티밴드 필터 플러그인을 소개하는 저장소",
+  "easy": "밴드별 엔벨로프, LFO, 디스토션을 쓰는 Windows용 오디오 필터 플러그인을 소개한다는 저장소입니다. 다만 토픽은 이미지 도구로 되어 있고 README는 사용자 인터뷰 형식의 홍보문에 설치 유도 링크가 있어, 실제 코드와 내용을 신뢰하기 어려우니 설치 전에 주의해야 합니다.",
+  "exclude": false,
+  "at": "2026-12-26"
+ },
+ "Mariowatson09/marvin-ai": {
+  "description": "일상 언어 명령으로 Windows 작업을 자동화한다는 어시스턴트",
+  "easy": "평범한 문장으로 요청하면 클릭과 키 입력 단계로 바꿔 실행해 준다고 소개하는 Windows용 AI 어시스턴트입니다. 보고서 정리나 파일 정리 같은 반복 업무 자동화에 쓰는 도구라고 하지만, README가 홍보성 인터뷰 형식이고 설치 안내 링크가 중심이라 출처 확인이 필요합니다.",
+  "exclude": false,
+  "at": "2026-12-26"
+ },
+ "Krishnaaslan/image-line-fruity-granulizer": {
+  "description": "샘플을 잘게 쪼개 소리를 만드는 Fruity Granulizer 소개",
+  "easy": "녹음된 소리를 아주 짧은 조각(그레인)으로 나눠 패드나 질감 있는 사운드를 만드는 Windows용 그래뉼러 신스 플러그인을 소개하는 저장소입니다. 하지만 토픽이 이미지 도구 위주이고 README가 홍보성 인터뷰에 원클릭 설치 유도 문구라서, 실제 내용은 신뢰하기 어려우니 주의해야 합니다.",
+  "exclude": false,
+  "at": "2026-12-26"
+ },
+ "MentX-MedAI/MentX-MedGround-9B": {
+  "description": "영상 속 병변 위치를 찾는 9B 의료 멀티모달 모델",
+  "easy": "의료 영상과 텍스트를 함께 입력받아 병변 위치를 짚어 주는 Qwen3.5 기반 비전-언어 모델입니다. 방사선 영상 판독 보조나 추적 검사 비교 같은 연구에 쓸 수 있어, DICOM·PACS 개발팀이 영상 분석 기능을 검토할 때 참고할 만합니다.",
+  "exclude": false,
+  "at": "2026-12-26"
  }
 }
