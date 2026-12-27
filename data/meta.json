@@ -2566,5 +2566,77 @@
   "easy": "드럼 루프 같은 오디오를 박자마다 자동으로 잘라 건반으로 연주할 수 있게 해 주는 음악 제작용 샘플러입니다. 다만 PowerShell 설치 버튼을 내세우는 비공식 저장소로 보이니, 설치 전에 공식 배포처인지 꼭 확인하세요.",
   "exclude": false,
   "at": "2026-12-27"
+ },
+ "andyhuo520/ink-in-motion": {
+  "description": "수묵·도자·자수 등 중국 공예 느낌의 AI 단편 영상 제작 Skill",
+  "easy": "생肖, 동물, 학교 이름 같은 주제를 주면 스토리와 장면 전환을 설계해 45초짜리 단편 영상을 만들어 주는 AI 에이전트용 Skill입니다. 영상 전체를 만들 수도 있고, 콘티나 프롬프트만 뽑아 쓸 수도 있습니다.",
+  "exclude": false,
+  "at": "2026-12-27"
+ },
+ "crngo/mcp-cli": {
+  "description": "Windows용 MCP 서버 명령줄 클라이언트와 서버 점검 도구",
+  "easy": "Model Context Protocol(MCP) 서버에 연결해 도구 목록을 확인하고 호출해 볼 수 있는 명령줄 프로그램입니다. 새 MCP 서버를 클라이언트에 붙이기 전에 동작을 점검하거나 JSON 설정을 고칠 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-27"
+ },
+ "Forgta/guidance-ai": {
+  "description": "초안을 단계별 안내서로 바꿔 주는 Windows 절차서 작성 앱",
+  "easy": "운영팀이 쓰는 업무 절차(SOP) 초안을 번호가 붙은 단계별 가이드로 정리하고 최신 상태로 관리해 주는 Windows 앱입니다. 문서로 흩어진 작업 절차를 표준화하거나 개정 이력을 관리할 때 쓰면 좋습니다.",
+  "exclude": false,
+  "at": "2026-12-27"
+ },
+ "Buildstackdev1991/image-line-patcher": {
+  "description": "바이너리 헥스 패치와 체크섬 검증을 하는 Windows 유틸리티",
+  "easy": "실행 파일을 바이트 단위로 수정하고 체크섬으로 변경 여부를 확인하는 패치 도구라고 소개합니다. 다만 이름이 Image Line 상용 제품의 패치(크랙)를 연상시키고 SEO용 토픽도 섞여 있어 사용에 주의가 필요합니다.",
+  "exclude": true,
+  "at": "2026-12-27"
+ },
+ "chowdhury-binh2001/image-line-toxic-biohazard": {
+  "description": "FM·아날로그 방식 음색을 만드는 Toxic Biohazard 신디사이저",
+  "easy": "전자음악 제작자가 리드, 패드, 베이스 소리를 설계할 때 쓰는 신디사이저 플러그인(VST)입니다. FM 합성과 아날로그식 합성에 코러스, 딜레이 같은 이펙트가 들어 있어 DAW에서 음색을 만들 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-27"
+ },
+ "liromanov2002/agent-e": {
+  "description": "작업 예약과 앱 제어를 지원하는 Windows 데스크톱 자동화 에이전트",
+  "easy": "반복되는 PC 작업을 워크플로로 만들어 정해진 시간에 자동 실행해 주는 Windows 자동화 도구입니다. 매일 리포트를 받아 오거나 여러 앱 사이에서 스프레드시트를 맞추는 일을 줄이고 싶을 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-27"
+ },
+ "ananyacastillo/image-line-direct-wave": {
+  "description": "FL Studio용 멀티샘플 악기 샘플러 DirectWave 소개",
+  "easy": "여러 음원을 건반과 세기 범위에 배치해 연주 가능한 악기를 만드는 샘플러(DirectWave)를 다룹니다. 샘플 라이브러리나 게임 오디오용 악기를 제작할 때 쓰는 음악 제작 도구입니다.",
+  "exclude": false,
+  "at": "2026-12-27"
+ },
+ "Buildbig2006/image-line-fruity-slicer": {
+  "description": "오디오 루프를 비트 단위로 자르는 Fruity Slicer 도구",
+  "easy": "드럼 루프나 보컬 루프를 박자에 맞춰 조각내고, 각 조각을 피아노 롤에서 자유롭게 재배열하게 해 주는 음악 제작 도구입니다. 오래된 루프를 새로운 리듬으로 바꾸고 싶을 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-27"
+ },
+ "cacheapp4665/image-line-sakura": {
+  "description": "Windows용 Image Line Sakura 모듈러 신디사이저 플러그인 소개",
+  "easy": "Image Line Sakura라는 모듈러 신디사이저 플러그인을 소개하는 저장소로, 오실레이터·스트링별 필터·듀얼 LFO를 쓰는 사운드 디자인 사례가 담겨 있습니다. 다만 설명이 설치 안내 위주의 홍보성 글처럼 보이고 주제(topics)도 내용과 맞지 않아, 실제 개발에 쓸 코드인지는 불분명하니 주의가 필요합니다.",
+  "exclude": false,
+  "at": "2026-12-27"
+ },
+ "Nataliadesign106/image-line-harmor": {
+  "description": "Windows용 Image Line Harmor 합성 플러그인 소개",
+  "easy": "Image Line Harmor는 가산·감산 방식을 합친 신디사이저 플러그인으로, 이미지나 오디오를 소리로 다시 합성할 수 있습니다. 다만 README가 설치 안내 위주의 홍보성 글처럼 보이고 주제(topics)도 내용과 맞지 않아, 실제 코드가 있는 프로젝트인지는 불분명하니 주의가 필요합니다.",
+  "exclude": false,
+  "at": "2026-12-27"
+ },
+ "inclusionAI/Uni-Merge-Qwen3.5-9B-DomainMix-16in1": {
+  "description": "Qwen3.5 9B 기반 16개 도메인 병합 멀티모달 모델",
+  "easy": "Qwen3.5 9B 모델 여러 개를 하나로 합친(merge) 이미지·텍스트 멀티모달 모델입니다. 여러 분야 능력을 한 모델에 모아 이미지와 글을 함께 다루는 작업에 시험해 볼 때 쓰며, README는 비어 있습니다.",
+  "exclude": false,
+  "at": "2026-12-27"
+ },
+ "inclusionAI/Uni-Merge-Qwen3.5-2B-DomainMix-16in1": {
+  "description": "Qwen3.5 2B 기반 16개 도메인 병합 멀티모달 모델",
+  "easy": "Qwen3.5 2B 모델 여러 개를 하나로 합친(merge) 가벼운 이미지·텍스트 멀티모달 모델입니다. 자원이 적은 환경에서 이미지와 글을 함께 다루는 작업을 시험할 때 쓰며, README는 비어 있습니다.",
+  "exclude": false,
+  "at": "2026-12-27"
  }
 }
