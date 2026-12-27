@@ -2554,5 +2554,17 @@
   "easy": "의료 영상과 텍스트를 함께 입력받아 병변 위치를 짚어 주는 Qwen3.5 기반 비전-언어 모델입니다. 방사선 영상 판독 보조나 추적 검사 비교 같은 연구에 쓸 수 있어, DICOM·PACS 개발팀이 영상 분석 기능을 검토할 때 참고할 만합니다.",
   "exclude": false,
   "at": "2026-12-26"
+ },
+ "forgwe958/claude-code-cli": {
+  "description": "터미널에서 파일 수정과 git 작업을 맡기는 코딩 에이전트 CLI",
+  "easy": "Claude Code를 터미널에서 실행해 코드 수정, 테스트 실행, 커밋 같은 git 작업을 대화로 시키는 도구입니다. 다만 README가 설치 파일 다운로드만 강조하는 비공식 저장소로 보이니, 쓰기 전에 Anthropic 공식 배포본인지 확인하세요.",
+  "exclude": false,
+  "at": "2026-12-27"
+ },
+ "greysyncgood/image-line-slicex": {
+  "description": "Windows용 루프 슬라이싱 샘플러 Slicex 소개 저장소",
+  "easy": "드럼 루프 같은 오디오를 박자마다 자동으로 잘라 건반으로 연주할 수 있게 해 주는 음악 제작용 샘플러입니다. 다만 PowerShell 설치 버튼을 내세우는 비공식 저장소로 보이니, 설치 전에 공식 배포처인지 꼭 확인하세요.",
+  "exclude": false,
+  "at": "2026-12-27"
  }
 }
