@@ -2638,5 +2638,11 @@
   "easy": "Qwen3.5 2B 모델 여러 개를 하나로 합친(merge) 가벼운 이미지·텍스트 멀티모달 모델입니다. 자원이 적은 환경에서 이미지와 글을 함께 다루는 작업을 시험할 때 쓰며, README는 비어 있습니다.",
   "exclude": false,
   "at": "2026-12-27"
+ },
+ "realMatthewhsu/folkbench-mcp": {
+  "description": "AI API 중계 사이트 평가·가격을 조회하는 Folkbench MCP 서버",
+  "easy": "Claude Code, Cursor, VS Code 같은 AI 코딩 도구에서 AI API 중계 사이트의 순위, 가용률, 지연 시간, 가격을 바로 조회하게 해 주는 MCP 서버입니다. 어떤 중계 사이트가 안정적이고 저렴한지 비교하거나 토큰 사용량 기준 예상 비용을 계산할 때 씁니다. 의료영상(DICOM·PACS)이나 MFC/C++ 개발과는 직접 관련이 없습니다.",
+  "exclude": false,
+  "at": "2026-12-28"
  }
 }
