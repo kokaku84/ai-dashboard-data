@@ -2644,5 +2644,53 @@
   "easy": "Claude Code, Cursor, VS Code 같은 AI 코딩 도구에서 AI API 중계 사이트의 순위, 가용률, 지연 시간, 가격을 바로 조회하게 해 주는 MCP 서버입니다. 어떤 중계 사이트가 안정적이고 저렴한지 비교하거나 토큰 사용량 기준 예상 비용을 계산할 때 씁니다. 의료영상(DICOM·PACS)이나 MFC/C++ 개발과는 직접 관련이 없습니다.",
   "exclude": false,
   "at": "2026-12-28"
+ },
+ "sergebulaev/linkedin-skills": {
+  "description": "LinkedIn 게시글·댓글을 작성해 주는 Claude Code/Codex 스킬 12종",
+  "easy": "Claude Code나 Codex 터미널에서 LinkedIn 글과 댓글 초안을 내 말투로 써 주는 스킬 모음입니다. 게시 전에 반드시 사용자의 승인을 받으므로 마케팅 글을 빠르게 준비할 때 쓰면 좋습니다.",
+  "exclude": false,
+  "at": "2026-12-29"
+ },
+ "jiajinchen211320-alt/muse-hot-dance-director": {
+  "description": "참고 이미지로 10초 세로 댄스 영상 프롬프트를 만드는 스킬",
+  "easy": "참고 이미지 한 장과 짧은 아이디어로 10초짜리 세로 댄스 영상용 프롬프트를 만들어 주는 스킬입니다. 구도·의상 등 기준을 고정하고 프레임 검수까지 하므로 AI 숏폼 영상을 만들 때 쓰입니다.",
+  "exclude": false,
+  "at": "2026-12-29"
+ },
+ "XHToken/spark-ace-harness": {
+  "description": "1.7B급 로컬 모델용 엣지 에이전트 실행 환경",
+  "easy": "작은 로컬 AI 모델이 노트북 같은 기기에서도 안정적으로 업무를 처리하도록 돕는 에이전트 실행 틀입니다. 클라우드 모델이 만든 스킬을 로컬에서 실행하고 개인정보를 가리므로, 외부 전송 없이 사무 자동화를 하고 싶을 때 쓰입니다.",
+  "exclude": false,
+  "at": "2026-12-29"
+ },
+ "farrashaykar/not-just-x": {
+  "description": "AI 티 나는 문장을 사람 글처럼 다듬는 다국어 스킬",
+  "easy": "영어·인도네시아어·중국어 글에서 기계가 쓴 듯한 표현을 찾아 사실은 유지한 채 자연스럽게 고쳐 주는 스킬입니다. AI로 쓴 문서, 캡션, 소개글을 다듬을 때 쓰입니다.",
+  "exclude": false,
+  "at": "2026-12-29"
+ },
+ "Hendral3bedev6/image-line-sawer": {
+  "description": "Windows DAW용 빈티지 신디사이저 플러그인 소개 저장소",
+  "easy": "Image Line Sawer라는 빈티지 느낌의 신디사이저 플러그인을 소개하는 저장소입니다. 다만 주제와 맞지 않는 태그가 많고 'Download' 유도 문구가 있어 홍보·스팸성 저장소로 보이니 주의가 필요합니다.",
+  "exclude": true,
+  "at": "2026-12-29"
+ },
+ "Gitsolutions39/grok-cli": {
+  "description": "xAI Grok을 터미널에서 쓰는 CLI 소개 저장소",
+  "easy": "Grok 모델을 명령줄에서 호출해 스크립트나 파일 요약에 쓰는 도구를 소개하는 저장소입니다. 하지만 인터뷰 형식의 홍보 문구와 'One-Click Setup' 유도, 무관한 태그가 많아 공식 저장소가 아닌 스팸성으로 보여 주의가 필요합니다.",
+  "exclude": true,
+  "at": "2026-12-29"
+ },
+ "andigroup09/image-line-autogun": {
+  "description": "Windows DAW용 프리셋 신디사이저 플러그인 소개 저장소",
+  "easy": "Image Line Autogun이라는 프리셋 기반 신디사이저 플러그인을 소개하는 저장소입니다. 이미지 처리 등 무관한 태그와 'Run the Setup' 유도 문구가 있어 스팸·악성 배포 가능성이 있으니 주의가 필요합니다.",
+  "exclude": true,
+  "at": "2026-12-29"
+ },
+ "EdAn-EdAn/bioheat-thermography-research": {
+  "description": "유방 열화상 분류용 다중뷰 CNN과 생체열 역해석 연구",
+  "easy": "유방 열화상 사진을 여러 방향에서 CNN으로 분석하고, 생체열 물리 모델을 결합해 비침습 선별 검사를 돕는 연구 저장소입니다. 핵심 코드와 환자 데이터는 비공개이며, 의료영상 AI 연구 사례를 참고할 때 볼 만합니다. 의료영상(DICOM·PACS) 팀이라면 AI 연동 참고용으로 볼 수 있습니다.",
+  "exclude": false,
+  "at": "2026-12-29"
  }
 }
