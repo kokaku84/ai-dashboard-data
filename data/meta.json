@@ -2692,5 +2692,59 @@
   "easy": "유방 열화상 사진을 여러 방향에서 CNN으로 분석하고, 생체열 물리 모델을 결합해 비침습 선별 검사를 돕는 연구 저장소입니다. 핵심 코드와 환자 데이터는 비공개이며, 의료영상 AI 연구 사례를 참고할 때 볼 만합니다. 의료영상(DICOM·PACS) 팀이라면 AI 연동 참고용으로 볼 수 있습니다.",
   "exclude": false,
   "at": "2026-12-29"
+ },
+ "fournarin/claymation": {
+  "description": "그림을 찰흙 스톱모션 애니메이션으로 만드는 three.js 키트",
+  "easy": "three.js 기반으로 그린 그림이나 장면 설명을 찰흙 질감의 스톱모션 영상으로 바꿔 주는 키트이자 코딩 에이전트용 스킬입니다. 브라우저에서 바로 그려 보거나 영상 제작·창작 코딩 실험을 할 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-30"
+ },
+ "tw93/Kami": {
+  "description": "AI 에이전트가 PDF·PNG·PPT를 만들 때 쓰는 레이아웃 템플릿",
+  "easy": "AI 에이전트가 보기 좋은 PDF, PNG, 편집 가능한 PowerPoint를 내보내도록 레이아웃 규칙과 문서 템플릿 9종을 제공합니다. 이력서, 보고서, 발표 자료 등 문서를 AI로 깔끔하게 만들 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-30"
+ },
+ "Newzil-git/3DWorldBuilding.skill": {
+  "description": "AI 에이전트로 Blender 3D 월드를 만들고 렌더링하는 스킬",
+  "easy": "AI 에이전트가 Blender에서 사실적인 3D 세계를 만들고 점검·최적화·렌더링하도록 안내하는 스킬입니다. 무거운 모델링이나 유료 렌더링 전에 사람의 승인을 받게 되어 있어, 3D 장면 제작을 AI와 단계적으로 진행할 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-30"
+ },
+ "Harrypatria/senior-fde": {
+  "description": "코드 작성 전 명세를 강제하는 에이전트 스킬 11종 모음",
+  "easy": "AI 코딩 에이전트가 성급하게 코드를 만들지 않도록 BRD·SRD·UML 같은 추적 가능한 명세를 먼저 만들게 하는 스킬 모음입니다. MVP 개발이나 ERP 연동처럼 요구사항 관리가 중요한 프로젝트에서 AI를 쓸 때 유용합니다.",
+  "exclude": false,
+  "at": "2026-12-30"
+ },
+ "ControllerFluctuate/adobe-photoshop-latest-pro-version": {
+  "description": "Adobe Photoshop 최신 프로 버전을 내세운 저장소",
+  "easy": "Photoshop 최신 프로 버전을 소개하는 형태지만 README와 코드가 없고 언어도 지정되지 않은 빈 저장소입니다. 이런 제품명 키워드 저장소는 크랙이나 불법 다운로드로 연결되는 경우가 많아 사용을 권하지 않습니다.",
+  "exclude": true,
+  "at": "2026-12-30"
+ },
+ "atharvamhaske/viral-hook-launch": {
+  "description": "웹사이트 링크 하나로 7초 런치 영상을 만드는 에이전트 스킬",
+  "easy": "웹사이트 주소를 주면 로고, 색상, 폰트, 스크린샷을 읽어 7초짜리 1080p 런치 영상을 만들어 주는 에이전트 스킬입니다. 제품 출시 홍보 영상을 빠르게 만들고 싶을 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-30"
+ },
+ "boraiks/illustrate": {
+  "description": "사물 이름만 주면 인터랙티브 단면도를 만드는 에이전트 스킬",
+  "easy": "엔진, 심장 같은 기계나 인체 기관 이름을 입력하면 작동 원리를 설명하는 페이지와 돌려 보고 열어 볼 수 있는 3D 그림을 만들어 줍니다. 교육 자료나 설명용 시각화가 필요할 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-30"
+ },
+ "ThalesMMS/dicom-skill": {
+  "description": "AI 에이전트용 DICOM 조회·전송·익명화 셸 스킬",
+  "easy": "AI 에이전트가 DICOM 장비에 C-ECHO, C-FIND, C-MOVE, C-STORE 같은 명령을 실행해 영상을 조회·전송·익명화·미리보기·백업하게 해 주는 도구입니다. PACS 간 영상 이동이나 테스트 데이터 익명화가 필요할 때 쓰며, 의료영상·PACS 개발팀에 특히 참고할 만합니다.",
+  "exclude": false,
+  "at": "2026-12-30"
+ },
+ "dipy/dipy": {
+  "description": "확산 MRI 등 의료영상 분석을 위한 Python 라이브러리",
+  "easy": "뇌 MRI의 확산 영상(물 분자 움직임)을 분석하고 노이즈 제거, 정합, 시각화 등을 할 수 있는 Python 라이브러리입니다. 연구용으로 만들어져 임상 사용에는 별도 문의가 필요하며, DICOM·PACS 개발팀이 MRI 데이터 처리나 분석 기능을 참고할 때 유용합니다.",
+  "exclude": false,
+  "at": "2026-12-30"
  }
 }
