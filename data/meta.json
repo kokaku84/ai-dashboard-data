@@ -2746,5 +2746,29 @@
   "easy": "뇌 MRI의 확산 영상(물 분자 움직임)을 분석하고 노이즈 제거, 정합, 시각화 등을 할 수 있는 Python 라이브러리입니다. 연구용으로 만들어져 임상 사용에는 별도 문의가 필요하며, DICOM·PACS 개발팀이 MRI 데이터 처리나 분석 기능을 참고할 때 유용합니다.",
   "exclude": false,
   "at": "2026-12-30"
+ },
+ "DeadInternetStudios/wet-pixels": {
+  "description": "픽셀아트에 실시간 3D 조명·날씨를 입히는 AI 스킬",
+  "easy": "게임 엔진에서 쓸 픽셀아트를 AI 에이전트가 일관된 팔레트와 조명으로 만들도록 돕는 스킬과 Python 도구 모음입니다. Godot에서는 장면 전체의 실시간 조명, 날씨, 시간대를 바꿔 가며 2D 게임을 만들 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-31"
+ },
+ "xraymemory/shrooms.md": {
+  "description": "막힌 AI 에이전트에 새 발상을 주는 유머 프롬프트",
+  "easy": "에이전트가 같은 답만 반복할 때 평소와 다른 맥락을 읽혀 아이디어를 환기시키는 프롬프트 모음입니다. Claude Code 스킬로 설치해 두고, 작업이 막히거나 결과가 밋밋할 때 재미 삼아 시도해 볼 수 있습니다.",
+  "exclude": false,
+  "at": "2026-12-31"
+ },
+ "gokayfem/conceptual-smooth-rigging": {
+  "description": "AI 에이전트용 Blender 리깅·애니메이션 작업 스킬",
+  "easy": "Blender에서 캐릭터 리깅, 모션 제작, 변형 점검을 AI 에이전트가 단계별로 진행하도록 안내하는 스킬입니다. 브리프로 장면을 만들거나 레퍼런스를 편집 가능한 모션으로 바꿀 때, 리그가 찌그러지는 문제를 고칠 때 씁니다.",
+  "exclude": false,
+  "at": "2026-12-31"
+ },
+ "threebdev/3Bloodicom": {
+  "description": "Blood로 만든 빠른 DICOM 라이브러리 겸 뷰어",
+  "easy": "X-ray, CT, MRI 등의 DICOM 파일을 브라우저, Node, 명령줄에서 열람, 측정, 변환, 비식별화할 수 있는 라이브러리 겸 뷰어입니다. 설치 없이 파일 하나로 DICOM을 빠르게 확인할 때 쓰며, 진단용 의료기기는 아닙니다. DICOM·PACS 개발팀이 웹 뷰어나 비식별화 기능을 참고하기에 좋습니다.",
+  "exclude": false,
+  "at": "2026-12-31"
  }
 }
