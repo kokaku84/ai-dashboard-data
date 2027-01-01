@@ -2770,5 +2770,41 @@
   "easy": "X-ray, CT, MRI 등의 DICOM 파일을 브라우저, Node, 명령줄에서 열람, 측정, 변환, 비식별화할 수 있는 라이브러리 겸 뷰어입니다. 설치 없이 파일 하나로 DICOM을 빠르게 확인할 때 쓰며, 진단용 의료기기는 아닙니다. DICOM·PACS 개발팀이 웹 뷰어나 비식별화 기능을 참고하기에 좋습니다.",
   "exclude": false,
   "at": "2026-12-31"
+ },
+ "CaoGongce02/insight-research-skills": {
+  "description": "Claude Code·Codex용 ML 연구 보조 Skills 7종 모음",
+  "easy": "논문 연구 과정(현상 탐색, 실험 설계, 모의 심사, 논문 작성, 그림 제작, 리뷰어 답변)을 AI 에이전트가 도와주도록 하는 Skills 묶음입니다. 머신러닝 연구를 하며 Claude Code나 Codex를 쓸 때 설치해 사용합니다.",
+  "exclude": false,
+  "at": "2027-01-01"
+ },
+ "sunmodza/picgrep": {
+  "description": "로컬 이미지를 객체·OCR·CLIP으로 검색하는 Rust grep 도구",
+  "easy": "ripgrep처럼 터미널에서 내 컴퓨터의 이미지를 객체 개수, 배치, 글자(OCR), 의미로 검색하는 도구입니다. 이미지 데이터셋을 정리하거나 AI 에이전트가 이미지를 찾아야 할 때 쓰며, 모두 로컬에서 동작합니다. 의료영상 폴더의 PNG/JPG 변환본을 고를 때도 참고할 만합니다.",
+  "exclude": false,
+  "at": "2027-01-01"
+ },
+ "frankchu91/elemental-agent-skills": {
+  "description": "설계 원칙·목표·실증 연구 3가지 에이전트 스킬 모음",
+  "easy": "AI 에이전트가 일관되게 판단하도록 설계 원칙, 프로젝트 목표, 실증 검증 3가지 스킬을 하나의 순환 구조로 제공합니다. Claude Code나 Codex로 프로젝트를 자율 진행할 때 기준 문서를 만들고 새 시도를 검증하는 데 씁니다.",
+  "exclude": false,
+  "at": "2027-01-01"
+ },
+ "poyrazavsever/copy-any-ui": {
+  "description": "웹·모바일 UI 블록과 테마를 명령어로 복사해 쓰는 Rust CLI",
+  "easy": "랜딩 페이지나 대시보드 같은 UI 블록과 테마를 명령어 한 줄로 내 프로젝트에 가져오는 도구입니다. shadcn/ui, Tailwind, MUI 등을 쓰는 프로젝트에서 디자인을 빠르게 입히고 싶을 때 씁니다.",
+  "exclude": false,
+  "at": "2027-01-01"
+ },
+ "Cestovatels/senior-computer-vision-engineer": {
+  "description": "데이터셋을 분석해 모델·학습·ONNX 코드를 만드는 Claude 스킬",
+  "easy": "이미지와 라벨을 분석해 모델, 손실 함수 등을 근거와 함께 추천하고 학습·ONNX 내보내기·추론 코드까지 만들어 주는 Claude 스킬입니다. 분할, 검출, 분류 모델을 처음 만들 때 유용합니다. 의료영상 AI 모델을 개발해 기존 C++/MFC 뷰어에 ONNX로 연동할 때도 참고할 수 있습니다.",
+  "exclude": false,
+  "at": "2027-01-01"
+ },
+ "DCMTK/dcmtk": {
+  "description": "DICOM 표준 구현 C++ 라이브러리와 도구 모음 DCMTK",
+  "easy": "DICOM 파일 읽기·쓰기, 네트워크 통신, 영상 처리, JPEG 압축 등을 제공하는 C++ 오픈소스 툴킷입니다. PACS 연동이나 DICOM 뷰어를 만들 때 쓰며, MFC/C++ 개발팀이 DICOM 기능을 직접 구현하는 부담을 줄여 줍니다.",
+  "exclude": false,
+  "at": "2027-01-01"
  }
 }
