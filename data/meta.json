@@ -2806,5 +2806,29 @@
   "easy": "DICOM 파일 읽기·쓰기, 네트워크 통신, 영상 처리, JPEG 압축 등을 제공하는 C++ 오픈소스 툴킷입니다. PACS 연동이나 DICOM 뷰어를 만들 때 쓰며, MFC/C++ 개발팀이 DICOM 기능을 직접 구현하는 부담을 줄여 줍니다.",
   "exclude": false,
   "at": "2027-01-01"
+ },
+ "Andrea010725/tokendiet": {
+  "description": "Python·ML 코딩 에이전트용 로그 요약 및 수치 검증 CLI",
+  "easy": "긴 학습 로그를 핵심만 남겨 토큰을 줄이고, 수학·손실 함수 코드가 숫자상 맞는지 3단계로 검사해 주는 의존성 없는 도구입니다. Claude Code 같은 코딩 에이전트로 Python/ML 코드를 작성할 때 쓰며, MFC/C++ 의료영상 개발과는 직접 관련이 적습니다.",
+  "exclude": false,
+  "at": "2027-01-02"
+ },
+ "codesiddhant/3d-animator-lite": {
+  "description": "한 문장으로 3D 애니메이션 MP4를 만드는 Claude Code 스킬",
+  "easy": "문장 한 줄을 입력하면 코딩 에이전트가 three.js 코드로 3D 애니메이션을 만들고, 내 PC에서 MP4로 렌더링해 주는 스킬입니다. AI 영상 모델이나 Blender 없이 짧은 홍보·시각 자료를 만들고 싶을 때 쓰며, 의료영상·MFC 업무와는 거리가 있습니다.",
+  "exclude": false,
+  "at": "2027-01-02"
+ },
+ "binkljinokef/anthropics-skills": {
+  "description": "SKILL.md 표준을 따르는 Agent Skills 모음 저장소",
+  "easy": "코딩 에이전트가 특정 작업을 반복 가능하게 수행하도록 돕는 지침과 스크립트 묶음(SKILL.md)을 모아 둔 저장소입니다. 에이전트에 문서 작성이나 데이터 분석 같은 작업 방식을 가르치고 싶을 때 참고하면 됩니다. 다만 공식 저장소가 아니라 이름이 비슷한 모음이므로 사용 전 내용 확인이 필요합니다.",
+  "exclude": false,
+  "at": "2027-01-02"
+ },
+ "inclusionAI/Uni-Merge-Qwen3.5-4B-DomainMix-16in1": {
+  "description": "여러 도메인을 병합한 Qwen3.5 4B 이미지-텍스트 모델",
+  "easy": "Qwen3.5 4B를 바탕으로 OCR, 문서 이해, GUI, 코딩, 수학 등 여러 분야 모델을 하나로 합친 이미지+텍스트 모델입니다. 문서 파싱이나 화면 인식 같은 작업을 작은 모델로 시험할 때 쓸 수 있으며, 의료영상 판독용은 아니고 보고서·문서 OCR 정도에 참고할 만합니다.",
+  "exclude": false,
+  "at": "2027-01-02"
  }
 }
